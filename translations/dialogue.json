@@ -1,0 +1,4087 @@
+{
+  "schema_version": "1.0",
+  "game_version": "0.8.2",
+  "story_sha256": "8a7409c77182f76bb1442e1bde555aefa5daa79a1486309defa724530822a6e6",
+  "blocks": {
+    "d1_wake": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "12344da231361ef6",
+        "zh": "季沙。季沙，你睡了吗？"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "388f1f23b4746294",
+        "zh": "睡了。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4e462ec1e03455ca",
+        "zh": "那你怎么还在说话？"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "954692937a3e1c48",
+        "zh": "我画了爸爸。这是安全帽，这是他的笑脸。笑得歪歪的，可他本来就这样嘛。"
+      },
+      {
+        "index": 4,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a448537106fcd144",
+        "zh": "我要贴在厨房窗户上。脸朝外。这样他就能认出咱们家了。"
+      },
+      {
+        "index": 5,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d1bcb245ac7314c2",
+        "zh": "不贴他也认得出。"
+      },
+      {
+        "index": 6,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "fa55e9023ce068d5",
+        "zh": "可外面一直这么黑。"
+      }
+    ],
+    "d1_kitchen": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "2c7bdd1662ce5b93",
+        "zh": "早安，咱们家的小当家。胡子还没长出来呢？"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c6a3e39048de6019",
+        "zh": "妈。"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0a9c9de35d7b131c",
+        "zh": "好好好。快喝吧。这是茶。勉强算吧。"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4d3cb5175d62a607",
+        "zh": "晚上没柴烧了。能劈三根木柴吗？斧头在院子里，手指还长在你手上。保持原样就行。"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0c7e4dd4a41c185f",
+        "zh": "还有，院门灯灭了。天太冷，保险丝冻坏了。备用的在杂物棚，爸爸的工具箱里。"
+      },
+      {
+        "index": 5,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "20f11c52b9154ea0",
+        "zh": "我知道。我跟他去过。"
+      },
+      {
+        "index": 6,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "965d32fe16dff409",
+        "zh": "我知道你知道。"
+      },
+      {
+        "index": 7,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "88147c15de79aaff",
+        "zh": "还有这个，本子拿着。关于他，记得的都写下来。这些事，你懂的……会慢慢散掉的。"
+      }
+    ],
+    "n2_see": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c6a3e39048de6019",
+        "zh": "妈。"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "e72c75b1a6b56579",
+        "zh": "你站这儿多久了？"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5b714e7ecf34bed0",
+        "zh": "是你。每天晚上都是你。"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9465477cef907306",
+        "zh": "小豆子早上起来，还没来找我呢，就先跑去看那只碗。你看见她那时的表情了吗？"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "42a5f4b04e70b882",
+        "zh": "我没法对她说“他没回来”。我试过十二次了。"
+      },
+      {
+        "index": 5,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c1b8888ffbc787c4",
+        "zh": "那我呢？"
+      },
+      {
+        "index": 6,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a2993d86c01328fc",
+        "zh": "这不是正告诉你呢吗。"
+      }
+    ],
+    "d3_kitchen": [
+      {
+        "index": 0,
+        "speaker": "R",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4f2baf3a4d6edd3b",
+        "zh": "……对北线抢修班的搜救已停止。根纳季·洛谢夫。斯捷潘·维尤金……"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a172c9b1f0904f98",
+        "zh": "妈妈没有关收音机。"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f8c5ae71b398baa9",
+        "zh": "第一周的时候我就听到了。"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "23e0fe47ba3fd455",
+        "zh": "每天傍晚我都打算告诉你们。可每天傍晚，我还是摆上了第四只碗。"
+      },
+      {
+        "index": 4,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "298919911ab595b9",
+        "zh": "“停止搜救”不代表“死了”。"
+      },
+      {
+        "index": 5,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6234eeace5a3a352",
+        "zh": "不，更糟。它什么也不代表。"
+      },
+      {
+        "index": 6,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d8c9c35de89ada76",
+        "zh": "我要去检修车厢。总闸就在那儿。只要整条线路嗡鸣起来，它就会变聋。"
+      },
+      {
+        "index": 7,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ab3be5c500dddf81",
+        "zh": "不行。"
+      },
+      {
+        "index": 8,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c6a3e39048de6019",
+        "zh": "妈。"
+      },
+      {
+        "index": 9,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "e542ba771356ebfa",
+        "zh": "你现在说话跟他一模一样。我最受不了这个。"
+      },
+      {
+        "index": 10,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4c5dd4a6d6f75621",
+        "zh": "这是最后三个保险丝。天黑前不回来，我就自己去找你。穿着围裙去。"
+      }
+    ],
+    "d1_vera": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "eb3ebd1afe2eacd4",
+        "zh": "手套。帽子。耳朵。检查一下都带齐了没。"
+      }
+    ],
+    "d1_button": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "100cd9142dc079a6",
+        "zh": "带我去堆雪人吧！我都想好拿什么当他的鼻子了。"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "130f500e7b1d9074",
+        "zh": "院子里黑着呢。等我先把灯点亮，咱们再堆。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "16e35c1e5b852fe1",
+        "zh": "那我先去占地方。"
+      }
+    ],
+    "book_get": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "48c840945f9d89c5",
+        "zh": "一本红色的方格本。第一页上，妈妈已经写好了：“斯焦帕”。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "cc7f5b19be94a9d0",
+        "zh": "后面都是空的。后面该我写了。"
+      }
+    ],
+    "no_jacket": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f22ae3eca75a95ad",
+        "zh": "外面零下三十度。外套和帽子就挂在钩子上。"
+      }
+    ],
+    "snow_dark": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f92c0c2eef004154",
+        "zh": "堆吗？堆吗？"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "dd78d0fb1d24225a",
+        "zh": "豆子，这儿什么也看不见。咱们会把鼻子贴到他后脑勺上的。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7602c0dd54006f93",
+        "zh": "他就能看着后面有谁来了。这很有用。"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "206f092679f4bf27",
+        "zh": "等我点亮院门灯再堆。保险丝在杂物棚，爸爸的工具箱里。"
+      },
+      {
+        "index": 4,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6a1923afa0dbdcd1",
+        "zh": "那我先挑雪。挑最黏的。"
+      }
+    ],
+    "snow_dark2": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a570f857ab89b935",
+        "zh": "工具箱在杂物棚里。杂物棚就在那边。我正指着呢，只是你看不见。"
+      }
+    ],
+    "snow_dark3": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1fed1ed108db3d7f",
+        "zh": "现在去修灯吧！就在院门边上。我都挑好雪了。"
+      }
+    ],
+    "look_luggage": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0bde1975a22bdc97",
+        "zh": "行李箱。堆成了一座小山。有人把它们码得整整齐齐，免得挡住出口。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8cee24bd59f8b649",
+        "zh": "爸爸总说：急着走的时候，带人，别带东西。"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7a9d847f9690f6d7",
+        "zh": "这么说，他来过这儿。"
+      }
+    ],
+    "look_luggage2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "54ffe98be9fcbd9a",
+        "zh": "最上面有只小兔子。跟小豆子那只几乎一样。我不碰它：会有人回来找它的。"
+      }
+    ],
+    "d1_radio": [
+      {
+        "index": 0,
+        "speaker": "R",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "19b95fe8d5b64804",
+        "zh": "……刺啦……北线……刺啦……抢修班未能……"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "39baac4cf23c93cd",
+        "zh": "别碰它，好吗？我还省着电池呢。"
+      }
+    ],
+    "d1_first_out": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4b54f3e18d9fd826",
+        "zh": "十二天前，这儿还是十月。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ba6e28366e1a325e",
+        "zh": "爸爸修的线路一直通到检修车厢，一共十二根电杆。再往后归别的抢修班管。"
+      }
+    ],
+    "toolbox": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d604c314c0c9fc61",
+        "zh": "爸爸的工具箱。里头全按他最喜欢的规矩摆着：压根没规矩。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "859641b82ecbd2f2",
+        "zh": "两个保险丝。一个给院门灯，另一个给院门外的电杆。"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a8bd26185d3049ac",
+        "zh": "真沉。放雪橇上拉吧，爸爸以前也这么运。"
+      }
+    ],
+    "toolbox2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "084982a8937306ff",
+        "zh": "再没有用得上的东西了。上面有他的味道。"
+      }
+    ],
+    "chop_done": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8b0a615f11b40683",
+        "zh": "爸爸一斧头劈开，我要三下。不过手指一根没少。"
+      }
+    ],
+    "pole1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "bc03b26a7de58e09",
+        "zh": "嗡鸣起来了。爸爸以前总说：还在嗡鸣，就是活的。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "2736230ebd589d5b",
+        "zh": "靠在它旁边暖和些。不是我的错觉。"
+      }
+    ],
+    "snowman1b": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "2e2226f16f61097a",
+        "zh": "就是个普通雪人。这顶安全帽倒挺衬他。"
+      }
+    ],
+    "snowman1": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ca6cc5ae6766a8a8",
+        "zh": "堆好啦！这是爸爸。备用的安全帽，从杂物棚拿的。"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "279e557243c5e84a",
+        "zh": "爸爸比他瘦。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9d255d45c28f833c",
+        "zh": "这是冬天的爸爸。"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4225d21e96af0b10",
+        "zh": "我回屋啦，手都冻僵了。"
+      }
+    ],
+    "pole2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "47a175a43b69dc4e",
+        "zh": "第二根了。从路上几乎看不见咱们家，只看得见窗台上的油灯。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "da731b6eef6c5ea5",
+        "zh": "它的光照得好远。"
+      }
+    ],
+    "d1_far": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "b7fec22ac1373c45",
+        "zh": "今天不能再往前走了。没有保险丝了，天也快黑了。"
+      }
+    ],
+    "chalk1": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6da581876611cb8c",
+        "zh": "“院门嘎吱响。上油。——斯。”"
+      }
+    ],
+    "chalk2": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7c52dc7579b53a5c",
+        "zh": "“还在嗡鸣，就是活的。——斯。”"
+      }
+    ],
+    "chalk3": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7cd4e2a2649d8685",
+        "zh": "“野地里有人喊。没人。——斯。”"
+      }
+    ],
+    "chalk4": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c1e843f43eca21c2",
+        "zh": "“帮纽拉修好了灯。没给钱，送了只大鹅。大鹅放了。——斯。”"
+      }
+    ],
+    "chalk5": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4fec94c82afce36e",
+        "zh": "“根卡掉队了。说他妻子在叫他。——斯。”"
+      }
+    ],
+    "chalk6": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7d6eb0419bedca0b",
+        "zh": "“从列车里带出活人：31。听见声音别回头。——斯。”"
+      }
+    ],
+    "chalk7": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7b68d24ecbd84864",
+        "zh": "“在嗡鸣声里它会变聋。试了三次。——斯。”"
+      }
+    ],
+    "chalk8": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a09ae51e9469a03a",
+        "zh": "“包留下了，太沉。谁找到，保险丝拿去用。——斯。”"
+      }
+    ],
+    "chalk9": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f33601e366dde1a3",
+        "zh": "“薇拉在叫我。那不是她说的话。——斯。”"
+      }
+    ],
+    "chalk10": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6db21dd337d739f5",
+        "zh": "“它在学家里说的话。说明家里还在念叨我。——斯。”"
+      }
+    ],
+    "chalk11": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "64fd2bcac94a2384",
+        "zh": "“别睡。别睡。公鸡叫不醒我。——斯。”"
+      }
+    ],
+    "chalk12": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a8a246d08d2effae",
+        "zh": "“我的管段到头了。继续往前走。——斯。”"
+      }
+    ],
+    "mem0": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "74b370d39a35bd0c",
+        "zh": "爸爸的连指手套。红色的，妈妈织的。他总把一双弄丢一只。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "edfd3c1b8995c436",
+        "zh": "另一只现在正戴在他手上。希望是吧。"
+      }
+    ],
+    "mem1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ca4e674d410bb2a9",
+        "zh": "我和爸爸在小船上。小船是绿色的，我帮着刷的漆。主要刷在裤子上了。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "b3bc2cc4c9fc9329",
+        "zh": "他答应过还会再带我去。就在那个星期四。"
+      }
+    ],
+    "mem2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "cf76f91ab54b6893",
+        "zh": "爸爸的杯子。上面那只公鸡张嘴打鸣，却没声音。爸爸说：照样能叫醒我。"
+      }
+    ],
+    "mem3": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "868cdf2677a8a109",
+        "zh": "四点二十分。小豆子出生的时候，爸爸把钟停在了这里。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1e5ddf2c6f3e3c64",
+        "zh": "“总得有样东西等一等吧。”"
+      }
+    ],
+    "mem4": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "31fedd60720f29ef",
+        "zh": "爸爸做的鸟屋。开了两个小窗，免得椋鸟吵架。"
+      }
+    ],
+    "mem5": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "cf1e2e628ffcf383",
+        "zh": "一只大鹅。绣得满怀敬意。"
+      },
+      {
+        "index": 1,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d1596deb9cd383dc",
+        "zh": "还记得它吗？斯捷潘当年被它追得飞过篱笆，连电工脚扣都跑丢了。"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "cb9a8cf96b9f025e",
+        "zh": "爸爸什么都不怕。"
+      },
+      {
+        "index": 3,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "cfe7a63531902160",
+        "zh": "可不是嘛。除了大鹅。"
+      }
+    ],
+    "mem6": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "89192c9608610fb6",
+        "zh": "爸爸的保温瓶。上面有个瘪坑。侧面刻着字：“桥上，5月12日”。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4d3ada01fed781fc",
+        "zh": "他就是在桥上向妈妈求的婚。一紧张，把保温瓶摔了。"
+      }
+    ],
+    "mem7": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1b2e5c50b3d56d5c",
+        "zh": "书页里夹着我的一张纸。我把它从本子上撕下来扔进炉子了。我以为我扔了。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9adc5be1d848361c",
+        "zh": "“你最好压根别回来。”"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3552c9db8d09dbb9",
+        "zh": "我是那个星期四朝他喊的。妈妈当时在杂物棚，小豆子睡着了。谁也没听见。"
+      },
+      {
+        "index": 3,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f0cad47278e778dd",
+        "zh": "底下是他的笔迹："
+      },
+      {
+        "index": 4,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f53b885639b51743",
+        "zh": "“季什卡生气了。气得有理：答应带他去钓鱼，结果自己又去修线路了。回来再跟他道歉。”"
+      },
+      {
+        "index": 5,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6a4e5f15052210fa",
+        "zh": "他一直带在身上。"
+      }
+    ],
+    "recheck": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "03c1c89f8364a086",
+        "zh": "等等。本子上写的不一样。还是我的字迹。"
+      },
+      {
+        "index": 1,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "fix",
+        "ru_sha256": "4ca4fd2b3c72f0f3",
+        "zh": "把记录改回来"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "no",
+        "ru_sha256": "12b9bc9c531e4f66",
+        "zh": "大概是我自己记错了"
+      }
+    ],
+    "d1_eve": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a4c08b369976da21",
+        "zh": "脸红扑扑的。人好好的。手指都在？"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "2d51a08e75e897cf",
+        "zh": "都在。"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0f3b9d2dc1802068",
+        "zh": "真有出息。炉子、妹妹、晚饭。顺序随便你，除了最后一件。"
+      }
+    ],
+    "eve_vera1": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c152f04a07bba3a0",
+        "zh": "窗台上的油灯别熄，好吗？煤油够用。"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1f32c755b674625a",
+        "zh": "那要是不够呢？"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "bcd3b84b32fca379",
+        "zh": "那我就自己站到窗前去。人家都说，我也挺显眼的。"
+      }
+    ],
+    "d1_table": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "47ccbe571626c5de",
+        "zh": "妈妈摆上了四只碗。"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d41003acca059f7f",
+        "zh": "他已经十二天没回来了。"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "bb77b32a1ff244d4",
+        "zh": "那回来肯定饿坏了。盛汤吧，小当家。"
+      }
+    ],
+    "pour_dad": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "cfd62a6ab2738e8d",
+        "zh": "好。我盖上，免得凉了。"
+      }
+    ],
+    "pour_nodad": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "84f6a91a08a621a9",
+        "zh": "那爸爸呢？"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "81fe3e93d3ac50e3",
+        "zh": "爸爸现在不在。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "19df5b0864306ec7",
+        "zh": "那我倒一点我的给他。我个子小，肚子里盛不了多少。"
+      }
+    ],
+    "end_three2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ad722336ad697a25",
+        "zh": "清晨，门廊上躺着一只连指手套。红色的。另一只。"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "b347d3bf45d49c3e",
+        "zh": "坐下吃吧。"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "b2c8b002bce5c940",
+        "zh": "三只碗。妈妈摆得很慢，一只接一只。"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "84f6a91a08a621a9",
+        "zh": "那爸爸呢？"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9946b99d8612ac00",
+        "zh": "爸爸的事，我讲给你们听。我记得的一切。大声讲出来。"
+      }
+    ],
+    "pour_hungry": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9843acd296e6e071",
+        "zh": "我晚点再吃。做饭时我都尝了不少了。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0489b7dc41a423d9",
+        "zh": "她才没有。"
+      }
+    ],
+    "tell_ask": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "06399f16314339c8",
+        "zh": "讲讲爸爸的事吧。真的，一讲起来就暖和了。"
+      }
+    ],
+    "tell_ask2": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "865ac2771adf47b0",
+        "zh": "讲讲爸爸嘛！只讲开心的事。"
+      }
+    ],
+    "tell_ask3": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "84c7545dd7546ce1",
+        "zh": "今晚最后讲一个吧。随便讲点关于他的。"
+      }
+    ],
+    "tell0": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c0771e7fbb9d2ddc",
+        "zh": "妈，你还记得吗？你给他织了双连指手套，结果他头一天就弄丢了一只。"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "56534c7100cb88c7",
+        "zh": "头一个钟头就丢了。后来我都是三只一起织。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d1ed047f22dc9171",
+        "zh": "红色的！像红腹灰雀的肚皮一样！"
+      }
+    ],
+    "tell1": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8058d7ba4b23585d",
+        "zh": "我们给小船刷过漆。刷成绿色的。结果大半都刷我身上了。"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "202d50beeb50cd84",
+        "zh": "那条裤子我洗了三遍。小船都没你沾的漆多。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0b1b619b3e48036d",
+        "zh": "那带我去钓鱼吗？"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "42e00a8c1b65009f",
+        "zh": "也带你去。"
+      }
+    ],
+    "tell2": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1f424a123bb4c5c2",
+        "zh": "他说叫他起床的是那只公鸡。就画在杯子上的那只。"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "679845980ae1b274",
+        "zh": "可公鸡得靠我叫醒。总得有个人叫吧。"
+      }
+    ],
+    "tell3": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "fb2e4bd22699c726",
+        "zh": "小豆子出生时，爸爸把钟停住了。就停在四点二十分。"
+      },
+      {
+        "index": 1,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ded7bdb107b6efc9",
+        "zh": "我有那么重要吗？"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3634b27d9b403bbe",
+        "zh": "你是有那么大嗓门。"
+      }
+    ],
+    "tell4": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d9f387148cb34fc2",
+        "zh": "他在鸟屋上开了两个小窗。免得椋鸟吵架。"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9b4ff7234f288805",
+        "zh": "那儿从来没住进过一只鸟。可他每年春天都要去瞧瞧。"
+      }
+    ],
+    "tell5": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0d12853e989b34c9",
+        "zh": "纽拉奶奶说，爸爸当年被大鹅追得翻过了篱笆。"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8e63e5aff245395b",
+        "zh": "他跟我说是在检查绝缘子。在篱笆另一边检查。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "94da4c49dc9bb8fe",
+        "zh": "我也怕大鹅。这是咱们家遗传的。"
+      }
+    ],
+    "tell6": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c18e3f3e7681c41d",
+        "zh": "保温瓶上刻着“桥上，5月12日”。"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "194db7bc88fc9b88",
+        "zh": "他在那儿闷声站了足足十分钟。然后保温瓶掉了。他说：“行吧，这下你全知道了。”"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "598c1f41902e7a64",
+        "zh": "知道什么呀？"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a59fa1c2c7667f2a",
+        "zh": "全都知道，小豆子。"
+      }
+    ],
+    "tell7": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "70e9950f5acf048c",
+        "zh": "妈。他走的时候……我朝他吼了。"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7c2e222b925c4591",
+        "zh": "我说：你最好压根别回来。"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f07366075ee473ed",
+        "zh": "炉子噼啪作响。谁也没有动。"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d38be9b0587844fe",
+        "zh": "过来。"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "592cf641959b0906",
+        "zh": "听我说。人不会因为几句话就不见的。坏话不会，好话也不会。"
+      },
+      {
+        "index": 5,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d3646a651cd7feb1",
+        "zh": "要是会的话，头一年我就把你爸弄丢了。我当年冲他说过的话可狠着呢！"
+      },
+      {
+        "index": 6,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d63719795b4510ec",
+        "zh": "季沙，我昨天还骂你是鼻涕虫呢。你不也没丢嘛。"
+      }
+    ],
+    "tell_none": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6162ed787be13bf8",
+        "zh": "好吧。那咱们静一静。这也是咱们家遗传的。"
+      }
+    ],
+    "tale1": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4a848147786a0e6e",
+        "zh": "“山羊妈妈去林子里，临走叮嘱小羊们：谁来了都别开门。”"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "bdc145daec1d3ca0",
+        "zh": "“大灰狼来了。它说：快开门呀，乖孩子们，妈妈回来啦！”"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ee1ce837cace6414",
+        "zh": "那小羊呢？"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7370f170b5b8d73c",
+        "zh": "小羊们说：妈妈的声音轻柔，你的声音粗哑。走开，大灰狼。"
+      },
+      {
+        "index": 4,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "06126edb283843bd",
+        "zh": "真聪明。"
+      },
+      {
+        "index": 5,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "015d40b8a0603d54",
+        "zh": "“于是大灰狼跑去铺子里，吞了一大块粉笔。”好了，睡觉。"
+      },
+      {
+        "index": 6,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "184d146143364faa",
+        "zh": "干嘛要吃粉笔呀？！"
+      },
+      {
+        "index": 7,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8cf3e987a4c6a251",
+        "zh": "为了把声音变轻柔。我说了，快睡。"
+      }
+    ],
+    "play1": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "acbf77bf81f64f93",
+        "zh": "有灯，有墙，还有手。给我变小动物看吧！"
+      }
+    ],
+    "play1b": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d1eb5586eabf4581",
+        "zh": "再来变小动物吧！不过别变吓人的。"
+      }
+    ],
+    "play_good": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c01852f7add31112",
+        "zh": "真像！你快赶上爸爸了。不过爸爸还会学着吼呢。"
+      }
+    ],
+    "play_bad": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5cffdc2e85225996",
+        "zh": "这只小动物看着像生病了。不过我还是喜欢它。"
+      }
+    ],
+    "third": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "68010e1214940674",
+        "zh": "季沙。你有几只手？"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1732d081b5bdc7c7",
+        "zh": "两只。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7a5b6e8f4eab002d",
+        "zh": "两只都在这儿呢……那这只手是谁的？"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "92cc14d3ac17b764",
+        "zh": "好了。吃晚饭去。快点。"
+      }
+    ],
+    "n1_wake": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "b792a7a080e5bdd1",
+        "zh": "敲了三下。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5662f998332238d5",
+        "zh": "爸爸就是这样敲门的。"
+      }
+    ],
+    "n1_door": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "851f23a49aaa9783",
+        "zh": "嘘——"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "cb9ae37154df2db6",
+        "zh": "妈，那是……"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "df81e0c09cfaddc9",
+        "zh": "不是他。"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "17dd4b88fc31f3eb",
+        "zh": "你怎么知道？"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "637982514535403d",
+        "zh": "他有钥匙。"
+      }
+    ],
+    "n1_knock": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a3a8096db41d51c6",
+        "zh": "又来了。整整三下。不轻，也不重。"
+      },
+      {
+        "index": 1,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "eba232055bdb8a79",
+        "zh": "是爸爸回来了吗？"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "55d00ed0b29cd3ca",
+        "zh": "外面没人，小豆子。那是风。"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1c6571ef1b0d8cc5",
+        "zh": "风每次都敲三下吗？"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "be89d2522c4a3e84",
+        "zh": "真是有礼貌的风。"
+      }
+    ],
+    "n1_choice": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "bdcaa6ee94636421",
+        "zh": "明明只要问一声就行。"
+      },
+      {
+        "index": 1,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "ask",
+        "ru_sha256": "e972d613dc9c18ad",
+        "zh": "“爸爸？”"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "quiet",
+        "ru_sha256": "fc3f061cbeac38ba",
+        "zh": "不出声"
+      }
+    ],
+    "n1_ask": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3a87f431433b33da",
+        "zh": "爸爸？"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "04be93a153fdf65e",
+        "zh": "门外停止了呼吸。这么说，刚才一直在喘气。"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ee684f3b581c64a8",
+        "zh": "你干嘛……算了。算了。已经晚了。"
+      }
+    ],
+    "n1_quiet": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "e079381a9a9b7f7a",
+        "zh": "我们三个人站在那儿，屏住呼吸。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "049545ed422947f3",
+        "zh": "脚步声远去了。绕着房子。慢慢走过每一扇窗底下。"
+      }
+    ],
+    "n1_end": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "58e142caa70e53e7",
+        "zh": "到天亮前谁也没合眼。可大家都很努力想睡着。"
+      }
+    ],
+    "peep_n1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "2a6767122c8f1e75",
+        "zh": "雪。漆黑一片。一个人也没有。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "415e9b7efb3685f1",
+        "zh": "门廊上也没有脚印。"
+      }
+    ],
+    "d2_wake": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "fd943555610055c9",
+        "zh": "季沙！季沙，快起来！爸爸回来过了！"
+      }
+    ],
+    "d2_kitchen": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "fd1701810e2e551a",
+        "zh": "你看，碗空了！他全喝光了！"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "2e9fd11ee386d313",
+        "zh": "门一直锁着。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f68ec36b02095cbd",
+        "zh": "他有钥匙呀。妈妈亲口说的。"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ab5df625bc76dbd4",
+        "zh": "……"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "dca62a890b18c7fe",
+        "zh": "季沙，帮我去趟纽拉奶奶家吧？盐用完了，顺便再要点牛奶。她住第三根电杆后头。"
+      },
+      {
+        "index": 5,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "bf74d6149327f104",
+        "zh": "妈妈穿着爸爸的衬衫。袖口卷了三折。"
+      },
+      {
+        "index": 6,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4e38aaaff9019e9e",
+        "zh": "看什么？我的毛衣还没干呢。可你看，口袋里倒有收获。"
+      },
+      {
+        "index": 7,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7476084dd043d579",
+        "zh": "拿着，保险丝。他还一直贴着心口揣着呢。"
+      }
+    ],
+    "d2_eve": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "695993097a0aaf0b",
+        "zh": "盐！牛奶！你这哪是儿子，简直是个小奇迹！"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "598da2a313a4b459",
+        "zh": "纽拉奶奶怎么样？"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a0c2f2454e57cb98",
+        "zh": "她让我转告你，别等太久。"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ab5df625bc76dbd4",
+        "zh": "……"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9cbc12bc4d830b97",
+        "zh": "木柴在炉子边上。半小时后喝汤。"
+      }
+    ],
+    "d2_radio": [
+      {
+        "index": 0,
+        "speaker": "R",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "50ceb66cbfda2f73",
+        "zh": "……北线抢修班……刺啦……请家属……"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d8c6374f967ab46f",
+        "zh": "电池没电了。"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3ffb49471ad9b149",
+        "zh": "你昨天才换的。"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c3ac2dfc6188b4d5",
+        "zh": "那就是电池不好。"
+      }
+    ],
+    "d2_button": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ccfe83c0ff6fb6c7",
+        "zh": "第二个雪人可不是我堆的。怎么，堆得好看吗？"
+      }
+    ],
+    "d2_vera": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "2a4025b742b068fb",
+        "zh": "要是纽拉奶奶留你喝茶，就答应。要是留你多坐会儿，就说你还有事。"
+      }
+    ],
+    "d2_snow": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "712f3ef6949b126b",
+        "zh": "昨天还只有一个。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c6843ae633501b53",
+        "zh": "第二个系着妈妈的围裙。妈妈的围裙挂在厨房里。我刚才还看见了。"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "058aec3257ce4d1e",
+        "zh": "周围没有脚印。一个也没有。"
+      }
+    ],
+    "pole3": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6815b25f68274036",
+        "zh": "第三根。从这儿已经能看见纽拉奶奶家的烟囱了。"
+      }
+    ],
+    "nyura1": [
+      {
+        "index": 0,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7bcaf1ed603d5b4b",
+        "zh": "关上门，又不是夏天。季沙吧？长高了。还是我老得缩了一截。"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1caca85cf029368f",
+        "zh": "纽拉奶奶好。妈妈让我来借点盐。"
+      },
+      {
+        "index": 2,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ee6ccd22ab6243de",
+        "zh": "关在屋里十二天，盐这才刚用完。真会过日子。"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9d13b617fa01f88d",
+        "zh": "那儿……是科利亚爷爷吗？"
+      },
+      {
+        "index": 4,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4b0cee58a26b7f49",
+        "zh": "科利亚。科利亚，打个招呼呀。"
+      },
+      {
+        "index": 5,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c9329315aa615b6d",
+        "zh": "科利亚爷爷面朝墙坐着。"
+      },
+      {
+        "index": 6,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4ad8e692864b4534",
+        "zh": "他呀，不爱说话。"
+      }
+    ],
+    "nyura2": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4c6d8dde7d6921ef",
+        "zh": "妈妈说过，科利亚爷爷失踪了。还在我出生以前。"
+      },
+      {
+        "index": 1,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8d53e14db416a226",
+        "zh": "是失踪了。在上回“长冬”里。一夜之间来了就再也不走的冬天，都叫这个。"
+      },
+      {
+        "index": 2,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "2cf0e168a41b0fe4",
+        "zh": "到了二月，他来敲门了。我就开了。"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9a5da32465f94faf",
+        "zh": "可那根本不是他。"
+      },
+      {
+        "index": 4,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "e26bf6778793f4d0",
+        "zh": "我知道不是他。可至少我不是一个人。"
+      },
+      {
+        "index": 5,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3d483f5a33c284ed",
+        "zh": "听好了，电工。哪儿有人等，它就去哪儿。窗台上的灯、多摆的碗，都是在请它上门。"
+      },
+      {
+        "index": 6,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d5d3562a30f79827",
+        "zh": "它隔着墙听，可听不真切。没听清的就自己瞎编，破绽就在这儿。"
+      },
+      {
+        "index": 7,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "fa08c1a33586cfa1",
+        "zh": "那怎么赶走它？"
+      },
+      {
+        "index": 8,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c3da22bdcc78a989",
+        "zh": "电线一嗡鸣，它就聋了。那年冬天，电线三月才嗡鸣起来。可我二月就开了门。"
+      },
+      {
+        "index": 9,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0b6db9c0af4012b1",
+        "zh": "行了，愣着干嘛。盐在这儿，牛奶在这儿。这个也拿上，科利亚以前总爱备着些。"
+      }
+    ],
+    "nyura3": [
+      {
+        "index": 0,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "482ded51a2793148",
+        "zh": "趁着天亮快走吧。顺便告诉你妈：别等太久。她懂的。"
+      }
+    ],
+    "kolya1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1f83d3e4c7fec135",
+        "zh": "他面前摆着一碗汤，上面蒙着一层灰。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "dbddb6e90e17cbe5",
+        "zh": "他没喝。感觉他四十年里压根没动过。"
+      }
+    ],
+    "kolya2": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a7278f8833703ef8",
+        "zh": "纽拉奶奶。他没有眼睛。"
+      },
+      {
+        "index": 1,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6eba645b97e63cd7",
+        "zh": "有眼睛的。头十年我还记得长什么样，后来自己也淡忘了。"
+      }
+    ],
+    "pole4": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "75d1e37a48bcab4f",
+        "zh": "第四根。真怪，我居然记起来他是怎么干的了。手自己就记住了。"
+      }
+    ],
+    "gena1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5f558c1b98632be6",
+        "zh": "是根纳叔叔。爸爸抢修班的。他那副表情，像是下一秒就要讲笑话。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6aad914a09356620",
+        "zh": "手里攥着一个保险丝。本来是要送给谁的吧。"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "take",
+        "ru_sha256": "0fd422288b7d1e5b",
+        "zh": "拿走保险丝"
+      },
+      {
+        "index": 3,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "leave",
+        "ru_sha256": "8700c02cde59ff21",
+        "zh": "留着吧。这是他的"
+      }
+    ],
+    "gena_take": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "e49302209a75431f",
+        "zh": "我会还您的，根纳叔叔。我把它装到电杆上，照您原本打算的那样。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "dd44e348d80a0a46",
+        "zh": "我拂掉他帽子上的雪。他面朝城里的方向站着。他的家就在那儿。"
+      }
+    ],
+    "gena_leave": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "911e2920e78da307",
+        "zh": "我拂掉他帽子上的雪，继续往前走。"
+      }
+    ],
+    "gena1b": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3e06281f74f3ac70",
+        "zh": "根纳叔叔。一动不动。"
+      }
+    ],
+    "gena3": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5aaf5d6c866d158a",
+        "zh": "根纳叔叔的帽子在往下滴水。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "48e099b5ead4efc5",
+        "zh": "他周围的雪化了一圈。旁边亮着我修好的灯。"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0e90333e14871359",
+        "zh": "根纳叔叔，您别着急。这儿现在亮堂了。"
+      },
+      {
+        "index": 3,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "68506c9a9ff37ac0",
+        "zh": "他转过头来。很慢，像是在回想这动作该怎么做。"
+      }
+    ],
+    "gena3b": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c339ee5f054d4360",
+        "zh": "还在滴水。比上次滴得更勤了。"
+      }
+    ],
+    "gena2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1af603fd335593da",
+        "zh": "他刚才明明面朝城里。绝对是朝城里。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d1e21984b87c3c64",
+        "zh": "可现在他就站在路边，伸手指着路。"
+      }
+    ],
+    "pole5": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8452c6e71882c3d6",
+        "zh": "第五根。铁轨。列车还停在那儿。"
+      }
+    ],
+    "train_in": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f8feda53b34ddbdf",
+        "zh": "列车就是那一夜停住的。有人自己走了出去，有人留在了座位上。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "74339355d6ad09eb",
+        "zh": "所有人都在看着窗外。"
+      }
+    ],
+    "cond1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9b897c90a38f0959",
+        "zh": "女列车员。她递着一张车票，好像我马上就要坐下似的。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a436bb14aa1cc44c",
+        "zh": "车票上的座位，就在她旁边。"
+      }
+    ],
+    "seat1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c0f45bb3a060f177",
+        "zh": "闭着眼睛。睫毛上结了霜。还在笑。"
+      }
+    ],
+    "suitcase": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a47c901b4647724e",
+        "zh": "电工箱。备用件：两个保险丝。还有一个炖肉罐头，爸爸出门从不落下这东西。"
+      }
+    ],
+    "train_turn": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "63f82b5455cab631",
+        "zh": "刚才他们还在看着窗外。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "33449102a5661972",
+        "zh": "我只管走。镇定地往出口走。"
+      }
+    ],
+    "pole6": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5a0de5c059e4c329",
+        "zh": "第六根。线路走完一半了。"
+      }
+    ],
+    "storm1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c25484f9a73d6dd6",
+        "zh": "暴风雪。既看不见电杆，也看不见路。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "e00a79bd1b86f05a",
+        "zh": "今天不能再往前走了。得回家。"
+      }
+    ],
+    "storm2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a163884f0fadceae",
+        "zh": "我的脚印旁边还有一串。比我的大。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0bcbe5cbbc4b98d4",
+        "zh": "我一走，它们就跟着出现。"
+      }
+    ],
+    "storm_run": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3126273e622fb398",
+        "zh": "我一跑，脚印就不见了。连带着路也不见了。"
+      }
+    ],
+    "storm_end": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6ee6f390d199924e",
+        "zh": "电杆。在嗡鸣。那串脚印走到这儿就断了。"
+      },
+      {
+        "index": 1,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "thanks",
+        "ru_sha256": "7f624c1e487747a7",
+        "zh": "“谢谢”"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "quiet",
+        "ru_sha256": "1aa62c3ab7843070",
+        "zh": "一声不吭回家"
+      }
+    ],
+    "storm_thanks": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d34921bc56be01bb",
+        "zh": "谢谢。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6223b6426d9849bf",
+        "zh": "我身旁的雪陷下去一块。像是有人坐了下来。"
+      }
+    ],
+    "faint": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "bd47f63918bb6900",
+        "zh": "刚才有人背过我。他身上有雪的气味，还带一点烟味。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d258559999e4a15e",
+        "zh": "我在门廊上醒来。带的食材少了一半。"
+      }
+    ],
+    "eve_vera2": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "b9580ca0f1610334",
+        "zh": "知道我们俩怎么认识的吗？他在我窗底下修路灯，连着修了三个晚上。"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4b9ec3981875c8ed",
+        "zh": "修得真久。"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ba4fcb354d81270b",
+        "zh": "那盏路灯根本没坏。"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4bccd21bcae7ca25",
+        "zh": "第三个晚上，我端了碗汤出去。“下来吧，”我说，“电工，要凉了。”"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d9988fbfc829e45b",
+        "zh": "直到现在，我还是这么叫他。"
+      }
+    ],
+    "dom1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3ef892447198ac9e",
+        "zh": "炉子后头有谁叹了口气。小豆子说，那是家神。"
+      }
+    ],
+    "dom2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6d984e73e818f405",
+        "zh": "两点黄光。眨了一下。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1c06c1f223669c42",
+        "zh": "嘟嘟囔囔的，跟星期一的爸爸一个样。"
+      }
+    ],
+    "saucer": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6da9b4c82cd2b0d7",
+        "zh": "摆一小碟牛奶在炉子后头。别冷落了自家人。"
+      }
+    ],
+    "d2_table": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "bf640579376efc79",
+        "zh": "爸爸的碗摆上了吗？"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "e2f58fcb18c11b8f",
+        "zh": "纽拉奶奶说，多摆的碗就是在招它来。招那另一个。"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3e4615f7e51218c2",
+        "zh": "纽拉奶奶的话多着呢。"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "546d583e80d4bcf8",
+        "zh": "盛汤吧，季沙。你自己拿主意。"
+      }
+    ],
+    "tale2": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "38c855a5c0816fd0",
+        "zh": "“大灰狼又来了。声音变轻柔了，可它把爪子搭在窗台上，爪子是黑的。”"
+      },
+      {
+        "index": 1,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "368b02d4169a1f5a",
+        "zh": "它们又没开门！"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4da80d3d0aeb7f4e",
+        "zh": "“大灰狼跑去找磨坊主：往我爪子上撒点面粉。”"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "b4257d23f07697c4",
+        "zh": "磨坊主就撒了？"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "19d288c11c44e05b",
+        "zh": "他害怕，就撒了。"
+      },
+      {
+        "index": 5,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d38796cf5fd48db2",
+        "zh": "爪子白，也不代表就是妈妈的。"
+      },
+      {
+        "index": 6,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f96c154ea5864f50",
+        "zh": "聪明姑娘。记住这句话。"
+      }
+    ],
+    "n2_dom": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3973a3a3eeac9790",
+        "zh": "当。当当。不是敲门。是炉子后头的暖气管。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d256c0720c722cd9",
+        "zh": "是家神在叫醒我。说明有什么不对劲。"
+      }
+    ],
+    "n2_wake": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "217ad849ad04e949",
+        "zh": "厨房里有人在走动。"
+      }
+    ],
+    "n2_soup": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "232981d6cc4fee3b",
+        "zh": "是妈妈。手里端着爸爸的碗。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d156f323a8f8dc52",
+        "zh": "她把汤倒回锅里。倒得很慢，生怕碰出一点响动。"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "see",
+        "ru_sha256": "8fc9ab2eeb38ad7a",
+        "zh": "走进去"
+      },
+      {
+        "index": 3,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "hide",
+        "ru_sha256": "f18dac0e988c109d",
+        "zh": "悄悄退开"
+      }
+    ],
+    "n2_hide": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "579c616f692ad339",
+        "zh": "我踮着脚尖退开了。她不会想让我看见的。"
+      }
+    ],
+    "n2_voice": [
+      {
+        "index": 0,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "bf0e160c000aa4b6",
+        "zh": "儿子。"
+      },
+      {
+        "index": 1,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "83f0299332f51999",
+        "zh": "儿子，开门。是爸爸。"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "370cbf592d1db808",
+        "zh": "别动。"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c35f3d746b2c3080",
+        "zh": "是爸爸的声音。"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "53afe8251c732ae3",
+        "zh": "声音是爸爸的。"
+      },
+      {
+        "index": 5,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ef11f21384c9d80e",
+        "zh": "我能问问他吗？问只有爸爸知道的事。"
+      },
+      {
+        "index": 6,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "2b449c14900f01a7",
+        "zh": "问吧。别碰门。"
+      }
+    ],
+    "peep1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7df1dc09b5f34439",
+        "zh": "大衣。纽扣。双手。像沾了面粉一样白。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ec9d6347fe16060c",
+        "zh": "看不见脸。还在更高处。"
+      }
+    ],
+    "peep2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ac1c479729cef27a",
+        "zh": "一片漆黑。它用手掌捂住了猫眼。"
+      }
+    ],
+    "open_warn": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f66c22a94709f89e",
+        "zh": "季沙。把手。拿开。"
+      },
+      {
+        "index": 1,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "stop",
+        "ru_sha256": "38d86a2e6250a165",
+        "zh": "从门边退开"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "open",
+        "ru_sha256": "ea1f40824607e0d1",
+        "zh": "开门"
+      }
+    ],
+    "open_bad": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d8436291ce169c84",
+        "zh": "门锁咔哒一响。"
+      },
+      {
+        "index": 1,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "fdb833d14cffadc0",
+        "zh": "这就好，儿子。我回家了。"
+      }
+    ],
+    "end_open_dad": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d8436291ce169c84",
+        "zh": "门锁咔哒一响。"
+      },
+      {
+        "index": 1,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9294e8768691063d",
+        "zh": "是在等……电工吗？"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "e19317f6c42bbb9e",
+        "zh": "他浑身是雪。手上只戴着一只连指手套。红色的。"
+      }
+    ],
+    "end_guest": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d8436291ce169c84",
+        "zh": "门锁咔哒一响。"
+      },
+      {
+        "index": 1,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "fdb833d14cffadc0",
+        "zh": "这就好，儿子。我回家了。"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3b088c562b4abbca",
+        "zh": "外面另一个还敲了很久。我们把收音机声音调大了。"
+      }
+    ],
+    "open_bad2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5a10bf4470b8bfa3",
+        "zh": "桌上摆着五人份的碗。谁也不记得是谁摆的。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5542f5fa881dd0e6",
+        "zh": "我们在吃。它没吃。它在学怎么拿勺子。"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f92344ac24df3067",
+        "zh": "不对。不是这样。我还没开门。我还站在门前，手正搭在门锁上。"
+      }
+    ],
+    "ans_right": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d95daea72c092ee3",
+        "zh": "对。我本子上就是这么写的。"
+      }
+    ],
+    "ans_wrong": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "80bfd7990fe68a90",
+        "zh": "不对。这一行是我亲手改回来的。它在重复那个错误。"
+      }
+    ],
+    "ans_evade": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7ce3a8e810e08028",
+        "zh": "它没有回答。"
+      }
+    ],
+    "n2_end": [
+      {
+        "index": 0,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5fa53b6d2cd6ee1c",
+        "zh": "没关系，儿子。我等着。我最会等了。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4d12bc28052611b2",
+        "zh": "脚步声。经过厨房。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5d64cea25873ccb3",
+        "zh": "季沙……我的画呢？"
+      }
+    ],
+    "n2_draw": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5b3f2d462c44ea12",
+        "zh": "画原本贴在里面。脸朝外。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "51e9e4ca93f143f3",
+        "zh": "现在贴在外面了。脸朝着我们。"
+      }
+    ],
+    "n2_out": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "fd43313261566fc6",
+        "zh": "画从玻璃上揭了下来，朝黑暗里去了。离地两米高。"
+      }
+    ],
+    "btn_door": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "02a8edff162db6bf",
+        "zh": "我只看一眼。他肯定冻坏了。"
+      }
+    ],
+    "btn_door2": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "e4168ddc4e10c7fd",
+        "zh": "走吧。手都冰透了。"
+      },
+      {
+        "index": 1,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3a385f00837acec6",
+        "zh": "家里也冷。我就想，有什么区别呢。"
+      }
+    ],
+    "d3_wake": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "950a070470333af0",
+        "zh": "季沙。今天我可以不摆爸爸的碗了吗？"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "01330bfb1d9b919d",
+        "zh": "为什么？"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9d3ae34c32a221c0",
+        "zh": "他昨晚说话不对。爸爸都叫你“季什卡”，可这个叫“儿子”。"
+      }
+    ],
+    "d3_vera": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "33c74005b4453b60",
+        "zh": "我不道别。我只说：晚饭前回来。"
+      }
+    ],
+    "d3_button": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "30411121daf7f893",
+        "zh": "要是见到爸爸，你跟他说，我把他的碗洗干净了。"
+      }
+    ],
+    "d3_dom": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "21800d7645ed70cf",
+        "zh": "小碟子空了。里面放着一个保险丝。"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "996e5957c22bd8c3",
+        "zh": "谢谢您，老当家。"
+      }
+    ],
+    "d3_snow": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4c364a4bcab29a80",
+        "zh": "四个。手牵着手。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4287ff506b24975e",
+        "zh": "爸爸、妈妈、我。还有小豆子，个子最小。"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1ea5bdc5e331d807",
+        "zh": "不是我们在等它。是它在等我们。"
+      }
+    ],
+    "pole7": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "cb083ceabd0e1487",
+        "zh": "第七根。再往前就是森林。"
+      }
+    ],
+    "bag": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "740b10e67a602d43",
+        "zh": "爸爸的包。两个保险丝、一卷电线，还有一颗糖。他身上总给小豆子揣着糖。"
+      }
+    ],
+    "pole8": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8d3eef2c075fd2f9",
+        "zh": "第八根。森林在仔细听着。就让它听嗡鸣吧。"
+      }
+    ],
+    "ski1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1ee1213f21065b68",
+        "zh": "一个滑雪的姑娘。她脱下滑雪板拿在手里，面朝森林：有人从那边喊了她。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4f674ab3a0db1279",
+        "zh": "她口袋里露出一截保险丝。是爸爸的，缠着蓝色绝缘胶带。他给了她一个，以防万一。"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "take",
+        "ru_sha256": "84275ced4499a5fe",
+        "zh": "拿走。现在就是那个“万一”。"
+      },
+      {
+        "index": 3,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "leave",
+        "ru_sha256": "866a8e444a7ca186",
+        "zh": "不去动它"
+      }
+    ],
+    "ski_take": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8dc8e88bebc4ea90",
+        "zh": "他本来能把您带回去的。要是您没有回头的话。"
+      }
+    ],
+    "ski_leave": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d372eb06755056c8",
+        "zh": "还是留给她吧。"
+      }
+    ],
+    "ski2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "25135192d5e0e564",
+        "zh": "她原本面朝森林。现在却望向了电线。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "572305446e48cddd",
+        "zh": "电线在嗡鸣。也许这样她会暖和一点。"
+      }
+    ],
+    "ride": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "dd78a82075a33be4",
+        "zh": "路结冰了。一路下坡直通家里。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5aa81b9756d60415",
+        "zh": "爸爸说过：拐弯的时候身子往里斜，别的什么都别管。"
+      }
+    ],
+    "ride_end": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "899a2d7d41c515c8",
+        "zh": "我笑出声了。从那个星期四以来，这是头一回。"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7359b6527bea0327",
+        "zh": "爸，再来一次。"
+      }
+    ],
+    "pole9": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1ac19fb406f8286a",
+        "zh": "第九根。"
+      }
+    ],
+    "pole10": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "df69ebe8f8631e2d",
+        "zh": "第十根。爸爸说过，走到第十根的时候总会想坐下歇歇。绝对不能坐。"
+      }
+    ],
+    "pole11": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "873ca18949c65a88",
+        "zh": "第十一根。检修车厢亮着光。有人留了盏灯。"
+      }
+    ],
+    "pole12": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a62bad9d72c42220",
+        "zh": "第十二根。爸爸管段上的最后一根。"
+      }
+    ],
+    "wagon_in": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "103de0faf21b977f",
+        "zh": "是爸爸的味道。机油、烟草、潮湿的羊毛。却一个人也没有。"
+      }
+    ],
+    "diary": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "fe9335d12f7bf57b",
+        "zh": "“第三天。根卡的妻子喊他。从森林里喊的。可他妻子在城里。”"
+      },
+      {
+        "index": 1,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ab99ef95d74e8da9",
+        "zh": "“第六天。薇拉在喊我。她说：回家吧，汤煮好了。薇拉只会说：下来吧，电工，要凉了。”"
+      },
+      {
+        "index": 2,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8c328b44b9145f91",
+        "zh": "“第九天。它披着别人的话。但总会弄混细节。我抓着细节不放。”"
+      },
+      {
+        "index": 3,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "642d65fd95504a55",
+        "zh": "“我去远处的变电站，从那头合闸。这头就留给哪个聪明人来合吧。”"
+      },
+      {
+        "index": 4,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "213c0dade97eb873",
+        "zh": "“钥匙我留在这儿。要是回去的不是我，绝不能让它有钥匙。”"
+      }
+    ],
+    "key": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "339772b399e69601",
+        "zh": "爸爸的家门钥匙。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d18d10897ddeb6dc",
+        "zh": "也就是说，就算他回来了，也只能敲门。"
+      }
+    ],
+    "locker": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ed9b101a1844a544",
+        "zh": "抹布、螺母，还有一个完好的保险丝。"
+      }
+    ],
+    "switch_all": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "847eda3e3dd95bfd",
+        "zh": "十二盏指示灯。全都亮着。"
+      }
+    ],
+    "switch_part": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "09f41906c5405d94",
+        "zh": "十二盏指示灯。没有全亮。"
+      }
+    ],
+    "switch_hang": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "41fc269882ac7d44",
+        "zh": "总闸太沉了。我整个人都挂了上去。"
+      }
+    ],
+    "switch_hum": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1d97009dbc656b6a",
+        "zh": "嗡鸣起来了。声音不大。就像有个大个子叹了口气，决定继续活下去。"
+      }
+    ],
+    "switch_hole": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1fb3522726b32aa5",
+        "zh": "线路嗡鸣起来，又顿住了。满是缺口的嗡鸣。但总比死寂强。"
+      }
+    ],
+    "d3_go": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5d13bdbb41c4ae16",
+        "zh": "现在回家。赶晚饭。"
+      }
+    ],
+    "d3_eve": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "50c4cf46da5d2a5d",
+        "zh": "你回来了。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "82d0efd3f9cedad3",
+        "zh": "妈妈攥着我的衣领没松手。大概是忘了。"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "61aa668571220222",
+        "zh": "她穿着那件蓝色连衣裙。我只在照片里见过。"
+      }
+    ],
+    "eve_vera3": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "224d693dd87dbe67",
+        "zh": "你穿得真好看。"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "cbc6ce11aad67e9a",
+        "zh": "当初给他端汤到路灯下时，我穿的就是这件。让他瞧清楚该往哪儿走。"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "19a24abb1a4cea66",
+        "zh": "他把钥匙留下了？"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d330a91ec4669392",
+        "zh": "为了不让另一个进来。"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "731918917b900017",
+        "zh": "傻瓜。我那聪明的傻瓜。"
+      }
+    ],
+    "d3_table": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c9ace28ae65e3da5",
+        "zh": "摆几只碗，小当家？"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5790a3082579deea",
+        "zh": "她是真的在问我。"
+      }
+    ],
+    "tale3": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "88a4299d9dc392b1",
+        "zh": "“大灰狼把白爪子搭在窗台上。声音又轻柔，爪子又是白的。小羊们就开了门。”"
+      },
+      {
+        "index": 1,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ac79a4c319e2606d",
+        "zh": "然后它把它们全吃了。"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "792e41798f920337",
+        "zh": "除了最小的那只。最小的那只躲进了钟里。"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7ed9fb3f58ea8220",
+        "zh": "那要是回来的是爸爸呢？真正的爸爸？"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "02ade29978724107",
+        "zh": "那他就会敲门。然后一直等，等到大家认出他为止。"
+      }
+    ],
+    "n3_one": [
+      {
+        "index": 0,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "eed8c7e453ad60ac",
+        "zh": "儿子。我回来了。线路在嗡鸣，我听见了。干得好。"
+      }
+    ],
+    "n3_peep": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "e217e3e95896d64c",
+        "zh": "它戴上了一张脸。"
+      }
+    ],
+    "n3_two": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ad112b238b86d2b5",
+        "zh": "敲门声。可眼前这个站着一动不动。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3267e6dee25b4ee8",
+        "zh": "门外有两个。"
+      }
+    ],
+    "n3_two2": [
+      {
+        "index": 0,
+        "speaker": "L",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "aa328170c73005aa",
+        "zh": "季沙，别听他的。"
+      },
+      {
+        "index": 1,
+        "speaker": "M",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "929bbe85c51e0556",
+        "zh": "别听他的。开门。"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d222c18dfe83439b",
+        "zh": "外面有两个爸爸。"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "87996a0e603d82b3",
+        "zh": "外面只有一个爸爸。或者一个也没有。"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "49dbc9a34978b053",
+        "zh": "猫眼结冰了。季沙，你来问。你全都记下来了。"
+      }
+    ],
+    "n3_ask7": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0f183b93555ea3f8",
+        "zh": "这句话没人听见过。除了他。"
+      }
+    ],
+    "n3_hum": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8aa0c83baf2be3f0",
+        "zh": "灯猛地亮了。墙壁、地板、牙齿里——全是嗡鸣。"
+      },
+      {
+        "index": 1,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7e90596155589509",
+        "zh": "儿子，开门，是爸……爸……爸……"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "bdf8153d9d562aad",
+        "zh": "其中一个声音停了。"
+      }
+    ],
+    "end_shake": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9a37a98a09764bf1",
+        "zh": "他跺了两下脚，抖落身上的雪。只有爸爸会这样跺脚。"
+      }
+    ],
+    "end_four": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "48758fe351f528b8",
+        "zh": "下来吧，电工。要凉了。"
+      },
+      {
+        "index": 1,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1b4b4ad42d187c47",
+        "zh": "薇尔卡……"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "3f43da3bfdada939",
+        "zh": "爸。我那天……"
+      },
+      {
+        "index": 3,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a4378a92c05d3373",
+        "zh": "我知道，季什卡。我也是。咱们去钓鱼。"
+      },
+      {
+        "index": 4,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "342f69341ddcd734",
+        "zh": "我还把你的碗洗干净啦！"
+      }
+    ],
+    "end_four_cold": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "48758fe351f528b8",
+        "zh": "下来吧，电工。要凉了。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "f6eed28dd2dc9a3a",
+        "zh": "我们一家四口坐在一起喝汤。他看着我。我低头看着碗。"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d09b6cce41c2479b",
+        "zh": "他始终没问。我也始终没说。"
+      }
+    ],
+    "end_guest2": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "c94d516cc2d0daa6",
+        "zh": "爸爸，吃吧。"
+      },
+      {
+        "index": 1,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "74ddf2e579f5ff0d",
+        "zh": "我在吃呢，女儿。"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "83960073217f4cbf",
+        "zh": "妈妈在笑。小豆子在笑。他也在笑，他只会这样。"
+      },
+      {
+        "index": 3,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6a82eb616b262d1c",
+        "zh": "很暖和。再也没人敲门了。"
+      },
+      {
+        "index": 4,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "326bb823da0edfc0",
+        "zh": "那只手套是什么颜色的来着？"
+      }
+    ],
+    "end_three": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5526dadfffc1d993",
+        "zh": "我从门锁上收回了手。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "1368d14633d2d300",
+        "zh": "他们一直敲到天亮。先是两个。后来是一个。最后谁也没了。"
+      }
+    ],
+    "end_hum": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7de467e4994e82c5",
+        "zh": "是谁把线路修通的？"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "0c69c2249adc3a99",
+        "zh": "我。"
+      },
+      {
+        "index": 2,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4c7bdca5f7443e1d",
+        "zh": "你一个人？"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "b6f63046025006eb",
+        "zh": "你全用粉笔写在那儿了。"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "27dc99bbb673505a",
+        "zh": "喝汤了，两位电工。要凉了。"
+      },
+      {
+        "index": 5,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "77d77b4998ef81c3",
+        "zh": "窗外的雪停了。我过了一会儿才听出那是什么声音。屋檐在滴水。"
+      }
+    ],
+    "look_calendar": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ecccb1153ff8ef7e",
+        "zh": "十二号。爸爸走的那天，妈妈就不撕日历了。后来又开始撕了。"
+      }
+    ],
+    "look_calendar2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "dc09e8099a879b00",
+        "zh": "十三号。日历页撕得笔直，像拿尺子比着似的。妈妈一担心，做什么都要弄得齐齐整整。"
+      }
+    ],
+    "look_calendar3": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9caa25ca642cdfac",
+        "zh": "十四号。日历页底下露出了墙面。那里的墙纸比周围更鲜亮。"
+      }
+    ],
+    "look_fridge": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "24f3c93c9f3d8369",
+        "zh": "冰箱断电了。如今它倒成了厨房里最暖和的地方。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "a9a05cbdf317299f",
+        "zh": "爸爸的字条，还是秋天留的：“季沙，把炉灰倒了。晚饭前回来。”"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "01d9ae92263c280e",
+        "zh": "炉灰我那次没倒。妈妈也一直没把字条拿下来。"
+      }
+    ],
+    "look_wedding": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "57bdfc4004e508c7",
+        "zh": "妈妈和爸爸。爸爸眨眼了。妈妈说，这是拍得最好的一张。"
+      }
+    ],
+    "look_coat": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "7a06bd9dd6767178",
+        "zh": "爸爸的旧外套。有时候走过去，我会以为那就是他。"
+      }
+    ],
+    "look_toybox": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "20da5cb44b769805",
+        "zh": "积木，皮球。小兔子在床上睡觉：它的耳朵已经重新缝过三回了。"
+      }
+    ],
+    "look_window_kids": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d7309216574cd1e9",
+        "zh": "雪都堆到窗台了。"
+      }
+    ],
+    "look_window_kids3": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4e04ca7610bc73e7",
+        "zh": "玻璃上结了冰。冰里印着一只手掌。"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "db1b282af767f84d",
+        "zh": "是从外面按上去的。"
+      }
+    ],
+    "look_window_kitchen": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "9951450028e8760a",
+        "zh": "油灯亮着。蜡笔画的爸爸正望着外面。"
+      }
+    ],
+    "look_window_empty": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "8238c9125ac29443",
+        "zh": "油灯亮着。玻璃上还留着四小块橡皮泥。"
+      }
+    ],
+    "look_sink": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "01e738dcb8bc67e4",
+        "zh": "停水了。只能化雪用。小豆子说，现在的茶一股院子味儿。"
+      }
+    ],
+    "look_shelf": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "4e8b1f5178c959e6",
+        "zh": "腌黄瓜、腌番茄，还有一个罐子，上面写着“不记得了”。"
+      }
+    ],
+    "look_desk": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "5f25811e138b5ad4",
+        "zh": "蜡笔。黄色的那根磨得只剩底了。全拿去画安全帽了。"
+      }
+    ],
+    "look_map": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "12d6d6f2b0a6ddb2",
+        "zh": "爸爸的管段。十二个圆点，最后一个画了圈。"
+      }
+    ],
+    "look_samovar": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "ca978b27a6614b29",
+        "zh": "茶炊。纽拉奶奶每次都倒两杯茶。第二杯永远是满的。"
+      }
+    ],
+    "look_sign": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "6b72bb4e6d2fa017",
+        "zh": "“当心火车”。如今倒是火车自己比谁都当心。"
+      }
+    ],
+    "look_sled": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "d1a5a95dbff83aab",
+        "zh": "雪橇。爸爸以前拿它拉过我。后来拉小豆子。现在换我拉木柴了。"
+      }
+    ],
+    "look_shed": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru_sha256": "2fc9be7c6c3306cf",
+        "zh": "杂物棚的锁得踹一脚才开。爸爸教我的。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6236 @@
+{
+  "schema_version": "1.0",
+  "unity_version": "6000.3.25f1",
+  "build_guid": "11d0d482b8274a828e75cd4c747613a7",
+  "story_sha256": "8a7409c77182f76bb1442e1bde555aefa5daa79a1486309defa724530822a6e6",
+  "ui": {
+    "n_tisha": {
+      "key": "n_tisha",
+      "ru": "Тиша",
+      "en": "Tisha",
+      "ru_sha256": "0a96855bf554a6a1"
+    },
+    "n_button": {
+      "key": "n_button",
+      "ru": "Фасолька",
+      "en": "Bean",
+      "ru_sha256": "12d69eb43431d707"
+    },
+    "n_vera": {
+      "key": "n_vera",
+      "ru": "Мама",
+      "en": "Mom",
+      "ru_sha256": "c23c363d01c810c2"
+    },
+    "n_nyura": {
+      "key": "n_nyura",
+      "ru": "Баба Нюра",
+      "en": "Granny Nyura",
+      "ru_sha256": "692ec98006dc7748"
+    },
+    "n_dad": {
+      "key": "n_dad",
+      "ru": "Папа",
+      "en": "Dad",
+      "ru_sha256": "8271499825185436"
+    },
+    "n_voice": {
+      "key": "n_voice",
+      "ru": "Голос за дверью",
+      "en": "Voice behind the door",
+      "ru_sha256": "67ee36fba8ca45de"
+    },
+    "n_radio": {
+      "key": "n_radio",
+      "ru": "Радио",
+      "en": "Radio",
+      "ru_sha256": "f08e8c24721cd3f4"
+    },
+    "p_radio": {
+      "key": "p_radio",
+      "ru": "Радио",
+      "en": "Radio",
+      "ru_sha256": "f08e8c24721cd3f4"
+    },
+    "n_left": {
+      "key": "n_left",
+      "ru": "Голос слева",
+      "en": "Voice on the left",
+      "ru_sha256": "664ed2f156c1c281"
+    },
+    "n_right": {
+      "key": "n_right",
+      "ru": "Голос справа",
+      "en": "Voice on the right",
+      "ru_sha256": "889a796af5fcb993"
+    },
+    "m_continue": {
+      "key": "m_continue",
+      "ru": "Продолжить",
+      "en": "Continue",
+      "ru_sha256": "a42aee58d60a7d2a"
+    },
+    "m_new": {
+      "key": "m_new",
+      "ru": "Новая игра",
+      "en": "New game",
+      "ru_sha256": "6f7120a639d37d26"
+    },
+    "m_settings": {
+      "key": "m_settings",
+      "ru": "Настройки",
+      "en": "Settings",
+      "ru_sha256": "985b5e0f2ccf1ba0"
+    },
+    "m_credits": {
+      "key": "m_credits",
+      "ru": "Кто всё это сделал",
+      "en": "Credits",
+      "ru_sha256": "8327992a1283ac95"
+    },
+    "m_mail": {
+      "key": "m_mail",
+      "ru": "Написать автору",
+      "en": "Write to the author",
+      "ru_sha256": "86f4d9a055578531"
+    },
+    "m_mail_head": {
+      "key": "m_mail_head",
+      "ru": "Баг или пара слов:",
+      "en": "A bug or a few words:",
+      "ru_sha256": "bbe17c20ccb6baf9"
+    },
+    "m_mail_open": {
+      "key": "m_mail_open",
+      "ru": "Открыть почту",
+      "en": "Open mail",
+      "ru_sha256": "755777a303a9e5d8"
+    },
+    "m_mail_copy": {
+      "key": "m_mail_copy",
+      "ru": "Скопировать адрес",
+      "en": "Copy the address",
+      "ru_sha256": "72a7549bb18f19ed"
+    },
+    "m_mail_done": {
+      "key": "m_mail_done",
+      "ru": "Адрес скопирован",
+      "en": "Address copied",
+      "ru_sha256": "7e435df8634ecfd2"
+    },
+    "m_mail_subj": {
+      "key": "m_mail_subj",
+      "ru": "Суп на четверых",
+      "en": "Soup for Four",
+      "ru_sha256": "221cf5001897be49"
+    },
+    "m_quit": {
+      "key": "m_quit",
+      "ru": "Выйти",
+      "en": "Quit",
+      "ru_sha256": "5690c2e63b9da5a0"
+    },
+    "m_resume": {
+      "key": "m_resume",
+      "ru": "Вернуться",
+      "en": "Resume",
+      "ru_sha256": "6c99e7d8fbd8fa26"
+    },
+    "m_menu": {
+      "key": "m_menu",
+      "ru": "В главное меню",
+      "en": "Main menu",
+      "ru_sha256": "172b0bc2ff3aa305"
+    },
+    "m_back": {
+      "key": "m_back",
+      "ru": "Назад",
+      "en": "Back",
+      "ru_sha256": "1a9fb1f3cf8e189a"
+    },
+    "m_lang": {
+      "key": "m_lang",
+      "ru": "Язык: русский",
+      "en": "Language: English",
+      "ru_sha256": "387355e01ec7c14b"
+    },
+    "m_music": {
+      "key": "m_music",
+      "ru": "Музыка",
+      "en": "Music",
+      "ru_sha256": "26d99df6eab5da7c"
+    },
+    "m_sfx": {
+      "key": "m_sfx",
+      "ru": "Звуки",
+      "en": "Sounds",
+      "ru_sha256": "e1fc9e9c739a5cf9"
+    },
+    "m_voice": {
+      "key": "m_voice",
+      "ru": "Голоса",
+      "en": "Voices",
+      "ru_sha256": "7de3ed20e3dbdbe2"
+    },
+    "m_bright": {
+      "key": "m_bright",
+      "ru": "Яркость",
+      "en": "Brightness",
+      "ru_sha256": "94b0411574ad071e"
+    },
+    "m_fps": {
+      "key": "m_fps",
+      "ru": "Кадров в секунду",
+      "en": "Frames per second",
+      "ru_sha256": "31c42b0fc3eaaeef"
+    },
+    "m_full": {
+      "key": "m_full",
+      "ru": "Во весь экран",
+      "en": "Fullscreen",
+      "ru_sha256": "10818ec5a4cad749"
+    },
+    "m_on": {
+      "key": "m_on",
+      "ru": "да",
+      "en": "on",
+      "ru_sha256": "cdc5ed90cb4b9a75"
+    },
+    "m_off": {
+      "key": "m_off",
+      "ru": "нет",
+      "en": "off",
+      "ru_sha256": "dc9337ff5b423e68"
+    },
+    "m_paused": {
+      "key": "m_paused",
+      "ru": "Пауза",
+      "en": "Paused",
+      "ru_sha256": "65530fd463eac0be"
+    },
+    "m_sure": {
+      "key": "m_sure",
+      "ru": "Начать заново? Прошлое сохранение сотрётся.",
+      "en": "Start over? The old save will be lost.",
+      "ru_sha256": "93ce53acfed62304"
+    },
+    "m_yes": {
+      "key": "m_yes",
+      "ru": "Начать",
+      "en": "Start over",
+      "ru_sha256": "4bf43dbdc5e2a046"
+    },
+    "m_no": {
+      "key": "m_no",
+      "ru": "Нет, оставить",
+      "en": "No, keep it",
+      "ru_sha256": "c447f16d5800141b"
+    },
+    "m_help": {
+      "key": "m_help",
+      "ru": "Tab: тетрадь с воспоминаниями",
+      "en": "Tab: the notebook of memories",
+      "ru_sha256": "a4b7cf1eb912afff"
+    },
+    "m_help_pad": {
+      "key": "m_help_pad",
+      "ru": "Y: тетрадь с воспоминаниями",
+      "en": "Y: the notebook of memories",
+      "ru_sha256": "66985ce4c28c9d17"
+    },
+    "m_ctrl": {
+      "key": "m_ctrl",
+      "ru": "Управление",
+      "en": "Controls",
+      "ru_sha256": "a4bba03c40fd1c0a"
+    },
+    "h_walk": {
+      "key": "h_walk",
+      "ru": "WASD или стрелки: идти",
+      "en": "WASD or arrows: walk",
+      "ru_sha256": "05b0bc5b2feeb09a"
+    },
+    "h_walk_pad": {
+      "key": "h_walk_pad",
+      "ru": "Левый стик: идти",
+      "en": "Left stick: walk",
+      "ru_sha256": "a5479564557f73b9"
+    },
+    "h_book": {
+      "key": "h_book",
+      "ru": "Tab: открыть тетрадь",
+      "en": "Tab: open the notebook",
+      "ru_sha256": "91419c88ea578cda"
+    },
+    "h_book_pad": {
+      "key": "h_book_pad",
+      "ru": "Y: открыть тетрадь",
+      "en": "Y: open the notebook",
+      "ru_sha256": "9da2f21544dc4373"
+    },
+    "h_ride": {
+      "key": "h_ride",
+      "ru": "A и D: наклоняться. W: быстрее",
+      "en": "A and D: lean. W: faster",
+      "ru_sha256": "55f50546872a1bee"
+    },
+    "h_ride_pad": {
+      "key": "h_ride_pad",
+      "ru": "Левый стик: наклоняться. Вперёд: быстрее",
+      "en": "Left stick: lean. Forward: faster",
+      "ru_sha256": "2ae53709fb23f72d"
+    },
+    "h_run": {
+      "key": "h_run",
+      "ru": "Shift: бежать. Бегом мёрзнешь быстрее",
+      "en": "Shift: run. Running makes you colder",
+      "ru_sha256": "ff36c38be451a0cf"
+    },
+    "h_run_pad": {
+      "key": "h_run_pad",
+      "ru": "X или правый курок: бежать. Бегом мёрзнешь быстрее",
+      "en": "X or right trigger: run. Running makes you colder",
+      "ru_sha256": "2c56861f145de9f1"
+    },
+    "ctrl_a": {
+      "key": "ctrl_a",
+      "ru": "Идти\\nБежать\\nДействие, дальше\\nНазад\\nТетрадь\\nПауза",
+      "en": "Walk\\nRun\\nUse, next\\nBack\\nNotebook\\nPause",
+      "ru_sha256": "1cb64cb39b99f116"
+    },
+    "ctrl_b": {
+      "key": "ctrl_b",
+      "ru": "WASD, стрелки\\nShift\\nE, Пробел, мышь\\nEsc, правая кнопка\\nTab, Q\\nEsc",
+      "en": "WASD, arrows\\nShift\\nE, Space, mouse\\nEsc, right button\\nTab, Q\\nEsc",
+      "ru_sha256": "d363533473379a20"
+    },
+    "ctrl_c": {
+      "key": "ctrl_c",
+      "ru": "Левый стик\\nX, правый курок\\nA\\nB\\nY\\nStart",
+      "en": "Left stick\\nX, right trigger\\nA\\nB\\nY\\nStart",
+      "ru_sha256": "5e38a2e2e20c612c"
+    },
+    "ctrl_k": {
+      "key": "ctrl_k",
+      "ru": "Клавиатура и мышь",
+      "en": "Keyboard and mouse",
+      "ru_sha256": "3634cc3b67ce3264"
+    },
+    "ctrl_p": {
+      "key": "ctrl_p",
+      "ru": "Геймпад",
+      "en": "Gamepad",
+      "ru_sha256": "1ccc4f663c36a5e6"
+    },
+    "warn_t": {
+      "key": "warn_t",
+      "ru": "Прежде чем войти",
+      "en": "Before you come in",
+      "ru_sha256": "36f9cf35a6d5c0f4"
+    },
+    "warn": {
+      "key": "warn",
+      "ru": "Эта игра о семье, в которой пропал близкий человек.\\nЗдесь темно, холодно и иногда страшно, но нет ни крови, ни погонь.\\nЕсли тема для вас свежая, берегите себя. Суп подождёт.",
+      "en": "This is a game about a family with someone missing.\\nIt gets dark, cold and sometimes frightening, but there is no blood and nobody chases you.\\nIf this is close to home, take care of yourself. The soup will wait.",
+      "ru_sha256": "cae7472de3b3f738"
+    },
+    "saved": {
+      "key": "saved",
+      "ru": "Записано в тетрадь",
+      "en": "Written down",
+      "ru_sha256": "3b3a95497ee298b7"
+    },
+    "hud_wood": {
+      "key": "hud_wood",
+      "ru": "Дрова",
+      "en": "Wood",
+      "ru_sha256": "569ffa58fa2a8521"
+    },
+    "hud_food": {
+      "key": "hud_food",
+      "ru": "Припасы",
+      "en": "Food",
+      "ru_sha256": "01ecce87f723eafa"
+    },
+    "hud_fuse": {
+      "key": "hud_fuse",
+      "ru": "Предохранители",
+      "en": "Fuses",
+      "ru_sha256": "0fc4f3357b077055"
+    },
+    "intro1": {
+      "key": "intro1",
+      "ru": "Зима пришла в среду. В октябре.",
+      "en": "Winter came on a Wednesday. In October.",
+      "ru_sha256": "7da7730fa728e18b"
+    },
+    "intro2": {
+      "key": "intro2",
+      "ru": "В четверг папа ушёл чинить линию.\\nСказал: к ужину буду.",
+      "en": "On Thursday Dad left to fix the power line.\\n\"Back by supper,\" he said.",
+      "ru_sha256": "8e4bc2be75992b2d"
+    },
+    "intro3": {
+      "key": "intro3",
+      "ru": "Сегодня двенадцатый ужин.",
+      "en": "Tonight is the twelfth supper.",
+      "ru_sha256": "1e141b9f43807cca"
+    },
+    "day1": {
+      "key": "day1",
+      "ru": "День двенадцатый",
+      "en": "Day Twelve",
+      "ru_sha256": "b4e63deb0f758705"
+    },
+    "day1s": {
+      "key": "day1s",
+      "ru": "надежда",
+      "en": "hope",
+      "ru_sha256": "b4114869e2d41750"
+    },
+    "day2": {
+      "key": "day2",
+      "ru": "День тринадцатый",
+      "en": "Day Thirteen",
+      "ru_sha256": "4b53712bc0ce5120"
+    },
+    "day2s": {
+      "key": "day2s",
+      "ru": "сомнение",
+      "en": "doubt",
+      "ru_sha256": "3c1bc4590ec425d5"
+    },
+    "day3": {
+      "key": "day3",
+      "ru": "День четырнадцатый",
+      "en": "Day Fourteen",
+      "ru_sha256": "21f375563bbce4f0"
+    },
+    "day3s": {
+      "key": "day3s",
+      "ru": "вина",
+      "en": "guilt",
+      "ru_sha256": "c47a043fe4e82359"
+    },
+    "eve": {
+      "key": "eve",
+      "ru": "Вечер",
+      "en": "Evening",
+      "ru_sha256": "5d454278fc1c16f1"
+    },
+    "night": {
+      "key": "night",
+      "ru": "Ночь",
+      "en": "Night",
+      "ru_sha256": "d082fbec0fd0a6aa"
+    },
+    "g_kitchen": {
+      "key": "g_kitchen",
+      "ru": "Зайти к маме на кухню",
+      "en": "See Mom in the kitchen",
+      "ru_sha256": "8be25fc2e04377c2"
+    },
+    "g_out1": {
+      "key": "g_out1",
+      "ru": "Одеться: куртка на крючке у двери",
+      "en": "Get dressed: your jacket is on the hook by the door",
+      "ru_sha256": "5d27c05041c72851"
+    },
+    "g_yard0": {
+      "key": "g_yard0",
+      "ru": "Выйти во двор",
+      "en": "Go out to the yard",
+      "ru_sha256": "110869d348215add"
+    },
+    "g_yard1": {
+      "key": "g_yard1",
+      "ru": "Во дворе: ящик в сарае,\\nтри полена, фонарь у калитки",
+      "en": "In the yard: the toolbox in the shed,\\nthree logs, the light by the gate",
+      "ru_sha256": "a6bc2f529a26cf56"
+    },
+    "g_pole2": {
+      "key": "g_pole2",
+      "ru": "Починить второй столб.\\nПотом домой",
+      "en": "Fix the second pole.\\nThen home",
+      "ru_sha256": "44fcb59cd438f90e"
+    },
+    "g_ride": {
+      "key": "g_ride",
+      "ru": "Домой. По накату можно на санках",
+      "en": "Home. The sled would slide all the way",
+      "ru_sha256": "f9c438c1f81b5a9c"
+    },
+    "g_in": {
+      "key": "g_in",
+      "ru": "Домой, к ужину",
+      "en": "Home, to supper",
+      "ru_sha256": "f7fc1c33d27b22bc"
+    },
+    "g_home": {
+      "key": "g_home",
+      "ru": "Домой, пока не стемнело",
+      "en": "Home before dark",
+      "ru_sha256": "16a0d6fcd14b2668"
+    },
+    "g_eve": {
+      "key": "g_eve",
+      "ru": "Сначала печь, Фасолька\\nи ужин",
+      "en": "First the stove, Bean\\nand supper",
+      "ru_sha256": "3478ac38ab19bbdd"
+    },
+    "g_bed": {
+      "key": "g_bed",
+      "ru": "Спать",
+      "en": "Go to bed",
+      "ru_sha256": "588169c6c20da09a"
+    },
+    "g_door": {
+      "key": "g_door",
+      "ru": "Подойти к входной двери",
+      "en": "Go to the front door",
+      "ru_sha256": "8acaa953a9e068a6"
+    },
+    "g_stove": {
+      "key": "g_stove",
+      "ru": "Проверить печь на кухне",
+      "en": "Check the kitchen stove",
+      "ru_sha256": "5a7ab781d018994a"
+    },
+    "g_out2": {
+      "key": "g_out2",
+      "ru": "К бабе Нюре за солью.\\nЧинить столбы по дороге",
+      "en": "To Granny Nyura for salt.\\nFix the poles on the way",
+      "ru_sha256": "0b737b0f3142fdad"
+    },
+    "g_train": {
+      "key": "g_train",
+      "ru": "Дальше по линии,\\nк застывшему поезду",
+      "en": "On along the line,\\nto the frozen train",
+      "ru_sha256": "9cf20dc1e96ce65c"
+    },
+    "g_storm": {
+      "key": "g_storm",
+      "ru": "Идти по следам. Не бежать",
+      "en": "Follow the footprints. Don't run",
+      "ru_sha256": "4652659fa543405e"
+    },
+    "g_storm0": {
+      "key": "g_storm0",
+      "ru": "Метель. Возвращаться домой",
+      "en": "A blizzard. Head back home",
+      "ru_sha256": "b62a3cb5d007e132"
+    },
+    "g_suitcase": {
+      "key": "g_suitcase",
+      "ru": "Осмотреть вагон до конца",
+      "en": "Search the carriage to the end",
+      "ru_sha256": "02e990f3a01c3c9c"
+    },
+    "g_leave": {
+      "key": "g_leave",
+      "ru": "Выбираться из вагона",
+      "en": "Get out of the carriage",
+      "ru_sha256": "dbe99d04c990b3c7"
+    },
+    "g_out3": {
+      "key": "g_out3",
+      "ru": "Дойти до вагончика\\nв конце линии",
+      "en": "Reach the crew wagon\\nat the end of the line",
+      "ru_sha256": "35c507674906ffc0"
+    },
+    "g_wagon": {
+      "key": "g_wagon",
+      "ru": "Найти рубильник",
+      "en": "Find the main switch",
+      "ru_sha256": "2d1a48717a532bb3"
+    },
+    "g_window": {
+      "key": "g_window",
+      "ru": "Посмотреть на окно в кухне",
+      "en": "Look at the kitchen window",
+      "ru_sha256": "6a73427795277092"
+    },
+    "g_button": {
+      "key": "g_button",
+      "ru": "Взять Фасольку за руку",
+      "en": "Take Bean's hand",
+      "ru_sha256": "5adc05b1ec296060"
+    },
+    "p_door_out": {
+      "key": "p_door_out",
+      "ru": "Выйти на улицу",
+      "en": "Go outside",
+      "ru_sha256": "b72132e896f70a37"
+    },
+    "p_door_in": {
+      "key": "p_door_in",
+      "ru": "Войти в дом",
+      "en": "Go inside",
+      "ru_sha256": "d4a429049e5e5418"
+    },
+    "p_door_listen": {
+      "key": "p_door_listen",
+      "ru": "Подойти к двери",
+      "en": "Go up to the door",
+      "ru_sha256": "b4cca9f6a69bf355"
+    },
+    "p_vera": {
+      "key": "p_vera",
+      "ru": "Поговорить с мамой",
+      "en": "Talk to Mom",
+      "ru_sha256": "652eaef4c6f087c1"
+    },
+    "p_button": {
+      "key": "p_button",
+      "ru": "Поговорить с Фасолькой",
+      "en": "Talk to Bean",
+      "ru_sha256": "1bd699bcb6222115"
+    },
+    "p_play": {
+      "key": "p_play",
+      "ru": "Театр теней",
+      "en": "Shadow theatre",
+      "ru_sha256": "c79ea574eb74203a"
+    },
+    "p_nyura": {
+      "key": "p_nyura",
+      "ru": "Поговорить",
+      "en": "Talk",
+      "ru_sha256": "cf4a3bdb978c2771"
+    },
+    "p_kolya": {
+      "key": "p_kolya",
+      "ru": "Подойти к деду Коле",
+      "en": "Go up to Grandpa Kolya",
+      "ru_sha256": "1efe7079e166481f"
+    },
+    "p_stove": {
+      "key": "p_stove",
+      "ru": "Подбросить дров",
+      "en": "Add firewood",
+      "ru_sha256": "5d8ef54d19b06ab4"
+    },
+    "p_table": {
+      "key": "p_table",
+      "ru": "Сесть за стол",
+      "en": "Sit down to supper",
+      "ru_sha256": "34701ff8c6bd98d9"
+    },
+    "tk_eat": {
+      "key": "tk_eat",
+      "ru": "Сесть за стол",
+      "en": "Sit down to supper",
+      "ru_sha256": "34701ff8c6bd98d9"
+    },
+    "p_bed": {
+      "key": "p_bed",
+      "ru": "Лечь спать",
+      "en": "Go to bed",
+      "ru_sha256": "51ff9af9c2b6eeec"
+    },
+    "p_toolbox": {
+      "key": "p_toolbox",
+      "ru": "Открыть папин ящик",
+      "en": "Open Dad's toolbox",
+      "ru_sha256": "f5051c7b8eb1a9a8"
+    },
+    "p_stump": {
+      "key": "p_stump",
+      "ru": "Колоть дрова",
+      "en": "Split firewood",
+      "ru_sha256": "ca6799347e70b46b"
+    },
+    "p_pole": {
+      "key": "p_pole",
+      "ru": "Щиток на столбе",
+      "en": "Fuse box",
+      "ru_sha256": "ab9ac1d9dd52da8a"
+    },
+    "p_chalk": {
+      "key": "p_chalk",
+      "ru": "Надпись мелом",
+      "en": "Chalk writing",
+      "ru_sha256": "7de3902bafedf9e1"
+    },
+    "p_ride": {
+      "key": "p_ride",
+      "ru": "Съехать домой",
+      "en": "Ride home",
+      "ru_sha256": "b73634173951fd56"
+    },
+    "p_travel": {
+      "key": "p_travel",
+      "ru": "Идти домой по гулу",
+      "en": "Follow the hum home",
+      "ru_sha256": "7c6c1621f2b84fb0"
+    },
+    "p_look": {
+      "key": "p_look",
+      "ru": "Осмотреть",
+      "en": "Look",
+      "ru_sha256": "d0d892022cc10e81"
+    },
+    "p_mitten": {
+      "key": "p_mitten",
+      "ru": "Папина варежка",
+      "en": "Dad's mitten",
+      "ru_sha256": "f6f1ad17c6692f90"
+    },
+    "p_photo": {
+      "key": "p_photo",
+      "ru": "Фотография",
+      "en": "Photograph",
+      "ru_sha256": "248eeaa19216cd51"
+    },
+    "p_mug": {
+      "key": "p_mug",
+      "ru": "Папина кружка",
+      "en": "Dad's mug",
+      "ru_sha256": "7872facb3a08cb8e"
+    },
+    "p_clock": {
+      "key": "p_clock",
+      "ru": "Часы",
+      "en": "Clock",
+      "ru_sha256": "7e6da98020ac2053"
+    },
+    "p_birdhouse": {
+      "key": "p_birdhouse",
+      "ru": "Скворечник",
+      "en": "Birdhouse",
+      "ru_sha256": "76473780ec637791"
+    },
+    "p_goose": {
+      "key": "p_goose",
+      "ru": "Вышивка с гусем",
+      "en": "Embroidered goose",
+      "ru_sha256": "ba12c3a44319655c"
+    },
+    "p_thermos": {
+      "key": "p_thermos",
+      "ru": "Термос",
+      "en": "Thermos",
+      "ru_sha256": "70cf20ea65875ef3"
+    },
+    "p_page": {
+      "key": "p_page",
+      "ru": "Листок между страниц",
+      "en": "A page between the pages",
+      "ru_sha256": "bfed60b853f3c157"
+    },
+    "p_window": {
+      "key": "p_window",
+      "ru": "Окно",
+      "en": "Window",
+      "ru_sha256": "9521194df6637753"
+    },
+    "p_take": {
+      "key": "p_take",
+      "ru": "Взять",
+      "en": "Take",
+      "ru_sha256": "4367e0063eba791f"
+    },
+    "p_saucer": {
+      "key": "p_saucer",
+      "ru": "Налить молока домовому",
+      "en": "Pour milk for the house spirit",
+      "ru_sha256": "61e17fc5c683abb9"
+    },
+    "p_snowman": {
+      "key": "p_snowman",
+      "ru": "Снеговик",
+      "en": "Snowman",
+      "ru_sha256": "b426afbff8690c87"
+    },
+    "p_makesnow": {
+      "key": "p_makesnow",
+      "ru": "Лепить снеговика",
+      "en": "Make a snowman",
+      "ru_sha256": "46434fcdd30e921f"
+    },
+    "p_jacket": {
+      "key": "p_jacket",
+      "ru": "Надеть куртку и шапку",
+      "en": "Put on your jacket and hat",
+      "ru_sha256": "693182347214979a"
+    },
+    "p_luggage": {
+      "key": "p_luggage",
+      "ru": "Чьи-то чемоданы",
+      "en": "Somebody's suitcases",
+      "ru_sha256": "8fe17428258a282b"
+    },
+    "t_snowman": {
+      "key": "t_snowman",
+      "ru": "Фасолька машет: теперь светло!",
+      "en": "Bean is waving: there's light now!",
+      "ru_sha256": "1621bbc1c08714bb"
+    },
+    "p_nyura_in": {
+      "key": "p_nyura_in",
+      "ru": "Постучаться к бабе Нюре",
+      "en": "Knock at Granny Nyura's",
+      "ru_sha256": "516b2ecf13d8c0fc"
+    },
+    "p_exit": {
+      "key": "p_exit",
+      "ru": "Выйти",
+      "en": "Leave",
+      "ru_sha256": "5690c2e63b9da5a0"
+    },
+    "p_train_in": {
+      "key": "p_train_in",
+      "ru": "Подняться в вагон",
+      "en": "Climb into the carriage",
+      "ru_sha256": "afad204a9c1a76c5"
+    },
+    "p_wagon_in": {
+      "key": "p_wagon_in",
+      "ru": "Войти в вагончик",
+      "en": "Enter the wagon",
+      "ru_sha256": "27a010c7204d847d"
+    },
+    "p_gena": {
+      "key": "p_gena",
+      "ru": "Подойти",
+      "en": "Come closer",
+      "ru_sha256": "e62ec9dc2cf1825a"
+    },
+    "p_ski": {
+      "key": "p_ski",
+      "ru": "Подойти",
+      "en": "Come closer",
+      "ru_sha256": "e62ec9dc2cf1825a"
+    },
+    "p_cond": {
+      "key": "p_cond",
+      "ru": "Проводница",
+      "en": "The conductor",
+      "ru_sha256": "95fafd2d8c9481d0"
+    },
+    "p_seat": {
+      "key": "p_seat",
+      "ru": "Пассажир",
+      "en": "A passenger",
+      "ru_sha256": "7add52daea44e596"
+    },
+    "p_suitcase": {
+      "key": "p_suitcase",
+      "ru": "Чемодан",
+      "en": "Suitcase",
+      "ru_sha256": "30ed3b33910e20e4"
+    },
+    "p_bag": {
+      "key": "p_bag",
+      "ru": "Папина сумка",
+      "en": "Dad's bag",
+      "ru_sha256": "80e4b27c4477a4e2"
+    },
+    "p_diary": {
+      "key": "p_diary",
+      "ru": "Папин журнал",
+      "en": "Dad's logbook",
+      "ru_sha256": "84218a345d305f89"
+    },
+    "p_key": {
+      "key": "p_key",
+      "ru": "Ключ на гвозде",
+      "en": "Key on a nail",
+      "ru_sha256": "b7f689887cb629de"
+    },
+    "p_switch": {
+      "key": "p_switch",
+      "ru": "Рубильник",
+      "en": "Main switch",
+      "ru_sha256": "35e933bd30355cbb"
+    },
+    "p_locker": {
+      "key": "p_locker",
+      "ru": "Ящик с запчастями",
+      "en": "Parts box",
+      "ru_sha256": "1e49dea0bc067574"
+    },
+    "p_food": {
+      "key": "p_food",
+      "ru": "Подобрать",
+      "en": "Pick up",
+      "ru_sha256": "8ceedfabe47c2633"
+    },
+    "p_domovoi": {
+      "key": "p_domovoi",
+      "ru": "Заглянуть за печку",
+      "en": "Peek behind the stove",
+      "ru_sha256": "6d6c0a808a55dab7"
+    },
+    "t_fuse": {
+      "key": "t_fuse",
+      "ru": "Предохранитель",
+      "en": "A fuse",
+      "ru_sha256": "ab27cc452b45c1d1"
+    },
+    "t_fuse2": {
+      "key": "t_fuse2",
+      "ru": "Два предохранителя",
+      "en": "Two fuses",
+      "ru_sha256": "fa9e4161201d0ec8"
+    },
+    "t_fuse3": {
+      "key": "t_fuse3",
+      "ru": "Три предохранителя",
+      "en": "Three fuses",
+      "ru_sha256": "ec36d6bfd8e4b6ef"
+    },
+    "t_wood": {
+      "key": "t_wood",
+      "ru": "Полено",
+      "en": "A log",
+      "ru_sha256": "8385f3b14605f9c4"
+    },
+    "t_food": {
+      "key": "t_food",
+      "ru": "Припасы для супа",
+      "en": "Something for the soup",
+      "ru_sha256": "d9a26c8d42bda121"
+    },
+    "t_milk": {
+      "key": "t_milk",
+      "ru": "Соль и молоко",
+      "en": "Salt and milk",
+      "ru_sha256": "ff91519218e4ed0c"
+    },
+    "t_mem": {
+      "key": "t_mem",
+      "ru": "Записано в тетрадь. Открыть: Tab",
+      "en": "Written in the notebook. Tab to open",
+      "ru_sha256": "436491c2cba493af"
+    },
+    "t_mem_pad": {
+      "key": "t_mem_pad",
+      "ru": "Записано в тетрадь. Открыть: Y",
+      "en": "Written in the notebook. Y to open",
+      "ru_sha256": "9e742bcdb97a5dc5"
+    },
+    "t_woodfull": {
+      "key": "t_woodfull",
+      "ru": "Больше не унести",
+      "en": "I can't carry any more",
+      "ru_sha256": "aadf80929f56145e"
+    },
+    "t_nofuse": {
+      "key": "t_nofuse",
+      "ru": "Нужен предохранитель",
+      "en": "You need a fuse",
+      "ru_sha256": "aecac2112e869ed2"
+    },
+    "t_lowwood": {
+      "key": "t_lowwood",
+      "ru": "Дров на вечер мало. Пень во дворе",
+      "en": "Not enough wood for tonight. The stump is in the yard",
+      "ru_sha256": "78cdbadb70782ba5"
+    },
+    "t_nowood": {
+      "key": "t_nowood",
+      "ru": "Дрова кончились",
+      "en": "Out of firewood",
+      "ru_sha256": "1369a28cdf434fe3"
+    },
+    "t_stovefull": {
+      "key": "t_stovefull",
+      "ru": "Печь полна, больше не надо",
+      "en": "The stove is full, that's enough",
+      "ru_sha256": "262fcece9506d46c"
+    },
+    "t_stove_ok": {
+      "key": "t_stove_ok",
+      "ru": "Подкинул. Печь полна, до утра хватит",
+      "en": "Added a log. The stove is full, enough till morning",
+      "ru_sha256": "415583e3d1a10d05"
+    },
+    "t_stove_more": {
+      "key": "t_stove_more",
+      "ru": "Подкинул. Можно ещё:",
+      "en": "Added a log. It can take more:",
+      "ru_sha256": "fcae17b6b15dfa44"
+    },
+    "t_stove_last": {
+      "key": "t_stove_last",
+      "ru": "Подкинул. Дрова кончились",
+      "en": "Added a log. That was the last one",
+      "ru_sha256": "df3ff1fb37d76a98"
+    },
+    "t_edge1": {
+      "key": "t_edge1",
+      "ru": "Дальше без предохранителей нельзя",
+      "en": "No going further without fuses",
+      "ru_sha256": "fa34befbf2847ceb"
+    },
+    "t_edge2": {
+      "key": "t_edge2",
+      "ru": "Дальше сегодня не успеть: темнеет",
+      "en": "Too far for today: it's getting dark",
+      "ru_sha256": "4a558387c4bac0c0"
+    },
+    "t_edge3": {
+      "key": "t_edge3",
+      "ru": "Папина линия кончилась",
+      "en": "This is where Dad's line ends",
+      "ru_sha256": "a8332399bf4bf100"
+    },
+    "t_edge_storm": {
+      "key": "t_edge_storm",
+      "ru": "Там ничего не видно. Домой, назад по столбам",
+      "en": "I can't see a thing that way. Home, back along the poles",
+      "ru_sha256": "bf93cd7623af800d"
+    },
+    "tk_stove": {
+      "key": "tk_stove",
+      "ru": "Подкинуть дров",
+      "en": "Feed the stove",
+      "ru_sha256": "7ad797cbfd127fc2"
+    },
+    "tk_play": {
+      "key": "tk_play",
+      "ru": "Поиграть с Фасолькой",
+      "en": "Play with Bean",
+      "ru_sha256": "092fbfa17ae291a5"
+    },
+    "tk_box": {
+      "key": "tk_box",
+      "ru": "Папин ящик в сарае",
+      "en": "Dad's toolbox in the shed",
+      "ru_sha256": "c9fceee70ac59961"
+    },
+    "tk_wood": {
+      "key": "tk_wood",
+      "ru": "Наколоть дров",
+      "en": "Split firewood",
+      "ru_sha256": "5b1308a0247891aa"
+    },
+    "tk_lamp": {
+      "key": "tk_lamp",
+      "ru": "Фонарь у калитки",
+      "en": "The light by the gate",
+      "ru_sha256": "ad20445c0c94b551"
+    },
+    "tk_pole2": {
+      "key": "tk_pole2",
+      "ru": "Второй столб на дороге",
+      "en": "The second pole down the road",
+      "ru_sha256": "5314ab46b34c40d7"
+    },
+    "q_table": {
+      "key": "q_table",
+      "ru": "Дела ещё не закончены.",
+      "en": "There are still things to do.",
+      "ru_sha256": "34bec74c18aaff6b"
+    },
+    "q_eat": {
+      "key": "q_eat",
+      "ru": "Сесть ужинать",
+      "en": "Sit down to supper",
+      "ru_sha256": "926b62b0e0dd90ea"
+    },
+    "q_wait": {
+      "key": "q_wait",
+      "ru": "Сначала доделать",
+      "en": "Finish them first",
+      "ru_sha256": "d8b4a1f486e0e0a3"
+    },
+    "wake": {
+      "key": "wake",
+      "ru": "E или левая кнопка мыши: открыть глаза",
+      "en": "E or left mouse button: open your eyes",
+      "ru_sha256": "fde5dfe0de927ddc"
+    },
+    "wake_pad": {
+      "key": "wake_pad",
+      "ru": "A: открыть глаза",
+      "en": "A: open your eyes",
+      "ru_sha256": "044a4fa9cb3136dd"
+    },
+    "hud_home": {
+      "key": "hud_home",
+      "ru": "Тепло дома",
+      "en": "Home warmth",
+      "ru_sha256": "27d6e299a2deccb8"
+    },
+    "hud_out": {
+      "key": "hud_out",
+      "ru": "Тепло Тиши",
+      "en": "Tisha's warmth",
+      "ru_sha256": "26ac75aaab5367ad"
+    },
+    "sh_h0": {
+      "key": "sh_h0",
+      "ru": "Длинные уши торчат вверх",
+      "en": "Long ears, straight up",
+      "ru_sha256": "98274bbec902b108"
+    },
+    "sh_h1": {
+      "key": "sh_h1",
+      "ru": "Ухо висит, язык наружу",
+      "en": "Floppy ear, tongue out",
+      "ru_sha256": "dfc9c232116a08f7"
+    },
+    "sh_h2": {
+      "key": "sh_h2",
+      "ru": "Два широких крыла",
+      "en": "Two wide wings",
+      "ru_sha256": "939c53001315d3ae"
+    },
+    "sh_h3": {
+      "key": "sh_h3",
+      "ru": "Воет: пасть вверх, шерсть дыбом",
+      "en": "Howling: jaws up, fur on end",
+      "ru_sha256": "f08323f4d4dac40f"
+    },
+    "t_pole": {
+      "key": "t_pole",
+      "ru": "Столб загудел",
+      "en": "The pole hums",
+      "ru_sha256": "d66ab57a2cc13fe0"
+    },
+    "t_cold": {
+      "key": "t_cold",
+      "ru": "Холодно. К гудящему столбу или домой",
+      "en": "Too cold. Get to a humming pole or home",
+      "ru_sha256": "9766837935cfcee3"
+    },
+    "t_order": {
+      "key": "t_order",
+      "ru": "Сначала предыдущий столб",
+      "en": "The previous pole comes first",
+      "ru_sha256": "ffb3f7f50f895822"
+    },
+    "pz_title": {
+      "key": "pz_title",
+      "ru": "Доведи ток до лампы",
+      "en": "Bring the current to the lamp",
+      "ru_sha256": "cd3c3a4b055b8cae"
+    },
+    "pz_help": {
+      "key": "pz_help",
+      "ru": "Стрелки: выбрать    E: повернуть    Esc: отойти",
+      "en": "Arrows: choose    E: turn    Esc: leave",
+      "ru_sha256": "2bf4743e71c2875a"
+    },
+    "pz_help_pad": {
+      "key": "pz_help_pad",
+      "ru": "Крестовина: выбрать    A: повернуть    B: отойти",
+      "en": "D-pad: choose    A: turn    B: leave",
+      "ru_sha256": "63f92066662b914e"
+    },
+    "ch_help": {
+      "key": "ch_help",
+      "ru": "Жми E, когда топор над зарубкой",
+      "en": "Press E when the axe is over the notch",
+      "ru_sha256": "30480f99b74de82f"
+    },
+    "ch_help_pad": {
+      "key": "ch_help_pad",
+      "ru": "Жми A, когда топор над зарубкой",
+      "en": "Press A when the axe is over the notch",
+      "ru_sha256": "0e8ddc7ed7e6c00c"
+    },
+    "so_help": {
+      "key": "so_help",
+      "ru": "Влево и вправо: тарелка    E: налить    Esc: вернуть ложку",
+      "en": "Left, right: bowl    E: pour    Esc: take a ladle back",
+      "ru_sha256": "ebcf876e78d09613"
+    },
+    "so_help_pad": {
+      "key": "so_help_pad",
+      "ru": "Влево и вправо: тарелка    A: налить    B: вернуть ложку",
+      "en": "Left, right: bowl    A: pour    B: take a ladle back",
+      "ru_sha256": "7feaec149ce39ef7"
+    },
+    "so_left": {
+      "key": "so_left",
+      "ru": "В кастрюле",
+      "en": "In the pot",
+      "ru_sha256": "d6488cf188ed05b0"
+    },
+    "so_done": {
+      "key": "so_done",
+      "ru": "Больше нет. E: сесть есть",
+      "en": "The pot is empty. E: sit and eat",
+      "ru_sha256": "63e726903a335065"
+    },
+    "so_done_pad": {
+      "key": "so_done_pad",
+      "ru": "Больше нет. A: сесть есть",
+      "en": "The pot is empty. A: sit and eat",
+      "ru_sha256": "c793563dbe9ee88d"
+    },
+    "so_t": {
+      "key": "so_t",
+      "ru": "Тише",
+      "en": "Tisha",
+      "ru_sha256": "e199c10f252637ec"
+    },
+    "so_p": {
+      "key": "so_p",
+      "ru": "Фасольке",
+      "en": "Bean",
+      "ru_sha256": "dbf72549159bc0c1"
+    },
+    "so_v": {
+      "key": "so_v",
+      "ru": "Маме",
+      "en": "Mom",
+      "ru_sha256": "3a8cb630322919ba"
+    },
+    "so_d": {
+      "key": "so_d",
+      "ru": "Папе",
+      "en": "Dad",
+      "ru_sha256": "15405e6355c2ab3c"
+    },
+    "sh_help": {
+      "key": "sh_help",
+      "ru": "Вверх, вниз: левая рука    Влево, вправо: правая    E: показать",
+      "en": "Up, down: left hand    Left, right: right hand    E: show",
+      "ru_sha256": "496ab800c5b3d288"
+    },
+    "sh_help_pad": {
+      "key": "sh_help_pad",
+      "ru": "Вверх, вниз: левая рука    Влево, вправо: правая    A: показать",
+      "en": "Up, down: left hand    Left, right: right hand    A: show",
+      "ru_sha256": "f2b27fc3d776c702"
+    },
+    "sh_0": {
+      "key": "sh_0",
+      "ru": "Зайца!",
+      "en": "A hare!",
+      "ru_sha256": "a3049fb48d1cdbb0"
+    },
+    "sh_1": {
+      "key": "sh_1",
+      "ru": "Собаку!",
+      "en": "A dog!",
+      "ru_sha256": "97717a208a097519"
+    },
+    "sh_2": {
+      "key": "sh_2",
+      "ru": "Птицу!",
+      "en": "A bird!",
+      "ru_sha256": "c72b56d385fec336"
+    },
+    "sh_3": {
+      "key": "sh_3",
+      "ru": "Волка!",
+      "en": "A wolf!",
+      "ru_sha256": "f390b087644a4f0b"
+    },
+    "bk_title": {
+      "key": "bk_title",
+      "ru": "Папа. Чтобы не забыть",
+      "en": "Dad. So I don't forget",
+      "ru_sha256": "0c910dc466448287"
+    },
+    "bk_empty": {
+      "key": "bk_empty",
+      "ru": "Пока пусто.",
+      "en": "Nothing yet.",
+      "ru_sha256": "234b386566f4d513"
+    },
+    "bk_told": {
+      "key": "bk_told",
+      "ru": "рассказано вслух",
+      "en": "told aloud",
+      "ru_sha256": "dc25a3af61a6c242"
+    },
+    "bk_fixed": {
+      "key": "bk_fixed",
+      "ru": "исправлено моей рукой",
+      "en": "corrected by me",
+      "ru_sha256": "1123c8b9df87c21b"
+    },
+    "bk_torn": {
+      "key": "bk_torn",
+      "ru": "Здесь вырвана страница.",
+      "en": "A page has been torn out here.",
+      "ru_sha256": "c221a57383e18296"
+    },
+    "mem0": {
+      "key": "mem0",
+      "ru": "Варежка. КРАСНАЯ, мама вязала. Одну он всегда терял, вот она и висит.",
+      "en": "His mitten. RED, Mom knitted it. He always lost one, so here it hangs.",
+      "ru_sha256": "8e10a6d194b0f119"
+    },
+    "mem0x": {
+      "key": "mem0x",
+      "ru": "Варежка. СИНЯЯ, мама вязала. Одну он всегда терял, вот она и висит.",
+      "en": "His mitten. BLUE, Mom knitted it. He always lost one, so here it hangs.",
+      "ru_sha256": "6575eff184cd3ed9"
+    },
+    "mem1": {
+      "key": "mem1",
+      "ru": "Рыбалка. Лодка ЗЕЛЁНАЯ, он сам красил. Поймали одну щуку и одну простуду.",
+      "en": "Fishing. The boat is GREEN, he painted it. We caught one pike and one cold.",
+      "ru_sha256": "0453e56b6c86826e"
+    },
+    "mem1x": {
+      "key": "mem1x",
+      "ru": "Рыбалка. Лодка ЖЁЛТАЯ, он сам красил. Поймали одну щуку и одну простуду.",
+      "en": "Fishing. The boat is YELLOW, he painted it. We caught one pike and one cold.",
+      "ru_sha256": "22c7a99af4ea7e87"
+    },
+    "mem2": {
+      "key": "mem2",
+      "ru": "Его кружка с ПЕТУХОМ. Говорил: вот кто меня по утрам будит.",
+      "en": "His mug with a ROOSTER. He said: that's who wakes me up.",
+      "ru_sha256": "d05f7ce0c7e47ad9"
+    },
+    "mem2x": {
+      "key": "mem2x",
+      "ru": "Его кружка с РЫБОЙ. Говорил: вот кто меня по утрам будит.",
+      "en": "His mug with a FISH. He said: that's who wakes me up.",
+      "ru_sha256": "5a1c3da58c3d177e"
+    },
+    "mem3": {
+      "key": "mem3",
+      "ru": "Часы стоят на 4:20. Папа остановил, когда родилась Фасолька: пусть хоть что-то подождёт.",
+      "en": "The clock is stopped at 4:20. Dad stopped it when Bean was born: let something wait for once.",
+      "ru_sha256": "388ed78f0cb16752"
+    },
+    "mem3x": {
+      "key": "mem3x",
+      "ru": "Часы стоят на 7:10. Папа остановил, когда родилась Фасолька: пусть хоть что-то подождёт.",
+      "en": "The clock is stopped at 7:10. Dad stopped it when Bean was born: let something wait for once.",
+      "ru_sha256": "013a12b4b0d35e0a"
+    },
+    "mem4": {
+      "key": "mem4",
+      "ru": "Скворечник с ДВУМЯ окошками. Папа сказал: вдруг скворцы поссорятся.",
+      "en": "A birdhouse with TWO doors. Dad said: in case the starlings have a fight.",
+      "ru_sha256": "1158ddb8168ec226"
+    },
+    "mem4x": {
+      "key": "mem4x",
+      "ru": "Скворечник с ОДНИМ окошком. Папа сказал: вдруг скворцы поссорятся.",
+      "en": "A birdhouse with ONE door. Dad said: in case the starlings have a fight.",
+      "ru_sha256": "66e4f5001188ba21"
+    },
+    "mem5": {
+      "key": "mem5",
+      "ru": "Папа ничего не боится. Кроме ГУСЯ бабы Нюры.",
+      "en": "Dad isn't afraid of anything. Except Granny Nyura's GOOSE.",
+      "ru_sha256": "91a60804193f9ab5"
+    },
+    "mem5x": {
+      "key": "mem5x",
+      "ru": "Папа ничего не боится. Кроме СОБАКИ бабы Нюры.",
+      "en": "Dad isn't afraid of anything. Except Granny Nyura's DOG.",
+      "ru_sha256": "4eee4e4c980050b9"
+    },
+    "mem6": {
+      "key": "mem6",
+      "ru": "Папа сделал маме предложение на МОСТУ. И от волнения уронил термос.",
+      "en": "Dad proposed to Mom on a BRIDGE. And dropped the thermos, he was so nervous.",
+      "ru_sha256": "72cc327d63645628"
+    },
+    "mem6x": {
+      "key": "mem6x",
+      "ru": "Папа сделал маме предложение на ВОКЗАЛЕ. И от волнения уронил термос.",
+      "en": "Dad proposed to Mom at a STATION. And dropped the thermos, he was so nervous.",
+      "ru_sha256": "c4bb9e8c1290ad66"
+    },
+    "mem7": {
+      "key": "mem7",
+      "ru": "Я крикнул ему: «Лучше бы ты вообще не ВОЗВРАЩАЛСЯ». Это последнее, что я ему сказал.",
+      "en": "I yelled at him: \"I wish you'd never COME BACK.\" It's the last thing I said to him.",
+      "ru_sha256": "e3ea53305009a9cd"
+    },
+    "mem7x": {
+      "key": "mem7x",
+      "ru": "Я крикнул ему: «Лучше бы ты вообще не УХОДИЛ». Это последнее, что я ему сказал.",
+      "en": "I yelled at him: \"I wish you'd never GO.\" It's the last thing I said to him.",
+      "ru_sha256": "956b5b4b9d8c890d"
+    },
+    "tn0": {
+      "key": "tn0",
+      "ru": "Про варежку",
+      "en": "The mitten",
+      "ru_sha256": "fa2a7a731e1cb317"
+    },
+    "tn1": {
+      "key": "tn1",
+      "ru": "Про рыбалку",
+      "en": "The fishing trip",
+      "ru_sha256": "1ee5c45b6b192f93"
+    },
+    "tn2": {
+      "key": "tn2",
+      "ru": "Про кружку",
+      "en": "The mug",
+      "ru_sha256": "242d808cfd2e5795"
+    },
+    "tn3": {
+      "key": "tn3",
+      "ru": "Про часы",
+      "en": "The clock",
+      "ru_sha256": "9b1115825f25491a"
+    },
+    "tn4": {
+      "key": "tn4",
+      "ru": "Про скворечник",
+      "en": "The birdhouse",
+      "ru_sha256": "9d73f2356c3786f7"
+    },
+    "tn5": {
+      "key": "tn5",
+      "ru": "Про гуся",
+      "en": "The goose",
+      "ru_sha256": "fc6d9eca5a48a16b"
+    },
+    "tn6": {
+      "key": "tn6",
+      "ru": "Про термос",
+      "en": "The thermos",
+      "ru_sha256": "eaf4547c4a7d009d"
+    },
+    "tn7": {
+      "key": "tn7",
+      "ru": "Про то, что я ему крикнул",
+      "en": "What I yelled at him",
+      "ru_sha256": "0a251431636cbf64"
+    },
+    "tn_no": {
+      "key": "tn_no",
+      "ru": "Промолчать",
+      "en": "Say nothing",
+      "ru_sha256": "4ef700539da6486a"
+    },
+    "q0": {
+      "key": "q0",
+      "ru": "Какая у тебя варежка?",
+      "en": "What colour is your mitten?",
+      "ru_sha256": "3ef84ea50b3c0118"
+    },
+    "q1": {
+      "key": "q1",
+      "ru": "Какая у нас лодка?",
+      "en": "What colour is our boat?",
+      "ru_sha256": "3b2c41a65083e131"
+    },
+    "q2": {
+      "key": "q2",
+      "ru": "Кто нарисован на твоей кружке?",
+      "en": "What's painted on your mug?",
+      "ru_sha256": "19ddaf18c6e220aa"
+    },
+    "q3": {
+      "key": "q3",
+      "ru": "На чём стоят часы в детской?",
+      "en": "What time does the clock in our room show?",
+      "ru_sha256": "3ba2081b38816a43"
+    },
+    "q4": {
+      "key": "q4",
+      "ru": "Сколько окошек в скворечнике?",
+      "en": "How many doors does the birdhouse have?",
+      "ru_sha256": "36d29a7bafb54ec0"
+    },
+    "q5": {
+      "key": "q5",
+      "ru": "Кого ты боишься?",
+      "en": "What are you afraid of?",
+      "ru_sha256": "be67e0338e459655"
+    },
+    "q6": {
+      "key": "q6",
+      "ru": "Где ты сделал маме предложение?",
+      "en": "Where did you propose to Mom?",
+      "ru_sha256": "c2293808f62f3d8a"
+    },
+    "q7": {
+      "key": "q7",
+      "ru": "Что я тебе крикнул, когда ты уходил?",
+      "en": "What did I yell when you were leaving?",
+      "ru_sha256": "59f05c2a18f58a40"
+    },
+    "q_peep": {
+      "key": "q_peep",
+      "ru": "Посмотреть в глазок",
+      "en": "Look through the peephole",
+      "ru_sha256": "1e78537a9a3e532f"
+    },
+    "q_stop": {
+      "key": "q_stop",
+      "ru": "Больше не спрашивать",
+      "en": "Stop asking",
+      "ru_sha256": "769157d86be35c28"
+    },
+    "q_open": {
+      "key": "q_open",
+      "ru": "Открыть дверь",
+      "en": "Open the door",
+      "ru_sha256": "cf1625995f4753e0"
+    },
+    "q_open_l": {
+      "key": "q_open_l",
+      "ru": "Открыть тому, кто слева",
+      "en": "Open to the one on the left",
+      "ru_sha256": "9842019a581701b4"
+    },
+    "q_open_r": {
+      "key": "q_open_r",
+      "ru": "Открыть тому, кто справа",
+      "en": "Open to the one on the right",
+      "ru_sha256": "15872ecb3a393247"
+    },
+    "q_none": {
+      "key": "q_none",
+      "ru": "Не открывать никому",
+      "en": "Open to no one",
+      "ru_sha256": "1e6bce3da0a24020"
+    },
+    "q_what": {
+      "key": "q_what",
+      "ru": "О чём спросить?",
+      "en": "What should I ask?",
+      "ru_sha256": "6759f12fda9a435a"
+    },
+    "q_who": {
+      "key": "q_who",
+      "ru": "Кому открыть?",
+      "en": "Who do I open to?",
+      "ru_sha256": "f51990864becfde3"
+    },
+    "a0": {
+      "key": "a0",
+      "ru": "Красная. Верина… Одна. Вторую дома оставил, на гвозде.",
+      "en": "Red. Vera made it… Just the one. The other's at home, on the nail.",
+      "ru_sha256": "d1989fcfce19975c"
+    },
+    "a1": {
+      "key": "a1",
+      "ru": "Зелёная. Краска ещё на твоих штанах осталась.",
+      "en": "Green. There's still paint on your trousers.",
+      "ru_sha256": "e0f16eea8ff45b78"
+    },
+    "a2": {
+      "key": "a2",
+      "ru": "Петух. Орёт, зараза, беззвучно.",
+      "en": "A rooster. Crows without a sound, the pest.",
+      "ru_sha256": "3c03bc7260688050"
+    },
+    "a3": {
+      "key": "a3",
+      "ru": "Двадцать минут пятого. Фасолькино время.",
+      "en": "Twenty past four. Bean's time.",
+      "ru_sha256": "9b2afbbc93fca2e5"
+    },
+    "a4": {
+      "key": "a4",
+      "ru": "Два. Чтоб не ссорились.",
+      "en": "Two. So they wouldn't fight.",
+      "ru_sha256": "0675038586a0099b"
+    },
+    "a5": {
+      "key": "a5",
+      "ru": "Гуся… Не смейся. Ты его не видел.",
+      "en": "The goose… Don't laugh. You never met it.",
+      "ru_sha256": "43770a3072161764"
+    },
+    "a6": {
+      "key": "a6",
+      "ru": "На мосту. Термос жалко.",
+      "en": "On the bridge. Shame about the thermos.",
+      "ru_sha256": "363a25ded0355dc9"
+    },
+    "a7": {
+      "key": "a7",
+      "ru": "Чтоб я не возвращался… Правильно крикнул, Тишка. Я же обещал на рыбалку.",
+      "en": "That you wished I'd never come back… Fair enough, Tishka. I did promise to take you fishing.",
+      "ru_sha256": "ddf14eed5cf528b1"
+    },
+    "e0": {
+      "key": "e0",
+      "ru": "Синяя, сынок. Мама вязала.",
+      "en": "Blue, son. Mom knitted it.",
+      "ru_sha256": "641fb9e2bdc691a2"
+    },
+    "e1": {
+      "key": "e1",
+      "ru": "Жёлтая. Мы с тобой щуку поймали.",
+      "en": "Yellow. We caught a pike, you and I.",
+      "ru_sha256": "5ffb4ea550309728"
+    },
+    "e2": {
+      "key": "e2",
+      "ru": "Рыба. Она меня будит по утрам.",
+      "en": "A fish. It wakes me up in the morning.",
+      "ru_sha256": "7ef6db4a4af14c3d"
+    },
+    "e3": {
+      "key": "e3",
+      "ru": "Десять минут восьмого. Пусть подождёт.",
+      "en": "Ten past seven. Let it wait.",
+      "ru_sha256": "b25b7fa4a5f75b13"
+    },
+    "e4": {
+      "key": "e4",
+      "ru": "Одно окошко, сынок. Для скворцов.",
+      "en": "One door, son. For the starlings.",
+      "ru_sha256": "7cad6c27b5dda234"
+    },
+    "e5": {
+      "key": "e5",
+      "ru": "Собаку. Собаку бабы Нюры.",
+      "en": "The dog. Granny Nyura's dog.",
+      "ru_sha256": "bce7598671c0fc19"
+    },
+    "e6": {
+      "key": "e6",
+      "ru": "На вокзале, сынок. Я уронил термос.",
+      "en": "At the station, son. I dropped the thermos.",
+      "ru_sha256": "db34f4c6e3ab9c5f"
+    },
+    "e7": {
+      "key": "e7",
+      "ru": "Чтобы я не уходил. И я не уйду. Я больше никогда не уйду.",
+      "en": "That you wished I'd never go. And I won't. I'll never go again.",
+      "ru_sha256": "8d9066f3ab81755f"
+    },
+    "e7k": {
+      "key": "e7k",
+      "ru": "Ты крикнул, что любишь меня.",
+      "en": "You yelled that you love me.",
+      "ru_sha256": "6e8c6d97af2883a2"
+    },
+    "ev0": {
+      "key": "ev0",
+      "ru": "Сынок, какие вопросы. У меня руки замёрзли.",
+      "en": "Son, why all the questions? My hands are frozen.",
+      "ru_sha256": "2739288e1b8d0dea"
+    },
+    "ev1": {
+      "key": "ev1",
+      "ru": "Потом. Всё потом. Сначала открой.",
+      "en": "Later. All of it later. Open up first.",
+      "ru_sha256": "3b7f806b20dc6aef"
+    },
+    "ev2": {
+      "key": "ev2",
+      "ru": "Ты ведь и сам помнишь. Зачем спрашиваешь?",
+      "en": "You remember it yourself. Why ask me?",
+      "ru_sha256": "4c4ef52688c30c6e"
+    },
+    "ev3": {
+      "key": "ev3",
+      "ru": "Я так долго шёл на вашу лампу.",
+      "en": "I walked so long towards your lamp.",
+      "ru_sha256": "887fdbce7265c50d"
+    },
+    "end_four_t": {
+      "key": "end_four_t",
+      "ru": "Суп на четверых",
+      "en": "Soup for Four",
+      "ru_sha256": "221cf5001897be49"
+    },
+    "end_guest_t": {
+      "key": "end_guest_t",
+      "ru": "Гость",
+      "en": "The Guest",
+      "ru_sha256": "43bd202954d883bb"
+    },
+    "end_three_t": {
+      "key": "end_three_t",
+      "ru": "Суп на троих",
+      "en": "Soup for Three",
+      "ru_sha256": "1940af54034b3bd4"
+    },
+    "end_hum_t": {
+      "key": "end_hum_t",
+      "ru": "Гул",
+      "en": "The Hum",
+      "ru_sha256": "11bdbe6fd15f16e8"
+    },
+    "end_n": {
+      "key": "end_n",
+      "ru": "Финал",
+      "en": "Ending",
+      "ru_sha256": "b642ecdb646bb581"
+    },
+    "end_s": {
+      "key": "end_s",
+      "ru": "Мелом на столбе у калитки: «Гудит, значит, живой».",
+      "en": "Chalk on the pole by the gate: \"If it hums, it's alive.\"",
+      "ru_sha256": "dbe5a872a035f488"
+    },
+    "end_s_guest": {
+      "key": "end_s_guest",
+      "ru": "Снежной семьи во дворе больше нет. Она ему не нужна.",
+      "en": "The snow family is gone from the yard. It doesn't need them now.",
+      "ru_sha256": "5df86ad9ca6a79b8"
+    },
+    "end_s_three": {
+      "key": "end_s_three",
+      "ru": "Не знать страшнее, чем знать. Но с этим можно жить.",
+      "en": "Not knowing is worse than knowing. But you can live with it.",
+      "ru_sha256": "bfed54b6e2c49f58"
+    },
+    "end_s_cold": {
+      "key": "end_s_cold",
+      "ru": "Некоторые слова ждут дольше, чем люди.",
+      "en": "Some words wait longer than people do.",
+      "ru_sha256": "f45b87e902a7b538"
+    },
+    "by": {
+      "key": "by",
+      "ru": "Игра TINNITUS",
+      "en": "A game by TINNITUS",
+      "ru_sha256": "5b34d3a3d1664d8d"
+    },
+    "credits": {
+      "key": "credits",
+      "ru": "СУП НА ЧЕТВЕРЫХ\\n\\nАвтор игры: TINNITUS\\ntinnitus.dev@proton.me\\n\\nИдея, решения и слово «нет»: тоже TINNITUS\\n\\nТекстуры: Poly Haven, CC0\\nЗвуки и музыка: записи CC0, список в файле CREDITS.txt\\n\\nСказка о волке и козлятах: братья Гримм\\n\\nСпасибо, что пришли к ужину.",
+      "en": "SOUP FOR FOUR\\n\\nA game by TINNITUS\\ntinnitus.dev@proton.me\\n\\nIdea, decisions and the word \"no\": also TINNITUS\\n\\nTextures: Poly Haven, CC0\\nSounds and music: CC0 recordings, listed in CREDITS.txt\\n\\nThe tale of the wolf and the kids: the Brothers Grimm\\n\\nThank you for coming to supper.",
+      "ru_sha256": "dd5d784db6d2c8a5"
+    }
+  },
+  "blocks": {
+    "d1_wake": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тиш. Тиша. Ты спишь?",
+        "en": "Tish. Tisha. Are you asleep?",
+        "ru_sha256": "12344da231361ef6"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Сплю.",
+        "en": "Yes.",
+        "ru_sha256": "388f1f23b4746294"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А почему разговариваешь?",
+        "en": "Then why are you talking?",
+        "ru_sha256": "4e462ec1e03455ca"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я папу нарисовала. Вот каска, вот улыбка. Улыбка кривая, но он такой и есть.",
+        "en": "I drew Dad. That's his helmet, that's his smile. It's crooked, but so is his.",
+        "ru_sha256": "954692937a3e1c48"
+      },
+      {
+        "index": 4,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Повешу на кухне на окно. Лицом на улицу. Чтобы он наш дом узнал.",
+        "en": "I'll put it in the kitchen window. Facing out. So he knows which house is ours.",
+        "ru_sha256": "a448537106fcd144"
+      },
+      {
+        "index": 5,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он и так узнает.",
+        "en": "He'd know anyway.",
+        "ru_sha256": "d1bcb245ac7314c2"
+      },
+      {
+        "index": 6,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Темно же всё время.",
+        "en": "But it's always dark.",
+        "ru_sha256": "fa55e9023ce068d5"
+      }
+    ],
+    "d1_kitchen": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Доброе утро, хозяин дома. Борода ещё не выросла?",
+        "en": "Good morning, man of the house. No beard yet?",
+        "ru_sha256": "2c7bdd1662ce5b93"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мам.",
+        "en": "Mom.",
+        "ru_sha256": "c6a3e39048de6019"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ладно, ладно. Пей. Это чай. Почти.",
+        "en": "All right, all right. Drink up. It's tea. Nearly.",
+        "ru_sha256": "0a9c9de35d7b131c"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дров на вечер нет. Наколешь три полена? Топор во дворе, пальцы при тебе. Пусть так и останется.",
+        "en": "We're out of wood for tonight. Split three logs? The axe is outside, your fingers are on you. Let's keep it that way.",
+        "ru_sha256": "4d3cb5175d62a607"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "И фонарь у калитки погас. Предохранитель от мороза выбило. Запасные в папином ящике, в сарае.",
+        "en": "And the gate light is dead. The frost blew the fuse. Spares are in Dad's toolbox, in the shed.",
+        "ru_sha256": "0c7e4dd4a41c185f"
+      },
+      {
+        "index": 5,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я знаю. Я с ним ходил.",
+        "en": "I know. I used to go with him.",
+        "ru_sha256": "20f11c52b9154ea0"
+      },
+      {
+        "index": 6,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Знаю, что знаешь.",
+        "en": "I know you know.",
+        "ru_sha256": "965d32fe16dff409"
+      },
+      {
+        "index": 7,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "И вот ещё. Тетрадь. Запиши про него всё, что помнишь. Оно, понимаешь… выветривается.",
+        "en": "And here. A notebook. Write down whatever you remember about him. It sort of… airs out.",
+        "ru_sha256": "88147c15de79aaff"
+      }
+    ],
+    "n2_see": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мам.",
+        "en": "Mom.",
+        "ru_sha256": "c6a3e39048de6019"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ты давно тут стоишь?",
+        "en": "How long have you been standing there?",
+        "ru_sha256": "e72c75b1a6b56579"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Это ты. Каждую ночь ты.",
+        "en": "It's you. Every night, it was you.",
+        "ru_sha256": "5b714e7ecf34bed0"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Фасолька утром бежит к тарелке раньше, чем ко мне. Ты видел её лицо?",
+        "en": "In the morning Bean runs to that bowl before she runs to me. Have you seen her face?",
+        "ru_sha256": "9465477cef907306"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я не могу ей сказать «он не приходил». Двенадцать раз пробовала.",
+        "en": "I can't tell her \"he didn't come.\" I've tried twelve times.",
+        "ru_sha256": "42a5f4b04e70b882"
+      },
+      {
+        "index": 5,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А мне?",
+        "en": "And me?",
+        "ru_sha256": "c1b8888ffbc787c4"
+      },
+      {
+        "index": 6,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А тебе вот, говорю.",
+        "en": "You I'm telling now.",
+        "ru_sha256": "a2993d86c01328fc"
+      }
+    ],
+    "d3_kitchen": [
+      {
+        "index": 0,
+        "speaker": "R",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "…поиски аварийной бригады Северной линии прекращены. Лосев Геннадий. Вьюгин Степан…",
+        "en": "…the search for the Northern line repair crew has been called off. Gennady Losev. Stepan Vyugin…",
+        "ru_sha256": "4f2baf3a4d6edd3b"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мама не выключает.",
+        "en": "Mom doesn't switch it off.",
+        "ru_sha256": "a172c9b1f0904f98"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я это слышала ещё в первую неделю.",
+        "en": "I heard that back in the first week.",
+        "ru_sha256": "f8c5ae71b398baa9"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Каждый вечер собиралась сказать. И каждый вечер ставила четвёртую тарелку.",
+        "en": "Every evening I meant to tell you. And every evening I set out the fourth bowl.",
+        "ru_sha256": "23e0fe47ba3fd455"
+      },
+      {
+        "index": 4,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Прекращены» не значит «умер».",
+        "en": "\"Called off\" doesn't mean dead.",
+        "ru_sha256": "298919911ab595b9"
+      },
+      {
+        "index": 5,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Нет. Хуже. Это никак не значит.",
+        "en": "No. It's worse. It doesn't mean anything.",
+        "ru_sha256": "6234eeace5a3a352"
+      },
+      {
+        "index": 6,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я дойду до вагончика. Там рубильник. Если загудит вся линия, оно оглохнет.",
+        "en": "I'll go to the crew wagon. The main switch is there. If the whole line hums, it'll go deaf.",
+        "ru_sha256": "d8c9c35de89ada76"
+      },
+      {
+        "index": 7,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Нет.",
+        "en": "No.",
+        "ru_sha256": "ab3be5c500dddf81"
+      },
+      {
+        "index": 8,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мам.",
+        "en": "Mom.",
+        "ru_sha256": "c6a3e39048de6019"
+      },
+      {
+        "index": 9,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ты сейчас говоришь точно как он. Терпеть этого не могу.",
+        "en": "You sound exactly like him right now. I can't stand it.",
+        "ru_sha256": "e542ba771356ebfa"
+      },
+      {
+        "index": 10,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Вот три предохранителя, последние. Не вернёшься до темноты, пойду за тобой сама. В фартуке.",
+        "en": "Three fuses, the last ones. If you're not back by dark I'm coming to get you myself. In my apron.",
+        "ru_sha256": "4c5dd4a6d6f75621"
+      }
+    ],
+    "d1_vera": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Варежки. Шапка. Уши. Проверь, что всё взял.",
+        "en": "Mittens. Hat. Ears. Make sure you've got them all.",
+        "ru_sha256": "eb3ebd1afe2eacd4"
+      }
+    ],
+    "d1_button": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Возьми меня лепить снеговика! Я ему уже нос придумала.",
+        "en": "Take me out to make a snowman! I already thought up his nose.",
+        "ru_sha256": "100cd9142dc079a6"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Во дворе темно. Сначала фонарь зажгу, потом полепим.",
+        "en": "It's dark in the yard. I'll get the light going first, then we'll build him.",
+        "ru_sha256": "130f500e7b1d9074"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тогда я пойду держать место.",
+        "en": "Then I'll go and save us a spot.",
+        "ru_sha256": "16e35c1e5b852fe1"
+      }
+    ],
+    "book_get": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Красная тетрадь в клетку. На первой странице мама уже написала: «Стёпа».",
+        "en": "A red squared notebook. On the first page Mom has already written: \"Styopa.\"",
+        "ru_sha256": "48c840945f9d89c5"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дальше пусто. Дальше я.",
+        "en": "The rest is blank. The rest is up to me.",
+        "ru_sha256": "cc7f5b19be94a9d0"
+      }
+    ],
+    "no_jacket": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Там минус тридцать. Куртка и шапка висят на крючке.",
+        "en": "It's thirty below out there. My jacket and hat are on the hook.",
+        "ru_sha256": "f22ae3eca75a95ad"
+      }
+    ],
+    "snow_dark": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Лепим? Лепим?",
+        "en": "Are we building? Are we?",
+        "ru_sha256": "f92c0c2eef004154"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Фасоль, тут ничего не видно. Мы ему нос на затылок прилепим.",
+        "en": "Bean, I can't see a thing. We'll stick his nose on the back of his head.",
+        "ru_sha256": "dd78d0fb1d24225a"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он будет смотреть, кто сзади. Это полезно.",
+        "en": "Then he can watch who's behind. That's useful.",
+        "ru_sha256": "7602c0dd54006f93"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Зажгу фонарь у калитки, тогда полепим. Предохранитель в папином ящике, в сарае.",
+        "en": "I'll light the lamp by the gate, then we'll build him. The fuse is in Dad's toolbox, in the shed.",
+        "ru_sha256": "206f092679f4bf27"
+      },
+      {
+        "index": 4,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я пока снег выберу. Самый липкий.",
+        "en": "I'll pick out the snow, then. The stickiest.",
+        "ru_sha256": "6a1923afa0dbdcd1"
+      }
+    ],
+    "snow_dark2": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ящик в сарае. Сарай вон там. Я показываю, тебе просто не видно.",
+        "en": "The toolbox is in the shed. The shed's over there. I'm pointing, you just can't see it.",
+        "ru_sha256": "a570f857ab89b935"
+      }
+    ],
+    "snow_dark3": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Теперь фонарь! Он у калитки. Я уже снег выбрала.",
+        "en": "Now the lamp! It's by the gate. I've already picked the snow.",
+        "ru_sha256": "1fed1ed108db3d7f"
+      }
+    ],
+    "look_luggage": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Чемоданы. Целая гора. Кто-то сложил их аккуратно, чтобы не мешали выйти.",
+        "en": "Suitcases. A whole heap of them. Somebody stacked them neatly, out of the way of the door.",
+        "ru_sha256": "0bde1975a22bdc97"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папа всегда говорит: если уходишь быстро, бери людей, а не вещи.",
+        "en": "Dad always says: when you leave in a hurry, take people, not things.",
+        "ru_sha256": "8cee24bd59f8b649"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Значит, он тут был.",
+        "en": "So he was here.",
+        "ru_sha256": "7a9d847f9690f6d7"
+      }
+    ],
+    "look_luggage2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Сверху заяц. Почти как у Фасольки. Я его не трогаю: за ним вернутся.",
+        "en": "There's a toy hare on top. Almost like Bean's. I leave it be: somebody will come back for it.",
+        "ru_sha256": "54ffe98be9fcbd9a"
+      }
+    ],
+    "d1_radio": [
+      {
+        "index": 0,
+        "speaker": "R",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "…кш-ш… Северная линия… кш-ш… бригада не…",
+        "en": "…kssh… Northern line… kssh… the crew has not…",
+        "ru_sha256": "19b95fe8d5b64804"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Не трогай, пожалуйста. Батарейки берегу.",
+        "en": "Leave it, please. I'm saving the batteries.",
+        "ru_sha256": "39baac4cf23c93cd"
+      }
+    ],
+    "d1_first_out": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Двенадцать дней назад тут был октябрь.",
+        "en": "Twelve days ago it was October here.",
+        "ru_sha256": "4b54f3e18d9fd826"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папа чинил линию до самого вагончика, это двенадцать столбов. Дальше чужая бригада.",
+        "en": "Dad's stretch of the line runs to the crew wagon: twelve poles. Past that it's another crew's.",
+        "ru_sha256": "ba6e28366e1a325e"
+      }
+    ],
+    "toolbox": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папин ящик. Всё лежит так, как он любит: никак.",
+        "en": "Dad's toolbox. Everything is just how he likes it: anyhow.",
+        "ru_sha256": "d604c314c0c9fc61"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Два предохранителя. Один для калитки, второй для столба за ней.",
+        "en": "Two fuses. One for the gate, one for the pole beyond it.",
+        "ru_sha256": "859641b82ecbd2f2"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тяжёлый. Поставлю на санки, папа тоже так возил.",
+        "en": "Heavy. It can ride on the sled. That's how Dad did it.",
+        "ru_sha256": "a8bd26185d3049ac"
+      }
+    ],
+    "toolbox2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Больше ничего полезного. Пахнет им.",
+        "en": "Nothing else useful. It smells like him.",
+        "ru_sha256": "084982a8937306ff"
+      }
+    ],
+    "chop_done": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папа колол с одного удара. Я с трёх. Зато все пальцы на месте.",
+        "en": "Dad did it in one swing. It takes me three. But all my fingers are here.",
+        "ru_sha256": "8b0a615f11b40683"
+      }
+    ],
+    "pole1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Гудит. Папа говорил: гудит, значит, живой.",
+        "en": "It hums. Dad used to say: if it hums, it's alive.",
+        "ru_sha256": "bc03b26a7de58e09"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Рядом с ним теплее. Не показалось.",
+        "en": "It's warmer next to it. I'm not imagining it.",
+        "ru_sha256": "2736230ebd589d5b"
+      }
+    ],
+    "snowman1b": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Снеговик как снеговик. Каска ему идёт.",
+        "en": "A snowman like any other. The helmet suits him.",
+        "ru_sha256": "2e2226f16f61097a"
+      }
+    ],
+    "snowman1": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Готово! Это папа. Каска запасная, из сарая.",
+        "en": "Done! It's Dad. That's his spare helmet, from the shed.",
+        "ru_sha256": "ca6cc5ae6766a8a8"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папа тоньше.",
+        "en": "Dad's thinner.",
+        "ru_sha256": "279e557243c5e84a"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он зимний.",
+        "en": "He's in his winter coat.",
+        "ru_sha256": "9d255d45c28f833c"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я домой, у меня руки замёрзли.",
+        "en": "I'm going in. My hands are frozen.",
+        "ru_sha256": "4225d21e96af0b10"
+      }
+    ],
+    "pole2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Второй. С дороги наш дом еле видно, только лампа в окне.",
+        "en": "That's two. You can hardly see our house from the road, just the lamp in the window.",
+        "ru_sha256": "47a175a43b69dc4e"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Далеко она светит.",
+        "en": "It shines a long way.",
+        "ru_sha256": "da731b6eef6c5ea5"
+      }
+    ],
+    "d1_far": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дальше сегодня нельзя. Предохранителей нет, и темнеет.",
+        "en": "That's as far as I go today. No fuses left, and it's getting dark.",
+        "ru_sha256": "b7fec22ac1373c45"
+      }
+    ],
+    "chalk1": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Калитка скрипит. Смазать. С.»",
+        "en": "\"Gate squeaks. Oil it. S.\"",
+        "ru_sha256": "6da581876611cb8c"
+      }
+    ],
+    "chalk2": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Гудит, значит, живой. С.»",
+        "en": "\"If it hums, it's alive. S.\"",
+        "ru_sha256": "7c52dc7579b53a5c"
+      }
+    ],
+    "chalk3": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Кто-то звал из поля. Никого. С.»",
+        "en": "\"Someone called from the field. Nobody there. S.\"",
+        "ru_sha256": "7cd4e2a2649d8685"
+      }
+    ],
+    "chalk4": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Нюре починил свет. Не взяла денег, дала гуся. Гуся отпустил. С.»",
+        "en": "\"Fixed Nyura's lights. She wouldn't pay, gave me the goose. I let the goose go. S.\"",
+        "ru_sha256": "c1e843f43eca21c2"
+      }
+    ],
+    "chalk5": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Генка отстал. Говорит, жена зовёт. С.»",
+        "en": "\"Gena fell behind. Says his wife is calling. S.\"",
+        "ru_sha256": "4fec94c82afce36e"
+      }
+    ],
+    "chalk6": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Живых из поезда вывел: 31. На голоса не оборачиваться. С.»",
+        "en": "\"Got the living off the train: 31. Don't turn round for voices. S.\"",
+        "ru_sha256": "7d6eb0419bedca0b"
+      }
+    ],
+    "chalk7": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Под гулом оно глохнет. Проверил три раза. С.»",
+        "en": "\"It goes deaf under the hum. Tested it three times. S.\"",
+        "ru_sha256": "7b68d24ecbd84864"
+      }
+    ],
+    "chalk8": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Сумку оставил, тяжело. Кто найдёт, бери предохранители. С.»",
+        "en": "\"Left my bag, too heavy. Finder keeps the fuses. S.\"",
+        "ru_sha256": "a09ae51e9469a03a"
+      }
+    ],
+    "chalk9": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Меня зовёт Вера. Слова не её. С.»",
+        "en": "\"Vera is calling me. The words aren't hers. S.\"",
+        "ru_sha256": "f33601e366dde1a3"
+      }
+    ],
+    "chalk10": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Оно повторяет, что дома говорят. Значит, дома меня вспоминают. С.»",
+        "en": "\"It repeats what they say at home. So at home they talk about me. S.\"",
+        "ru_sha256": "6db21dd337d739f5"
+      }
+    ],
+    "chalk11": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Не спать. Не спать. Петух не разбудит. С.»",
+        "en": "\"Don't sleep. Don't sleep. The rooster won't wake me. S.\"",
+        "ru_sha256": "64fd2bcac94a2384"
+      }
+    ],
+    "chalk12": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Конец моего участка. Пойду дальше. С.»",
+        "en": "\"End of my stretch. Going on. S.\"",
+        "ru_sha256": "a8a246d08d2effae"
+      }
+    ],
+    "mem0": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папина варежка. Красная, мама вязала. Он вечно терял одну из пары.",
+        "en": "Dad's mitten. Red, Mom knitted it. He always lost one of the pair.",
+        "ru_sha256": "74b370d39a35bd0c"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Вторая сейчас на нём. Надеюсь.",
+        "en": "The other one is on him right now. I hope.",
+        "ru_sha256": "edfd3c1b8995c436"
+      }
+    ],
+    "mem1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мы с папой на лодке. Лодка зелёная, я помогал красить. В основном штаны.",
+        "en": "Dad and me in the boat. It's green; I helped paint it. Mostly my trousers.",
+        "ru_sha256": "ca4e674d410bb2a9"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он обещал, что поедем снова. В тот четверг.",
+        "en": "He promised we'd go again. That Thursday.",
+        "ru_sha256": "b3bc2cc4c9fc9329"
+      }
+    ],
+    "mem2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папина кружка. Петух на ней орёт, а звука нет. Папа говорил: зато будит.",
+        "en": "Dad's mug. The rooster on it is crowing with no sound. Dad said: wakes me up all the same.",
+        "ru_sha256": "cf76f91ab54b6893"
+      }
+    ],
+    "mem3": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Двадцать минут пятого. Папа остановил часы, когда родилась Фасолька.",
+        "en": "Twenty past four. Dad stopped the clock when Bean was born.",
+        "ru_sha256": "868cdf2677a8a109"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Пусть хоть что-то подождёт».",
+        "en": "\"Let something wait for once.\"",
+        "ru_sha256": "1e5ddf2c6f3e3c64"
+      }
+    ],
+    "mem4": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папин скворечник. Два окошка, чтобы скворцы не ссорились.",
+        "en": "Dad's birdhouse. Two doors, so the starlings wouldn't fight.",
+        "ru_sha256": "31fedd60720f29ef"
+      }
+    ],
+    "mem5": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Гусь. Вышит с большим уважением.",
+        "en": "A goose. Embroidered with great respect.",
+        "ru_sha256": "cf1e2e628ffcf383"
+      },
+      {
+        "index": 1,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Помнишь его? Степан от него через забор летал. Когти свои монтёрские потерял.",
+        "en": "Remember him? Your father flew over the fence from that one. Lost his climbing spikes.",
+        "ru_sha256": "d1596deb9cd383dc"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папа ничего не боится.",
+        "en": "Dad isn't afraid of anything.",
+        "ru_sha256": "cb9a8cf96b9f025e"
+      },
+      {
+        "index": 3,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ага. Кроме гуся.",
+        "en": "Right. Except the goose.",
+        "ru_sha256": "cfe7a63531902160"
+      }
+    ],
+    "mem6": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папин термос. С вмятиной. На боку нацарапано: «Мост, 12 мая».",
+        "en": "Dad's thermos. With the dent. Scratched on the side: \"Bridge, May 12.\"",
+        "ru_sha256": "89192c9608610fb6"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он маме там предложение сделал. И от волнения уронил термос.",
+        "en": "That's where he proposed to Mom. And dropped it, he was so nervous.",
+        "ru_sha256": "4d3ada01fed781fc"
+      }
+    ],
+    "mem7": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Между страниц мой листок. Я его вырвал из тетради и бросил в печку. Думал, что бросил.",
+        "en": "There's a page of mine in here. I tore it out and threw it in the stove. I thought I did.",
+        "ru_sha256": "1b2e5c50b3d56d5c"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Лучше бы ты вообще не возвращался».",
+        "en": "\"I wish you'd never come back.\"",
+        "ru_sha256": "9adc5be1d848361c"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я крикнул ему это в четверг. Мама была в сарае, Фасолька спала. Никто не слышал.",
+        "en": "I yelled it at him that Thursday. Mom was in the shed, Bean was asleep. Nobody heard.",
+        "ru_sha256": "3552c9db8d09dbb9"
+      },
+      {
+        "index": 3,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А внизу его рукой:",
+        "en": "And below, in his handwriting:",
+        "ru_sha256": "f0cad47278e778dd"
+      },
+      {
+        "index": 4,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Тишка сердится. Правильно сердится: обещал рыбалку, а сам опять на линию. Вернусь, попрошу прощения».",
+        "en": "\"Tishka's angry. Fair enough: I promised him fishing and went off to the line again. When I'm back I'll say sorry.\"",
+        "ru_sha256": "f53b885639b51743"
+      },
+      {
+        "index": 5,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он носил его с собой.",
+        "en": "He carried it with him.",
+        "ru_sha256": "6a4e5f15052210fa"
+      }
+    ],
+    "recheck": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Стоп. В тетради написано по-другому. Моим почерком.",
+        "en": "Wait. The notebook says something else. In my handwriting.",
+        "ru_sha256": "03c1c89f8364a086"
+      },
+      {
+        "index": 1,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "fix",
+        "ru": "Исправить запись",
+        "en": "Correct the notebook",
+        "ru_sha256": "4ca4fd2b3c72f0f3"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "no",
+        "ru": "Наверное, я сам напутал",
+        "en": "I must have got it wrong",
+        "ru_sha256": "12b9bc9c531e4f66"
+      }
+    ],
+    "d1_eve": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Румяный. Живой. Все пальцы?",
+        "en": "Rosy. Alive. All fingers?",
+        "ru_sha256": "a4c08b369976da21"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Все.",
+        "en": "All of them.",
+        "ru_sha256": "2d51a08e75e897cf"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Горжусь. Печь, сестра, ужин. В любом порядке, кроме последнего.",
+        "en": "I'm proud. Stove, sister, supper. Any order you like, except the last one.",
+        "ru_sha256": "0f3b9d2dc1802068"
+      }
+    ],
+    "eve_vera1": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Лампу на окне не гаси, ладно? Керосина хватит.",
+        "en": "Don't put out the lamp in the window, all right? There's enough oil.",
+        "ru_sha256": "c152f04a07bba3a0"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А если не хватит?",
+        "en": "What if there isn't?",
+        "ru_sha256": "1f32c755b674625a"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тогда буду стоять у окна сама. Я, говорят, тоже заметная.",
+        "en": "Then I'll stand there myself. I'm told I'm hard to miss.",
+        "ru_sha256": "bcd3b84b32fca379"
+      }
+    ],
+    "d1_table": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мама ставит четыре тарелки.",
+        "en": "Mom sets out four bowls.",
+        "ru_sha256": "47ccbe571626c5de"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Его двенадцать дней нет.",
+        "en": "He's been gone twelve days.",
+        "ru_sha256": "d41003acca059f7f"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Значит, придёт голодный. Разливай, хозяин.",
+        "en": "Then he'll be hungry. You pour, man of the house.",
+        "ru_sha256": "bb77b32a1ff244d4"
+      }
+    ],
+    "pour_dad": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Хорошо. Накрою, чтобы не остыло.",
+        "en": "Good. I'll cover it so it stays warm.",
+        "ru_sha256": "cfd62a6ab2738e8d"
+      }
+    ],
+    "pour_nodad": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А папе?",
+        "en": "What about Dad?",
+        "ru_sha256": "84f6a91a08a621a9"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папы сейчас нет.",
+        "en": "Dad's not here right now.",
+        "ru_sha256": "81fe3e93d3ac50e3"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тогда я ему своего отолью. Я маленькая, во мне мало места.",
+        "en": "Then he can have some of mine. I'm small, there isn't much room in me.",
+        "ru_sha256": "19df5b0864306ec7"
+      }
+    ],
+    "end_three2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Утром на крыльце лежала варежка. Красная. Вторая.",
+        "en": "In the morning there was a mitten on the porch. A red one. The other one.",
+        "ru_sha256": "ad722336ad697a25"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Садитесь есть.",
+        "en": "Come and eat.",
+        "ru_sha256": "b347d3bf45d49c3e"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Три тарелки. Мама ставит их медленно, по одной.",
+        "en": "Three bowls. Mom sets them down slowly, one by one.",
+        "ru_sha256": "b2c8b002bce5c940"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А папе?",
+        "en": "What about Dad?",
+        "ru_sha256": "84f6a91a08a621a9"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Про папу я вам расскажу. Всё, что помню. Вслух.",
+        "en": "I'm going to tell you about Dad. Everything I remember. Out loud.",
+        "ru_sha256": "9946b99d8612ac00"
+      }
+    ],
+    "pour_hungry": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я потом поем. Я пока готовила, напробовалась.",
+        "en": "I'll eat later. I tasted plenty while I was cooking.",
+        "ru_sha256": "9843acd296e6e071"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Не напробовалась.",
+        "en": "She didn't.",
+        "ru_sha256": "0489b7dc41a423d9"
+      }
+    ],
+    "tell_ask": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Расскажи про папу. От этого теплее, честное слово.",
+        "en": "Tell us something about Dad. It gets warmer when you do, honestly.",
+        "ru_sha256": "06399f16314339c8"
+      }
+    ],
+    "tell_ask2": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Расскажи про папу! Только хорошее.",
+        "en": "Tell us about Dad! Only good things.",
+        "ru_sha256": "865ac2771adf47b0"
+      }
+    ],
+    "tell_ask3": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Последний раз на сегодня. Что-нибудь про него.",
+        "en": "One more for tonight. Something about him.",
+        "ru_sha256": "84c7545dd7546ce1"
+      }
+    ],
+    "tell0": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Помнишь, мам, ты ему варежки связала, а он в первый же день одну потерял?",
+        "en": "Mom, remember you knitted him mittens and he lost one the very first day?",
+        "ru_sha256": "c0771e7fbb9d2ddc"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "В первый час. Я потом вязала сразу по три.",
+        "en": "The very first hour. After that I knitted them in threes.",
+        "ru_sha256": "56534c7100cb88c7"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Красные! Как у снегиря пузо.",
+        "en": "Red ones! Like a bullfinch's tummy.",
+        "ru_sha256": "d1ed047f22dc9171"
+      }
+    ],
+    "tell1": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мы лодку красили. Зелёным. Я больше на себя.",
+        "en": "We were painting the boat. Green. Most of it went on me.",
+        "ru_sha256": "8058d7ba4b23585d"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я эти штаны три раза стирала. Лодка так не окрасилась, как ты.",
+        "en": "I washed those trousers three times. The boat didn't get as much paint as you did.",
+        "ru_sha256": "202d50beeb50cd84"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А меня на рыбалку?",
+        "en": "And me? Can I go fishing?",
+        "ru_sha256": "0b1b619b3e48036d"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "И тебя.",
+        "en": "You too.",
+        "ru_sha256": "42e00a8c1b65009f"
+      }
+    ],
+    "tell2": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он говорил, что его будит петух. На кружке.",
+        "en": "He said the rooster wakes him up. The one on the mug.",
+        "ru_sha256": "1f424a123bb4c5c2"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А петуха бужу я. Кто-то же должен.",
+        "en": "And I wake the rooster. Somebody has to.",
+        "ru_sha256": "679845980ae1b274"
+      }
+    ],
+    "tell3": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папа остановил часы, когда Фасолька родилась. На двадцати минутах пятого.",
+        "en": "Dad stopped the clock when Bean was born. At twenty past four.",
+        "ru_sha256": "fb2e4bd22699c726"
+      },
+      {
+        "index": 1,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Это я такая важная?",
+        "en": "Was I that important?",
+        "ru_sha256": "ded7bdb107b6efc9"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ты такая громкая.",
+        "en": "You were that loud.",
+        "ru_sha256": "3634b27d9b403bbe"
+      }
+    ],
+    "tell4": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он в скворечнике два окошка сделал. Чтобы скворцы не ссорились.",
+        "en": "He made two doors in the birdhouse. So the starlings wouldn't fight.",
+        "ru_sha256": "d9f387148cb34fc2"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Там никто ни разу не поселился. А он каждую весну проверял.",
+        "en": "Nobody ever moved in. He checked every spring anyway.",
+        "ru_sha256": "9b4ff7234f288805"
+      }
+    ],
+    "tell5": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Баба Нюра говорит, папа от гуся через забор прыгал.",
+        "en": "Granny Nyura says Dad jumped a fence to get away from her goose.",
+        "ru_sha256": "0d12853e989b34c9"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он сказал, что проверял изолятор. С той стороны.",
+        "en": "He told me he was checking an insulator. On the other side.",
+        "ru_sha256": "8e63e5aff245395b"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я гусей тоже боюсь. Это у нас семейное.",
+        "en": "I'm scared of geese too. It runs in the family.",
+        "ru_sha256": "94da4c49dc9bb8fe"
+      }
+    ],
+    "tell6": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "На термосе нацарапано «Мост, 12 мая».",
+        "en": "The thermos says \"Bridge, May 12.\"",
+        "ru_sha256": "c18e3f3e7681c41d"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Стоял, молчал минут десять. Потом термос уронил. И говорит: ну, теперь ты всё знаешь.",
+        "en": "He stood there ten minutes saying nothing. Then he dropped it. \"Well,\" he says, \"now you know everything.\"",
+        "ru_sha256": "194db7bc88fc9b88"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Что знаешь?",
+        "en": "Know what?",
+        "ru_sha256": "598c1f41902e7a64"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Всё, Фасолька.",
+        "en": "Everything, Bean.",
+        "ru_sha256": "a59fa1c2c7667f2a"
+      }
+    ],
+    "tell7": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мам. Я ему крикнул… когда он уходил.",
+        "en": "Mom. I yelled at him… when he was leaving.",
+        "ru_sha256": "70e9950f5acf048c"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я сказал: лучше бы ты вообще не возвращался.",
+        "en": "I said: I wish you'd never come back.",
+        "ru_sha256": "7c2e222b925c4591"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Печь трещит. Никто не шевелится.",
+        "en": "The stove crackles. Nobody moves.",
+        "ru_sha256": "f07366075ee473ed"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Иди сюда.",
+        "en": "Come here.",
+        "ru_sha256": "d38be9b0587844fe"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Послушай меня. Люди не пропадают от слов. Ни от плохих, ни от хороших.",
+        "en": "Listen to me. People don't go missing because of words. Not the bad ones, not the good ones.",
+        "ru_sha256": "592cf641959b0906"
+      },
+      {
+        "index": 5,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Если бы пропадали, я бы твоего отца ещё в первый год потеряла. Я ему такое говорила!",
+        "en": "If they did, I'd have lost your father in our first year. The things I said to him!",
+        "ru_sha256": "d3646a651cd7feb1"
+      },
+      {
+        "index": 6,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тиш, а я тебе вчера сказала, что ты козявка. Ты же не пропал.",
+        "en": "Tish, yesterday I called you a booger. And you didn't go missing.",
+        "ru_sha256": "d63719795b4510ec"
+      }
+    ],
+    "tell_none": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ладно. Помолчим. Это тоже дело семейное.",
+        "en": "All right. We'll be quiet. That runs in the family too.",
+        "ru_sha256": "6162ed787be13bf8"
+      }
+    ],
+    "tale1": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Ушла коза в лес, а козлятам наказала: никому не отпирайте».",
+        "en": "\"The goat went off to the forest and told her kids: don't unlock the door for anyone.\"",
+        "ru_sha256": "4a848147786a0e6e"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Приходит волк. Отоприте, говорит, детушки, ваша мать пришла!»",
+        "en": "\"Along comes the wolf. Open up, he says, dear children, your mother is home!\"",
+        "ru_sha256": "bdc145daec1d3ca0"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А они?",
+        "en": "And they?",
+        "ru_sha256": "ee1ce837cace6414"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А они: у мамы голос ласковый, а у тебя грубый. Уходи, волк.",
+        "en": "And they said: our mother's voice is soft, and yours is rough. Go away, wolf.",
+        "ru_sha256": "7370f170b5b8d73c"
+      },
+      {
+        "index": 4,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Молодцы.",
+        "en": "Good for them.",
+        "ru_sha256": "06126edb283843bd"
+      },
+      {
+        "index": 5,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«И пошёл волк в лавку, и съел большой кусок мела». Всё. Спать.",
+        "en": "\"So the wolf went to a shop and ate a big lump of chalk.\" That's it. Sleep.",
+        "ru_sha256": "015d40b8a0603d54"
+      },
+      {
+        "index": 6,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Зачем мел?!",
+        "en": "Why chalk?!",
+        "ru_sha256": "184d146143364faa"
+      },
+      {
+        "index": 7,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Чтобы голос стал мягкий. Спать, я сказала.",
+        "en": "To make his voice soft. Sleep, I said.",
+        "ru_sha256": "8cf3e987a4c6a251"
+      }
+    ],
+    "play1": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Лампа есть, стенка есть, руки есть. Покажи мне зверей!",
+        "en": "We've got a lamp, a wall and hands. Show me animals!",
+        "ru_sha256": "acbf77bf81f64f93"
+      }
+    ],
+    "play1b": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Опять зверей! Только страшных не надо.",
+        "en": "Animals again! Just no scary ones.",
+        "ru_sha256": "d1eb5586eabf4581"
+      }
+    ],
+    "play_good": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Похоже! Ты почти как папа. Папа ещё рычал.",
+        "en": "It looks just like it! You're almost as good as Dad. Dad growled, too.",
+        "ru_sha256": "c01852f7add31112"
+      }
+    ],
+    "play_bad": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Это какой-то больной зверь. Но я его люблю.",
+        "en": "That's some kind of sick animal. But I love it.",
+        "ru_sha256": "5cffdc2e85225996"
+      }
+    ],
+    "third": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тиш. А у тебя сколько рук?",
+        "en": "Tish. How many hands do you have?",
+        "ru_sha256": "68010e1214940674"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Две.",
+        "en": "Two.",
+        "ru_sha256": "1732d081b5bdc7c7"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "И обе тут… А эта чья?",
+        "en": "And they're both here… So whose is that one?",
+        "ru_sha256": "7a5b6e8f4eab002d"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Всё. Ужинать. Быстро.",
+        "en": "That's it. Supper. Now.",
+        "ru_sha256": "92cc14d3ac17b764"
+      }
+    ],
+    "n1_wake": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Три удара.",
+        "en": "Three knocks.",
+        "ru_sha256": "b792a7a080e5bdd1"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Так стучит папа.",
+        "en": "That's how Dad knocks.",
+        "ru_sha256": "5662f998332238d5"
+      }
+    ],
+    "n1_door": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тш-ш.",
+        "en": "Shh.",
+        "ru_sha256": "851f23a49aaa9783"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мам, это же…",
+        "en": "Mom, that's…",
+        "ru_sha256": "cb9ae37154df2db6"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Это не он.",
+        "en": "It's not him.",
+        "ru_sha256": "df81e0c09cfaddc9"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Откуда ты знаешь?",
+        "en": "How do you know?",
+        "ru_sha256": "17dd4b88fc31f3eb"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "У него ключ.",
+        "en": "He has a key.",
+        "ru_sha256": "637982514535403d"
+      }
+    ],
+    "n1_knock": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Опять. Ровно три. Ни сильнее, ни тише.",
+        "en": "Again. Exactly three. No louder, no softer.",
+        "ru_sha256": "a3a8096db41d51c6"
+      },
+      {
+        "index": 1,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Это папа пришёл?",
+        "en": "Is that Dad?",
+        "ru_sha256": "eba232055bdb8a79"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Никого там нет, Фасолька. Это ветер.",
+        "en": "There's nobody there, Bean. It's the wind.",
+        "ru_sha256": "55d00ed0b29cd3ca"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ветер всегда стучит три раза?",
+        "en": "Does the wind always knock three times?",
+        "ru_sha256": "1c6571ef1b0d8cc5"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Воспитанный ветер.",
+        "en": "A well-mannered one.",
+        "ru_sha256": "be89d2522c4a3e84"
+      }
+    ],
+    "n1_choice": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Можно ведь просто спросить.",
+        "en": "I could just ask.",
+        "ru_sha256": "bdcaa6ee94636421"
+      },
+      {
+        "index": 1,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "ask",
+        "ru": "«Папа?»",
+        "en": "\"Dad?\"",
+        "ru_sha256": "e972d613dc9c18ad"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "quiet",
+        "ru": "Молчать",
+        "en": "Keep quiet",
+        "ru_sha256": "fc3f061cbeac38ba"
+      }
+    ],
+    "n1_ask": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папа?",
+        "en": "Dad?",
+        "ru_sha256": "3a87f431433b33da"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "За дверью перестали дышать. А до этого, выходит, дышали.",
+        "en": "Behind the door, the breathing stops. So there had been breathing.",
+        "ru_sha256": "04be93a153fdf65e"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Зачем ты… Ладно. Ладно. Поздно.",
+        "en": "Why did you… Never mind. Never mind. Too late.",
+        "ru_sha256": "ee684f3b581c64a8"
+      }
+    ],
+    "n1_quiet": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мы стоим втроём и не дышим.",
+        "en": "The three of us stand there, not breathing.",
+        "ru_sha256": "e079381a9a9b7f7a"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Шаги уходят. Вокруг дома. Медленно, под каждым окном.",
+        "en": "Footsteps move off. Around the house. Slowly, under every window.",
+        "ru_sha256": "049545ed422947f3"
+      }
+    ],
+    "n1_end": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "До утра никто не спал. Но все очень старались.",
+        "en": "Nobody slept till morning. But we all tried very hard.",
+        "ru_sha256": "58e142caa70e53e7"
+      }
+    ],
+    "peep_n1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Снег. Темнота. Никого.",
+        "en": "Snow. Dark. Nobody.",
+        "ru_sha256": "2a6767122c8f1e75"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "И следов на крыльце нет.",
+        "en": "And no footprints on the porch.",
+        "ru_sha256": "415e9b7efb3685f1"
+      }
+    ],
+    "d2_wake": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тиша! Тиша, вставай! Папа приходил!",
+        "en": "Tisha! Tisha, get up! Dad was here!",
+        "ru_sha256": "fd943555610055c9"
+      }
+    ],
+    "d2_kitchen": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Смотри, тарелка пустая! Он всё съел!",
+        "en": "Look, the bowl's empty! He ate it all!",
+        "ru_sha256": "fd1701810e2e551a"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дверь была заперта.",
+        "en": "The door was locked.",
+        "ru_sha256": "2e9fd11ee386d313"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "У него же ключ. Мама сама сказала.",
+        "en": "He's got a key. Mom said so herself.",
+        "ru_sha256": "f68ec36b02095cbd"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "…",
+        "en": "…",
+        "ru_sha256": "ab5df625bc76dbd4"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тиша. Сходишь к бабе Нюре? Соль кончилась, и молока спроси. Она за третьим столбом.",
+        "en": "Tisha. Would you go to Granny Nyura's? We're out of salt, and ask for some milk. She's past the third pole.",
+        "ru_sha256": "dca62a890b18c7fe"
+      },
+      {
+        "index": 5,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "На маме папина рубашка. Рукава подвёрнуты три раза.",
+        "en": "Mom is wearing Dad's shirt. The sleeves are rolled up three times.",
+        "ru_sha256": "bf74d6149327f104"
+      },
+      {
+        "index": 6,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Что? Мой свитер сохнет. А тут, смотри, карман с уловом.",
+        "en": "What? My sweater's drying. And look, this pocket had a catch in it.",
+        "ru_sha256": "4e38aaaff9019e9e"
+      },
+      {
+        "index": 7,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Держи. Предохранитель. Так и носил у сердца.",
+        "en": "Here. A fuse. He carried it right next to his heart.",
+        "ru_sha256": "7476084dd043d579"
+      }
+    ],
+    "d2_eve": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Соль! Молоко! Ты не сын, ты чудо.",
+        "en": "Salt! Milk! You're not a son, you're a wonder.",
+        "ru_sha256": "695993097a0aaf0b"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Что баба Нюра?",
+        "en": "How's Granny Nyura?",
+        "ru_sha256": "598da2a313a4b459"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Сказала, чтобы ты долго не ждала.",
+        "en": "She said not to wait too long.",
+        "ru_sha256": "a0c2f2454e57cb98"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "…",
+        "en": "…",
+        "ru_sha256": "ab5df625bc76dbd4"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дрова у печи. Суп через полчаса.",
+        "en": "Wood's by the stove. Soup in half an hour.",
+        "ru_sha256": "9cbc12bc4d830b97"
+      }
+    ],
+    "d2_radio": [
+      {
+        "index": 0,
+        "speaker": "R",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "…бригада Северной линии… кш-ш… просим родственников…",
+        "en": "…Northern line crew… kssh… relatives are asked to…",
+        "ru_sha256": "50ceb66cbfda2f73"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Батарейки.",
+        "en": "The batteries.",
+        "ru_sha256": "d8c6374f967ab46f"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ты их вчера сменила.",
+        "en": "You changed them yesterday.",
+        "ru_sha256": "3ffb49471ad9b149"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Значит, плохие батарейки.",
+        "en": "Then they're bad batteries.",
+        "ru_sha256": "c3ac2dfc6188b4d5"
+      }
+    ],
+    "d2_button": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я второго снеговика не лепила. А что, он красивый?",
+        "en": "I didn't make a second snowman. Why, is it pretty?",
+        "ru_sha256": "ccfe83c0ff6fb6c7"
+      }
+    ],
+    "d2_vera": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Если баба Нюра предложит чай, соглашайся. Если предложит посидеть подольше, у тебя дела.",
+        "en": "If Granny Nyura offers tea, say yes. If she asks you to stay longer, you've got things to do.",
+        "ru_sha256": "2a4025b742b068fb"
+      }
+    ],
+    "d2_snow": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Вчера был один.",
+        "en": "Yesterday there was one.",
+        "ru_sha256": "712f3ef6949b126b"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "На втором мамин фартук. Мамин фартук висит на кухне. Я его только что видел.",
+        "en": "The second one is wearing Mom's apron. Mom's apron is in the kitchen. I just saw it.",
+        "ru_sha256": "c6843ae633501b53"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "И следов вокруг нет. Ни одного.",
+        "en": "And there are no footprints around it. Not one.",
+        "ru_sha256": "058aec3257ce4d1e"
+      }
+    ],
+    "pole3": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Третий. Отсюда уже видно бабы-Нюрину трубу.",
+        "en": "Three. I can see Granny Nyura's chimney from here.",
+        "ru_sha256": "6815b25f68274036"
+      }
+    ],
+    "nyura1": [
+      {
+        "index": 0,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дверь закрой, не лето. Тиша, что ли? Вырос. Или это я усохла.",
+        "en": "Shut the door, it's not summer. Is that Tisha? You've grown. Or I've shrunk.",
+        "ru_sha256": "7bcaf1ed603d5b4b"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Здравствуйте, баб Нюр. Мама за солью прислала.",
+        "en": "Hello, Granny Nyura. Mom sent me for salt.",
+        "ru_sha256": "1caca85cf029368f"
+      },
+      {
+        "index": 2,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Двенадцать дней взаперти, а соль только кончилась. Хозяйственная.",
+        "en": "Twelve days shut in, and only now out of salt. A good housekeeper.",
+        "ru_sha256": "ee6ccd22ab6243de"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А там… это дед Коля?",
+        "en": "And that's… is that Grandpa Kolya?",
+        "ru_sha256": "9d13b617fa01f88d"
+      },
+      {
+        "index": 4,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Коля. Коль, поздоровайся.",
+        "en": "Kolya. Say hello, Kolya.",
+        "ru_sha256": "4b0cee58a26b7f49"
+      },
+      {
+        "index": 5,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дед Коля сидит лицом к стене.",
+        "en": "Grandpa Kolya sits facing the wall.",
+        "ru_sha256": "c9329315aa615b6d"
+      },
+      {
+        "index": 6,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он у меня неразговорчивый.",
+        "en": "He's not much of a talker.",
+        "ru_sha256": "4ad8e692864b4534"
+      }
+    ],
+    "nyura2": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мама говорила, дед Коля пропал. Ещё до моего рождения.",
+        "en": "Mom said Grandpa Kolya went missing. Before I was born.",
+        "ru_sha256": "4c6d8dde7d6921ef"
+      },
+      {
+        "index": 1,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Пропал. В прошлую Долгую. Так эту зиму зовут, когда она за одну ночь и насовсем.",
+        "en": "He did. In the last Long One. That's what they call a winter like this: comes in one night and stays.",
+        "ru_sha256": "8d53e14db416a226"
+      },
+      {
+        "index": 2,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А в феврале постучал. Я и открыла.",
+        "en": "And in February he knocked. So I opened.",
+        "ru_sha256": "2cf0e168a41b0fe4"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Но это же не он.",
+        "en": "But that isn't him.",
+        "ru_sha256": "9a5da32465f94faf"
+      },
+      {
+        "index": 4,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Знаю, что не он. Зато не одна.",
+        "en": "I know it isn't. But I'm not alone.",
+        "ru_sha256": "e26bf6778793f4d0"
+      },
+      {
+        "index": 5,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Слушай сюда, монтёр. Оно приходит туда, где ждут. Лампа в окне, лишняя тарелка: вот ему и приглашение.",
+        "en": "Now listen, electrician. It comes where someone's waiting. A lamp in the window, a spare bowl: there's your invitation.",
+        "ru_sha256": "3d483f5a33c284ed"
+      },
+      {
+        "index": 6,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Через стену слышит, да плохо. Что не расслышит, то додумает. На том и попадается.",
+        "en": "It listens through the wall, but badly. What it doesn't catch, it makes up. That's how you catch it out.",
+        "ru_sha256": "d5d3562a30f79827"
+      },
+      {
+        "index": 7,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А как его прогнать?",
+        "en": "How do you drive it off?",
+        "ru_sha256": "fa08c1a33586cfa1"
+      },
+      {
+        "index": 8,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Когда провода гудят, оно глохнет. В ту зиму загудели в марте. А я в феврале открыла.",
+        "en": "When the wires hum, it goes deaf. That winter they started humming in March. I opened in February.",
+        "ru_sha256": "c3da22bdcc78a989"
+      },
+      {
+        "index": 9,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ну, что застыл. Вот соль, вот молоко. И вот это возьми, Коля запасливый был.",
+        "en": "Well, don't just stand there. Salt, milk. And take this, Kolya always kept spares.",
+        "ru_sha256": "0b6db9c0af4012b1"
+      }
+    ],
+    "nyura3": [
+      {
+        "index": 0,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Иди, пока светло. И скажи матери: пусть долго не ждёт. Она поймёт.",
+        "en": "Go while it's light. And tell your mother not to wait too long. She'll understand.",
+        "ru_sha256": "482ded51a2793148"
+      }
+    ],
+    "kolya1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Перед ним тарелка супа. Сверху плёнка пыли.",
+        "en": "There's a bowl of soup in front of him. With a skin of dust on it.",
+        "ru_sha256": "1f83d3e4c7fec135"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он не ест. Кажется, он вообще не двигался сорок лет.",
+        "en": "He isn't eating. I don't think he's moved in forty years.",
+        "ru_sha256": "dbddb6e90e17cbe5"
+      }
+    ],
+    "kolya2": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Баб Нюр. У него глаз нет.",
+        "en": "Granny Nyura. He hasn't got any eyes.",
+        "ru_sha256": "a7278f8833703ef8"
+      },
+      {
+        "index": 1,
+        "speaker": "N",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Были. Первые лет десять я помнила какие. А потом сама подзабыла.",
+        "en": "He had them. The first ten years or so I remembered what they were like. Then I started to forget.",
+        "ru_sha256": "6eba645b97e63cd7"
+      }
+    ],
+    "pole4": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Четвёртый. Надо же, я запоминаю, как он это делал. Руки запоминают.",
+        "en": "Four. Funny, I'm starting to remember how he did it. My hands are.",
+        "ru_sha256": "75d1e37a48bcab4f"
+      }
+    ],
+    "gena1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дядя Гена. Из папиной бригады. Лицо такое, будто он сейчас пошутит.",
+        "en": "Uncle Gena. From Dad's crew. He looks like he's about to tell a joke.",
+        "ru_sha256": "5f558c1b98632be6"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "В руке предохранитель. Нёс кому-то.",
+        "en": "There's a fuse in his hand. He was bringing it to someone.",
+        "ru_sha256": "6aad914a09356620"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "take",
+        "ru": "Взять предохранитель",
+        "en": "Take the fuse",
+        "ru_sha256": "0fd422288b7d1e5b"
+      },
+      {
+        "index": 3,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "leave",
+        "ru": "Оставить. Это его",
+        "en": "Leave it. It's his",
+        "ru_sha256": "8700c02cde59ff21"
+      }
+    ],
+    "gena_take": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я верну, дядь Ген. На столб поставлю, как вы хотели.",
+        "en": "I'll put it to use, Uncle Gena. On the pole, like you meant to.",
+        "ru_sha256": "e49302209a75431f"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я стряхнул снег с его шапки. Он стоит лицом к городу. Там его дом.",
+        "en": "I brush the snow off his hat. He's facing the town. That's where his home is.",
+        "ru_sha256": "dd44e348d80a0a46"
+      }
+    ],
+    "gena_leave": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я стряхнул снег с его шапки и пошёл дальше.",
+        "en": "I brush the snow off his hat and walk on.",
+        "ru_sha256": "911e2920e78da307"
+      }
+    ],
+    "gena1b": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дядя Гена. Не шевелится.",
+        "en": "Uncle Gena. He isn't moving.",
+        "ru_sha256": "3e06281f74f3ac70"
+      }
+    ],
+    "gena3": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "С шапки у дяди Гены капает.",
+        "en": "Water is dripping from Uncle Gena's hat.",
+        "ru_sha256": "5aaf5d6c866d158a"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Снег вокруг него подтаял. А рядом горит фонарь, который я починил.",
+        "en": "The snow around him has melted. And the lamp I fixed is burning right beside him.",
+        "ru_sha256": "48e099b5ead4efc5"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дядя Ген, вы только не торопитесь. Тут теперь светло.",
+        "en": "Uncle Gena, take your time. There's light here now.",
+        "ru_sha256": "0e90333e14871359"
+      },
+      {
+        "index": 3,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он поворачивает голову. Медленно, как будто вспоминает, как это делается.",
+        "en": "He turns his head. Slowly, as if remembering how it's done.",
+        "ru_sha256": "68506c9a9ff37ac0"
+      }
+    ],
+    "gena3b": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Капает. Чаще, чем в прошлый раз.",
+        "en": "Still dripping. Faster than before.",
+        "ru_sha256": "c339ee5f054d4360"
+      }
+    ],
+    "gena2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он стоял лицом к городу. Точно к городу.",
+        "en": "He was facing the town. I'm sure he was.",
+        "ru_sha256": "1af603fd335593da"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А теперь стоит у самой дороги и показывает на неё рукой.",
+        "en": "Now he's right by the road, pointing at it.",
+        "ru_sha256": "d1e21984b87c3c64"
+      }
+    ],
+    "pole5": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Пятый. Рельсы. Поезд так и стоит.",
+        "en": "Five. The tracks. The train is still standing there.",
+        "ru_sha256": "8452c6e71882c3d6"
+      }
+    ],
+    "train_in": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Поезд встал в ту самую ночь. Кто-то вышел сам. Кто-то остался сидеть.",
+        "en": "The train stopped that very night. Some of them walked out. Some stayed in their seats.",
+        "ru_sha256": "f8feda53b34ddbdf"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Все смотрят в окна.",
+        "en": "They're all looking out of the windows.",
+        "ru_sha256": "74339355d6ad09eb"
+      }
+    ],
+    "cond1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Проводница. Протягивает билет, как будто я сейчас сяду.",
+        "en": "The conductor. Holding out a ticket, as if I'm about to sit down.",
+        "ru_sha256": "9b897c90a38f0959"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "На билете место рядом с ней.",
+        "en": "The seat on the ticket is the one next to her.",
+        "ru_sha256": "a436bb14aa1cc44c"
+      }
+    ],
+    "seat1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Глаза закрыты. На ресницах иней. Улыбается.",
+        "en": "Eyes shut. Frost on the lashes. Smiling.",
+        "ru_sha256": "c0f45bb3a060f177"
+      }
+    ],
+    "suitcase": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Чемодан монтёра. Запаска: два предохранителя. И банка тушёнки, папа без неё из дома не выходит.",
+        "en": "An electrician's case. Two spare fuses. And a tin of stew; Dad never leaves home without one.",
+        "ru_sha256": "a47c901b4647724e"
+      }
+    ],
+    "train_turn": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Раньше они смотрели в окна.",
+        "en": "They were looking out of the windows before.",
+        "ru_sha256": "63f82b5455cab631"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я просто иду. Спокойно иду к выходу.",
+        "en": "I'll just walk. Walk calmly to the door.",
+        "ru_sha256": "33449102a5661972"
+      }
+    ],
+    "pole6": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Шестой. Половина линии.",
+        "en": "Six. Half the line.",
+        "ru_sha256": "5a0de5c059e4c329"
+      }
+    ],
+    "storm1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Метель. Ни столбов, ни дороги.",
+        "en": "A blizzard. No poles, no road.",
+        "ru_sha256": "c25484f9a73d6dd6"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дальше сегодня нельзя. Надо домой.",
+        "en": "I can't go any further today. I have to get home.",
+        "ru_sha256": "e00a79bd1b86f05a"
+      }
+    ],
+    "storm2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Рядом с моими следами ещё одни. Больше моих.",
+        "en": "There's another set of footprints next to mine. Bigger than mine.",
+        "ru_sha256": "a163884f0fadceae"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Они появляются, когда иду я.",
+        "en": "They appear when I walk.",
+        "ru_sha256": "0bcbe5cbbc4b98d4"
+      }
+    ],
+    "storm_run": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Когда бегу, следы пропадают. А за ними и дорога.",
+        "en": "When I run, the footprints vanish. And the road goes with them.",
+        "ru_sha256": "3126273e622fb398"
+      }
+    ],
+    "storm_end": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Столб. Гудит. Следы дошли до него и кончились.",
+        "en": "The pole. Humming. The footprints came right up to it and stopped.",
+        "ru_sha256": "6ee6f390d199924e"
+      },
+      {
+        "index": 1,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "thanks",
+        "ru": "«Спасибо»",
+        "en": "\"Thank you\"",
+        "ru_sha256": "7f624c1e487747a7"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "quiet",
+        "ru": "Идти домой молча",
+        "en": "Go home without a word",
+        "ru_sha256": "1aa62c3ab7843070"
+      }
+    ],
+    "storm_thanks": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Спасибо.",
+        "en": "Thank you.",
+        "ru_sha256": "d34921bc56be01bb"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Снег рядом со мной примялся. Как будто кто-то сел.",
+        "en": "The snow beside me sinks a little. As if someone sat down.",
+        "ru_sha256": "6223b6426d9849bf"
+      }
+    ],
+    "faint": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Меня кто-то нёс. От него пахло снегом и немного дымом.",
+        "en": "Somebody was carrying me. He smelled of snow, and a little of smoke.",
+        "ru_sha256": "bd47f63918bb6900"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Очнулся на крыльце. Половины припасов нет.",
+        "en": "I came to on the porch. Half of what I carried is gone.",
+        "ru_sha256": "d258559999e4a15e"
+      }
+    ],
+    "eve_vera2": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Знаешь, как мы с ним познакомились? Он фонарь чинил под моим окном. Три вечера подряд.",
+        "en": "Know how we met? He was fixing the street lamp under my window. Three evenings in a row.",
+        "ru_sha256": "b9580ca0f1610334"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Долго.",
+        "en": "That's long.",
+        "ru_sha256": "4b9ec3981875c8ed"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Фонарь был исправный.",
+        "en": "There was nothing wrong with the lamp.",
+        "ru_sha256": "ba4fcb354d81270b"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "На третий вечер я вынесла ему суп. «Слезай, — говорю, — монтёр, остынет».",
+        "en": "On the third evening I took him some soup. \"Climb down, electrician,\" I said, \"it's getting cold.\"",
+        "ru_sha256": "4bccd21bcae7ca25"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "До сих пор так зову.",
+        "en": "I still call him in like that.",
+        "ru_sha256": "d9988fbfc829e45b"
+      }
+    ],
+    "dom1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "За печкой кто-то вздохнул. Фасолька говорит, это домовой.",
+        "en": "Something sighed behind the stove. Bean says it's the house spirit.",
+        "ru_sha256": "3ef892447198ac9e"
+      }
+    ],
+    "dom2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Два жёлтых огонька. Моргнули.",
+        "en": "Two yellow lights. They blinked.",
+        "ru_sha256": "6d984e73e818f405"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ворчит, как папа по понедельникам.",
+        "en": "It grumbles like Dad on Mondays.",
+        "ru_sha256": "1c06c1f223669c42"
+      }
+    ],
+    "saucer": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Блюдце молока за печку. Чтобы свои не обижались.",
+        "en": "A saucer of milk behind the stove. So nobody at home feels left out.",
+        "ru_sha256": "6da9b4c82cd2b0d7"
+      }
+    ],
+    "d2_table": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А папину тарелку поставили?",
+        "en": "Did we put out Dad's bowl?",
+        "ru_sha256": "bf640579376efc79"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Баба Нюра сказала, лишняя тарелка его и зовёт. Того, другого.",
+        "en": "Granny Nyura says the spare bowl is what calls it. The other one.",
+        "ru_sha256": "e2f58fcb18c11b8f"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Баба Нюра много чего говорит.",
+        "en": "Granny Nyura says a lot of things.",
+        "ru_sha256": "3e4615f7e51218c2"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Разливай, Тиша. Как сам решишь.",
+        "en": "You pour, Tisha. However you decide.",
+        "ru_sha256": "546d583e80d4bcf8"
+      }
+    ],
+    "tale2": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Снова пришёл волк. Голос мягкий, а лапу на окно положил, и лапа чёрная».",
+        "en": "\"The wolf came again. His voice was soft, but he put his paw on the sill, and the paw was black.\"",
+        "ru_sha256": "38c855a5c0816fd0"
+      },
+      {
+        "index": 1,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "И они опять не открыли!",
+        "en": "And they didn't open again!",
+        "ru_sha256": "368b02d4169a1f5a"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Побежал волк к мельнику: посыпь мне лапы мукой».",
+        "en": "\"So the wolf ran to the miller: sprinkle my paws with flour.\"",
+        "ru_sha256": "4da80d3d0aeb7f4e"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "И мельник посыпал?",
+        "en": "And the miller did it?",
+        "ru_sha256": "b4257d23f07697c4"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Испугался и посыпал.",
+        "en": "He was frightened, so he did.",
+        "ru_sha256": "19d288c11c44e05b"
+      },
+      {
+        "index": 5,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Белая лапа ещё не мамина.",
+        "en": "A white paw doesn't make it Mom's.",
+        "ru_sha256": "d38796cf5fd48db2"
+      },
+      {
+        "index": 6,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Умница. Запомни это.",
+        "en": "Clever girl. Remember that.",
+        "ru_sha256": "f96c154ea5864f50"
+      }
+    ],
+    "n2_dom": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тук. Тук-тук. Не в дверь. По трубе, за печкой.",
+        "en": "Tap. Tap-tap. Not at the door. On the pipe, behind the stove.",
+        "ru_sha256": "3973a3a3eeac9790"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Домовой будит. Значит, что-то не так.",
+        "en": "The house spirit is waking me. So something's wrong.",
+        "ru_sha256": "d256c0720c722cd9"
+      }
+    ],
+    "n2_wake": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "На кухне кто-то ходит.",
+        "en": "Someone's moving in the kitchen.",
+        "ru_sha256": "217ad849ad04e949"
+      }
+    ],
+    "n2_soup": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мама. Держит папину тарелку.",
+        "en": "Mom. She's holding Dad's bowl.",
+        "ru_sha256": "232981d6cc4fee3b"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Выливает суп обратно в кастрюлю. Медленно, чтобы не звякнуть.",
+        "en": "Pouring the soup back into the pot. Slowly, so it doesn't clink.",
+        "ru_sha256": "d156f323a8f8dc52"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "see",
+        "ru": "Войти",
+        "en": "Go in",
+        "ru_sha256": "8fc9ab2eeb38ad7a"
+      },
+      {
+        "index": 3,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "hide",
+        "ru": "Тихо отойти",
+        "en": "Step back quietly",
+        "ru_sha256": "f18dac0e988c109d"
+      }
+    ],
+    "n2_hide": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я отошёл на цыпочках. Она бы не хотела, чтобы я видел.",
+        "en": "I tiptoed away. She wouldn't want me to see.",
+        "ru_sha256": "579c616f692ad339"
+      }
+    ],
+    "n2_voice": [
+      {
+        "index": 0,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Сынок.",
+        "en": "Son.",
+        "ru_sha256": "bf0e160c000aa4b6"
+      },
+      {
+        "index": 1,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Сынок, открой. Это папа.",
+        "en": "Son, open up. It's Dad.",
+        "ru_sha256": "83f0299332f51999"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Стой.",
+        "en": "Stop.",
+        "ru_sha256": "370cbf592d1db808"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Это папин голос.",
+        "en": "That's Dad's voice.",
+        "ru_sha256": "c35f3d746b2c3080"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Голос папин.",
+        "en": "The voice is.",
+        "ru_sha256": "53afe8251c732ae3"
+      },
+      {
+        "index": 5,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Можно я его спрошу? Про то, что знает только папа.",
+        "en": "Can I ask it something? Something only Dad would know.",
+        "ru_sha256": "ef11f21384c9d80e"
+      },
+      {
+        "index": 6,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Спрашивай. Дверь не трогай.",
+        "en": "Ask. Don't touch the door.",
+        "ru_sha256": "2b449c14900f01a7"
+      }
+    ],
+    "peep1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Пальто. Пуговица. Руки. Белые, как в муке.",
+        "en": "A coat. A button. Hands. White, as if floured.",
+        "ru_sha256": "7df1dc09b5f34439"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Лица не видно. Оно выше.",
+        "en": "I can't see the face. It's higher up.",
+        "ru_sha256": "ec9d6347fe16060c"
+      }
+    ],
+    "peep2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Темно. Он закрыл глазок ладонью.",
+        "en": "Dark. It has its palm over the peephole.",
+        "ru_sha256": "ac1c479729cef27a"
+      }
+    ],
+    "open_warn": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тиша. Руку. Убери.",
+        "en": "Tisha. Take. Your hand. Away.",
+        "ru_sha256": "f66c22a94709f89e"
+      },
+      {
+        "index": 1,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "stop",
+        "ru": "Отойти от двери",
+        "en": "Step back from the door",
+        "ru_sha256": "38d86a2e6250a165"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "open",
+        "ru": "Открыть",
+        "en": "Open it",
+        "ru_sha256": "ea1f40824607e0d1"
+      }
+    ],
+    "open_bad": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Щёлкнул замок.",
+        "en": "The lock clicks.",
+        "ru_sha256": "d8436291ce169c84"
+      },
+      {
+        "index": 1,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Вот и хорошо, сынок. Вот я и дома.",
+        "en": "That's better, son. Now I'm home.",
+        "ru_sha256": "fdb833d14cffadc0"
+      }
+    ],
+    "end_open_dad": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Щёлкнул замок.",
+        "en": "The lock clicks.",
+        "ru_sha256": "d8436291ce169c84"
+      },
+      {
+        "index": 1,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Монтёра… ждали?",
+        "en": "Were you… expecting an electrician?",
+        "ru_sha256": "9294e8768691063d"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он весь в снегу. На руке одна варежка. Красная.",
+        "en": "He's covered in snow. One mitten on. Red.",
+        "ru_sha256": "e19317f6c42bbb9e"
+      }
+    ],
+    "end_guest": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Щёлкнул замок.",
+        "en": "The lock clicks.",
+        "ru_sha256": "d8436291ce169c84"
+      },
+      {
+        "index": 1,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Вот и хорошо, сынок. Вот я и дома.",
+        "en": "That's better, son. Now I'm home.",
+        "ru_sha256": "fdb833d14cffadc0"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Второй стучал ещё долго. Мы сделали погромче радио.",
+        "en": "The other one kept knocking for a long time. We turned the radio up.",
+        "ru_sha256": "3b088c562b4abbca"
+      }
+    ],
+    "open_bad2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Стол накрыт на пятерых. Никто не помнит, кто накрывал.",
+        "en": "The table is laid for five. Nobody remembers who laid it.",
+        "ru_sha256": "5a10bf4470b8bfa3"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мы едим. Он не ест. Он учится держать ложку.",
+        "en": "We eat. It doesn't. It's learning how to hold a spoon.",
+        "ru_sha256": "5542f5fa881dd0e6"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Нет. Не так. Я ещё не открывал. Я стою у двери, и рука на замке.",
+        "en": "No. That's not it. I haven't opened yet. I'm at the door, with my hand on the lock.",
+        "ru_sha256": "f92344ac24df3067"
+      }
+    ],
+    "ans_right": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Так. Именно так у меня и записано.",
+        "en": "Yes. That's just how I wrote it down.",
+        "ru_sha256": "d95daea72c092ee3"
+      }
+    ],
+    "ans_wrong": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Нет. Я сам исправил эту строчку. Он повторяет ошибку.",
+        "en": "No. I corrected that line myself. It's repeating the mistake.",
+        "ru_sha256": "80bfd7990fe68a90"
+      }
+    ],
+    "ans_evade": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он не ответил.",
+        "en": "It didn't answer.",
+        "ru_sha256": "7ce3a8e810e08028"
+      }
+    ],
+    "n2_end": [
+      {
+        "index": 0,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ничего, сынок. Я подожду. Я умею ждать.",
+        "en": "It's all right, son. I'll wait. I'm good at waiting.",
+        "ru_sha256": "5fa53b6d2cd6ee1c"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Шаги. Мимо кухни.",
+        "en": "Footsteps. Past the kitchen.",
+        "ru_sha256": "4d12bc28052611b2"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тиш… А где мой рисунок?",
+        "en": "Tish… Where's my drawing?",
+        "ru_sha256": "5d64cea25873ccb3"
+      }
+    ],
+    "n2_draw": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он висел внутри. Лицом на улицу.",
+        "en": "It was hanging on the inside. Facing out.",
+        "ru_sha256": "5b3f2d462c44ea12"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Теперь он снаружи. Лицом к нам.",
+        "en": "Now it's outside. Facing in.",
+        "ru_sha256": "51e9e4ca93f143f3"
+      }
+    ],
+    "n2_out": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Рисунок отлепился от стекла и ушёл в темноту. На высоте двух метров.",
+        "en": "The drawing peels off the glass and moves away into the dark. Two metres off the ground.",
+        "ru_sha256": "fd43313261566fc6"
+      }
+    ],
+    "btn_door": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я только посмотрю. Он же замёрз.",
+        "en": "I'll just look. He must be freezing.",
+        "ru_sha256": "02a8edff162db6bf"
+      }
+    ],
+    "btn_door2": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Пойдём. Руки ледяные.",
+        "en": "Come on. Your hands are like ice.",
+        "ru_sha256": "e4168ddc4e10c7fd"
+      },
+      {
+        "index": 1,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дома тоже холодно. Вот я и подумала: какая разница.",
+        "en": "It's cold in the house too. So I thought: what's the difference.",
+        "ru_sha256": "3a385f00837acec6"
+      }
+    ],
+    "d3_wake": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тиш. Можно я сегодня не буду ставить папину тарелку?",
+        "en": "Tish. Is it all right if I don't set Dad's bowl today?",
+        "ru_sha256": "950a070470333af0"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Почему?",
+        "en": "Why not?",
+        "ru_sha256": "01330bfb1d9b919d"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он вчера неправильно говорил. Папа говорит «Тишка». А этот говорит «сынок».",
+        "en": "He talked wrong last night. Dad says \"Tishka.\" This one says \"son.\"",
+        "ru_sha256": "9d3ae34c32a221c0"
+      }
+    ],
+    "d3_vera": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я не прощаюсь. Я говорю: к ужину.",
+        "en": "I'm not saying goodbye. I'm saying: be back for supper.",
+        "ru_sha256": "33c74005b4453b60"
+      }
+    ],
+    "d3_button": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Если увидишь папу, скажи ему, что я его тарелку помыла.",
+        "en": "If you see Dad, tell him I washed his bowl.",
+        "ru_sha256": "30411121daf7f893"
+      }
+    ],
+    "d3_dom": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Блюдце пустое. А в нём предохранитель.",
+        "en": "The saucer's empty. There's a fuse in it.",
+        "ru_sha256": "21800d7645ed70cf"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Спасибо, хозяин.",
+        "en": "Thank you, master of the house.",
+        "ru_sha256": "996e5957c22bd8c3"
+      }
+    ],
+    "d3_snow": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Четверо. Держатся за руки.",
+        "en": "Four of them. Holding hands.",
+        "ru_sha256": "4c364a4bcab29a80"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папа, мама, я. И Фасолька, меньше всех.",
+        "en": "Dad, Mom, me. And Bean, the smallest.",
+        "ru_sha256": "4287ff506b24975e"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Это не мы его ждём. Это он нас.",
+        "en": "We're not the ones waiting for it. It's waiting for us.",
+        "ru_sha256": "1ea5bdc5e331d807"
+      }
+    ],
+    "pole7": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Седьмой. Дальше лес.",
+        "en": "Seven. The forest starts here.",
+        "ru_sha256": "cb083ceabd0e1487"
+      }
+    ],
+    "bag": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папина сумка. Два предохранителя, моток провода и конфета. Конфету он всегда носил для Фасольки.",
+        "en": "Dad's bag. Two fuses, a coil of wire and a sweet. He always kept a sweet for Bean.",
+        "ru_sha256": "740b10e67a602d43"
+      }
+    ],
+    "pole8": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Восьмой. Лес прислушивается. Пусть слушает гул.",
+        "en": "Eight. The forest is listening. Let it listen to the hum.",
+        "ru_sha256": "8d3eef2c075fd2f9"
+      }
+    ],
+    "ski1": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Лыжница. Лыжи сняла и держит в руках. Лицом к лесу: кто-то позвал её оттуда.",
+        "en": "A girl in a ski hat. She's taken her skis off and is holding them. Facing the forest: someone called her from there.",
+        "ru_sha256": "1ee1213f21065b68"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Из кармана торчит предохранитель. Папин, с синей изолентой. Он ей дал, на всякий случай.",
+        "en": "There's a fuse in her pocket. One of Dad's, with blue tape. He gave it to her, just in case.",
+        "ru_sha256": "4f674ab3a0db1279"
+      },
+      {
+        "index": 2,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "take",
+        "ru": "Взять. Случай как раз всякий",
+        "en": "Take it. This is the case",
+        "ru_sha256": "84275ced4499a5fe"
+      },
+      {
+        "index": 3,
+        "speaker": null,
+        "is_choice": true,
+        "choice_tag": "leave",
+        "ru": "Не трогать",
+        "en": "Leave it alone",
+        "ru_sha256": "866a8e444a7ca186"
+      }
+    ],
+    "ski_take": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он бы вас довёл. Если бы вы не обернулись.",
+        "en": "He would have got you home. If you hadn't turned round.",
+        "ru_sha256": "8dc8e88bebc4ea90"
+      }
+    ],
+    "ski_leave": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Пусть будет у неё.",
+        "en": "Let her keep it.",
+        "ru_sha256": "d372eb06755056c8"
+      }
+    ],
+    "ski2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Она стояла лицом к лесу. Теперь смотрит на провод.",
+        "en": "She was facing the forest. Now she's looking at the wire.",
+        "ru_sha256": "25135192d5e0e564"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он гудит. Может, ей так теплее.",
+        "en": "It's humming. Maybe it's warmer for her that way.",
+        "ru_sha256": "572305446e48cddd"
+      }
+    ],
+    "ride": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дорога заледенела. До самого дома под горку.",
+        "en": "The road's iced over. Downhill all the way home.",
+        "ru_sha256": "dd78a82075a33be4"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папа говорил: в повороты наклоняйся, про остальное забудь.",
+        "en": "Dad used to say: lean into the turns and forget the rest.",
+        "ru_sha256": "5aa81b9756d60415"
+      }
+    ],
+    "ride_end": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я засмеялся. Первый раз с того четверга.",
+        "en": "I laughed. For the first time since that Thursday.",
+        "ru_sha256": "899a2d7d41c515c8"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Пап, ещё разок.",
+        "en": "One more time, Dad.",
+        "ru_sha256": "7359b6527bea0327"
+      }
+    ],
+    "pole9": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Девятый.",
+        "en": "Nine.",
+        "ru_sha256": "1ac19fb406f8286a"
+      }
+    ],
+    "pole10": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Десятый. Папа говорил, на десятом всегда хочется сесть. Садиться нельзя.",
+        "en": "Ten. Dad said that at the tenth you always want to sit down. You mustn't.",
+        "ru_sha256": "df69ebe8f8631e2d"
+      }
+    ],
+    "pole11": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Одиннадцатый. Вагончик светится. Кто-то оставил лампу.",
+        "en": "Eleven. There's a light in the wagon. Somebody left a lamp on.",
+        "ru_sha256": "873ca18949c65a88"
+      }
+    ],
+    "pole12": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Двенадцатый. Последний на папином участке.",
+        "en": "Twelve. The last one on Dad's stretch.",
+        "ru_sha256": "a62bad9d72c42220"
+      }
+    ],
+    "wagon_in": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папин запах. Мазут, табак, мокрая шерсть. И никого.",
+        "en": "It smells of Dad. Grease, tobacco, wet wool. And nobody here.",
+        "ru_sha256": "103de0faf21b977f"
+      }
+    ],
+    "diary": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«День третий. Генку позвала жена. Из леса. Жена у него в городе».",
+        "en": "\"Day three. Gena's wife called him. From the forest. His wife is in town.\"",
+        "ru_sha256": "fe9335d12f7bf57b"
+      },
+      {
+        "index": 1,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«День шестой. Меня зовёт Вера. Говорит: иди домой, суп готов. Вера бы сказала: слезай, монтёр, остынет».",
+        "en": "\"Day six. Vera is calling me. She says: come home, the soup is ready. Vera would say: climb down, electrician, it's getting cold.\"",
+        "ru_sha256": "ab99ef95d74e8da9"
+      },
+      {
+        "index": 2,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«День девятый. Оно носит чужие слова. Но путает мелочи. Держусь за мелочи».",
+        "en": "\"Day nine. It wears other people's words. But it muddles the small things. I hold on to the small things.\"",
+        "ru_sha256": "8c328b44b9145f91"
+      },
+      {
+        "index": 3,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Иду к дальней подстанции, включу с той стороны. С этой пусть включит кто-нибудь умный».",
+        "en": "\"Going to the far substation to switch it on from that side. Let someone clever do this side.\"",
+        "ru_sha256": "642d65fd95504a55"
+      },
+      {
+        "index": 4,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Ключ оставляю. Если вернусь не я, пусть у него ключа не будет».",
+        "en": "\"I'm leaving my key. If what comes back isn't me, it shouldn't have one.\"",
+        "ru_sha256": "213c0dade97eb873"
+      }
+    ],
+    "key": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папин ключ от дома.",
+        "en": "Dad's key to our house.",
+        "ru_sha256": "339772b399e69601"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Значит, если он вернётся, ему придётся стучать.",
+        "en": "So if he does come back, he'll have to knock.",
+        "ru_sha256": "d18d10897ddeb6dc"
+      }
+    ],
+    "locker": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ветошь, гайки, один целый предохранитель.",
+        "en": "Rags, nuts, one good fuse.",
+        "ru_sha256": "ed9b101a1844a544"
+      }
+    ],
+    "switch_all": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Двенадцать лампочек. Все горят.",
+        "en": "Twelve lights. All of them on.",
+        "ru_sha256": "847eda3e3dd95bfd"
+      }
+    ],
+    "switch_part": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Двенадцать лампочек. Горят не все.",
+        "en": "Twelve lights. Not all of them are on.",
+        "ru_sha256": "09f41906c5405d94"
+      }
+    ],
+    "switch_hang": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Рубильник тяжёлый. Я повис на нём весь.",
+        "en": "The switch is heavy. I'm hanging on it with my whole weight.",
+        "ru_sha256": "41fc269882ac7d44"
+      }
+    ],
+    "switch_hum": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Загудело. Не громко. Как будто кто-то большой вздохнул и решил жить дальше.",
+        "en": "It hums. Not loudly. As if someone big sighed and decided to go on living.",
+        "ru_sha256": "1d97009dbc656b6a"
+      }
+    ],
+    "switch_hole": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Линия загудела и осеклась. Дырявый гул. Но лучше, чем тишина.",
+        "en": "The line hums and stumbles. A hum with holes in it. Better than silence.",
+        "ru_sha256": "1fb3522726b32aa5"
+      }
+    ],
+    "d3_go": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Теперь домой. К ужину.",
+        "en": "Now home. For supper.",
+        "ru_sha256": "5d13bdbb41c4ae16"
+      }
+    ],
+    "d3_eve": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Пришёл.",
+        "en": "You came.",
+        "ru_sha256": "50c4cf46da5d2a5d"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мама держит меня за воротник и не отпускает. Наверное, забыла.",
+        "en": "Mom is holding me by the collar and not letting go. I think she forgot to.",
+        "ru_sha256": "82d0efd3f9cedad3"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "На ней синее платье. Я видел его только на фотографии.",
+        "en": "She's in a blue dress. I've only ever seen it in the photo.",
+        "ru_sha256": "61aa668571220222"
+      }
+    ],
+    "eve_vera3": [
+      {
+        "index": 0,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ты нарядная.",
+        "en": "You look nice.",
+        "ru_sha256": "224d693dd87dbe67"
+      },
+      {
+        "index": 1,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я в нём ему суп вынесла. Тогда, к фонарю. Пусть видит, куда идёт.",
+        "en": "I wore it the night I took him that soup. Out to the street lamp. So he can see where he's headed.",
+        "ru_sha256": "cbc6ce11aad67e9a"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он оставил ключ?",
+        "en": "He left the key?",
+        "ru_sha256": "19a24abb1a4cea66"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Чтобы тот, другой, не вошёл.",
+        "en": "So the other one couldn't get in.",
+        "ru_sha256": "d330a91ec4669392"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Дурак. Умный мой дурак.",
+        "en": "Fool. My clever fool.",
+        "ru_sha256": "731918917b900017"
+      }
+    ],
+    "d3_table": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Сколько тарелок, хозяин?",
+        "en": "How many bowls, man of the house?",
+        "ru_sha256": "c9ace28ae65e3da5"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Она правда спрашивает.",
+        "en": "She really is asking.",
+        "ru_sha256": "5790a3082579deea"
+      }
+    ],
+    "tale3": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Положил волк белую лапу на окно. И голос мягкий, и лапа белая. Козлята и отперли».",
+        "en": "\"The wolf put a white paw on the sill. The voice was soft and the paw was white. So the kids unlocked the door.\"",
+        "ru_sha256": "88a4299d9dc392b1"
+      },
+      {
+        "index": 1,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "И он всех съел.",
+        "en": "And he ate everyone.",
+        "ru_sha256": "ac79a4c319e2606d"
+      },
+      {
+        "index": 2,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Всех, кроме младшего. Младший спрятался в часах.",
+        "en": "All but the youngest. The youngest hid in the clock.",
+        "ru_sha256": "792e41798f920337"
+      },
+      {
+        "index": 3,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А если бы вернулся папа? Настоящий?",
+        "en": "And if Dad came back? The real one?",
+        "ru_sha256": "7ed9fb3f58ea8220"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тогда бы он постучал. И подождал, пока его узнают.",
+        "en": "Then he would knock. And wait until they knew him.",
+        "ru_sha256": "02ade29978724107"
+      }
+    ],
+    "n3_one": [
+      {
+        "index": 0,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Сынок. Я пришёл. Линия гудит, я слышал. Молодец.",
+        "en": "Son. I'm here. The line is humming, I heard it. Well done.",
+        "ru_sha256": "eed8c7e453ad60ac"
+      }
+    ],
+    "n3_peep": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он надел лицо.",
+        "en": "It's wearing a face.",
+        "ru_sha256": "e217e3e95896d64c"
+      }
+    ],
+    "n3_two": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Стук. Но этот стоит и не шевелится.",
+        "en": "A knock. But this one is standing quite still.",
+        "ru_sha256": "ad112b238b86d2b5"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "За дверью двое.",
+        "en": "There are two of them out there.",
+        "ru_sha256": "3267e6dee25b4ee8"
+      }
+    ],
+    "n3_two2": [
+      {
+        "index": 0,
+        "speaker": "L",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тиша, не слушай его.",
+        "en": "Tisha, don't listen to him.",
+        "ru_sha256": "aa328170c73005aa"
+      },
+      {
+        "index": 1,
+        "speaker": "M",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Не слушай его. Открой.",
+        "en": "Don't listen to him. Open up.",
+        "ru_sha256": "929bbe85c51e0556"
+      },
+      {
+        "index": 2,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Там два папы.",
+        "en": "There are two Dads.",
+        "ru_sha256": "d222c18dfe83439b"
+      },
+      {
+        "index": 3,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Там один папа. Или ни одного.",
+        "en": "There's one Dad. Or none.",
+        "ru_sha256": "87996a0e603d82b3"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Глазок замёрз. Тиша, спрашивай ты. У тебя всё записано.",
+        "en": "The peephole's frozen over. Tisha, you ask. You wrote it all down.",
+        "ru_sha256": "49dbc9a34978b053"
+      }
+    ],
+    "n3_ask7": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Этого не слышал никто. Кроме него.",
+        "en": "Nobody heard this. Nobody but him.",
+        "ru_sha256": "0f183b93555ea3f8"
+      }
+    ],
+    "n3_hum": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Лампа вспыхнула. По стенам, по полу, по зубам: гул.",
+        "en": "The lamp flares. Through the walls, the floor, my teeth: the hum.",
+        "ru_sha256": "8aa0c83baf2be3f0"
+      },
+      {
+        "index": 1,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Сынок, открой, это па… па… па…",
+        "en": "Son, open up, it's Da… Da… Da…",
+        "ru_sha256": "7e90596155589509"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Один голос смолк.",
+        "en": "One of the voices goes silent.",
+        "ru_sha256": "bdf8153d9d562aad"
+      }
+    ],
+    "end_shake": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Топнул два раза и отряхнулся. Так топает только папа.",
+        "en": "He stamps twice and shakes himself off. Only Dad stamps like that.",
+        "ru_sha256": "9a37a98a09764bf1"
+      }
+    ],
+    "end_four": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Слезай, монтёр. Остынет.",
+        "en": "Climb down, electrician. It's getting cold.",
+        "ru_sha256": "48758fe351f528b8"
+      },
+      {
+        "index": 1,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Верка…",
+        "en": "Vera…",
+        "ru_sha256": "1b4b4ad42d187c47"
+      },
+      {
+        "index": 2,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Пап. Я тогда…",
+        "en": "Dad. What I said…",
+        "ru_sha256": "3f43da3bfdada939"
+      },
+      {
+        "index": 3,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Знаю, Тишка. Я тоже. Поедем на рыбалку.",
+        "en": "I know, Tishka. Me too. We'll go fishing.",
+        "ru_sha256": "a4378a92c05d3373"
+      },
+      {
+        "index": 4,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "А я твою тарелку помыла!",
+        "en": "And I washed your bowl!",
+        "ru_sha256": "342f69341ddcd734"
+      }
+    ],
+    "end_four_cold": [
+      {
+        "index": 0,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Слезай, монтёр. Остынет.",
+        "en": "Climb down, electrician. It's getting cold.",
+        "ru_sha256": "48758fe351f528b8"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мы сидим вчетвером и едим суп. Он смотрит на меня. Я смотрю в тарелку.",
+        "en": "The four of us sit and eat soup. He's looking at me. I'm looking at my bowl.",
+        "ru_sha256": "f6eed28dd2dc9a3a"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Он так и не спросил. А я так и не сказал.",
+        "en": "He never asked. And I never said it.",
+        "ru_sha256": "d09b6cce41c2479b"
+      }
+    ],
+    "end_guest2": [
+      {
+        "index": 0,
+        "speaker": "P",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папа, ешь.",
+        "en": "Eat, Dad.",
+        "ru_sha256": "c94d516cc2d0daa6"
+      },
+      {
+        "index": 1,
+        "speaker": "E",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я ем, дочка.",
+        "en": "I'm eating, little one.",
+        "ru_sha256": "74ddf2e579f5ff0d"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мама улыбается. Фасолька улыбается. Он тоже улыбается, он иначе не умеет.",
+        "en": "Mom is smiling. Bean is smiling. So is he. It's the only thing he can do.",
+        "ru_sha256": "83960073217f4cbf"
+      },
+      {
+        "index": 3,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тепло. Никто больше не стучит.",
+        "en": "It's warm. Nobody knocks any more.",
+        "ru_sha256": "6a82eb616b262d1c"
+      },
+      {
+        "index": 4,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Какого цвета была варежка?",
+        "en": "What colour was the mitten?",
+        "ru_sha256": "326bb823da0edfc0"
+      }
+    ],
+    "end_three": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я убрал руку с замка.",
+        "en": "I take my hand off the lock.",
+        "ru_sha256": "5526dadfffc1d993"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Они стучали до рассвета. Сначала двое. Потом один. Потом никто.",
+        "en": "They knocked until dawn. First two of them. Then one. Then no one.",
+        "ru_sha256": "1368d14633d2d300"
+      }
+    ],
+    "end_hum": [
+      {
+        "index": 0,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Это кто линию поднял?",
+        "en": "Who got the line up?",
+        "ru_sha256": "7de467e4994e82c5"
+      },
+      {
+        "index": 1,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Я.",
+        "en": "I did.",
+        "ru_sha256": "0c69c2249adc3a99"
+      },
+      {
+        "index": 2,
+        "speaker": "D",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Один?",
+        "en": "Alone?",
+        "ru_sha256": "4c7bdca5f7443e1d"
+      },
+      {
+        "index": 3,
+        "speaker": "T",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Ты там всё мелом написал.",
+        "en": "You wrote it all down in chalk.",
+        "ru_sha256": "b6f63046025006eb"
+      },
+      {
+        "index": 4,
+        "speaker": "V",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Суп, монтёры. Остынет.",
+        "en": "Soup, electricians. It's getting cold.",
+        "ru_sha256": "27dc99bbb673505a"
+      },
+      {
+        "index": 5,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "За окном перестал идти снег. Я не сразу понял, что это за звук. Капало с крыши.",
+        "en": "Outside, the snow has stopped. It took me a moment to recognise the sound. The roof was dripping.",
+        "ru_sha256": "77d77b4998ef81c3"
+      }
+    ],
+    "look_calendar": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Двенадцатое. Мама перестала отрывать листки в день, когда он ушёл. Потом начала снова.",
+        "en": "The twelfth. Mom stopped tearing off the pages the day he left. Then she started again.",
+        "ru_sha256": "ecccb1153ff8ef7e"
+      }
+    ],
+    "look_calendar2": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Тринадцатое. Листок оторван ровно, по линейке. Мама всё делает ровно, когда волнуется.",
+        "en": "The thirteenth. The page is torn off straight, as if with a ruler. Mom does everything straight when she worries.",
+        "ru_sha256": "dc09e8099a879b00"
+      }
+    ],
+    "look_calendar3": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Четырнадцатое. Под листками видно стену. Обои там ярче, чем вокруг.",
+        "en": "The fourteenth. You can see the wall under the pages. The wallpaper there is brighter than the rest.",
+        "ru_sha256": "9caa25ca642cdfac"
+      }
+    ],
+    "look_fridge": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Холодильник выключен. Он теперь самое тёплое место на кухне.",
+        "en": "The fridge is off. It's the warmest place in the kitchen now.",
+        "ru_sha256": "24f3c93c9f3d8369"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папина записка, ещё осенняя: «Тиша, вынеси золу. К ужину буду».",
+        "en": "A note from Dad, back from the autumn: \"Tisha, take out the ash. Back by supper.\"",
+        "ru_sha256": "a9a05cbdf317299f"
+      },
+      {
+        "index": 2,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Золу я тогда не вынес. Мама записку не снимает.",
+        "en": "I never did take out the ash. Mom won't take the note down.",
+        "ru_sha256": "01d9ae92263c280e"
+      }
+    ],
+    "look_wedding": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мама и папа. Папа моргнул. Мама говорит, это лучший кадр.",
+        "en": "Mom and Dad. Dad blinked. Mom says it's the best one they have.",
+        "ru_sha256": "57bdfc4004e508c7"
+      }
+    ],
+    "look_coat": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папина старая куртка. Иногда я прохожу мимо и думаю, что это он.",
+        "en": "Dad's old coat. Sometimes I walk past and think it's him.",
+        "ru_sha256": "7a06bd9dd6767178"
+      }
+    ],
+    "look_toybox": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Кубики, мяч. Заяц спит на кровати: ему трижды пришивали уши.",
+        "en": "Blocks, a ball. The hare sleeps on the bed. His ears have been sewn back on three times.",
+        "ru_sha256": "20da5cb44b769805"
+      }
+    ],
+    "look_window_kids": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Снег до подоконника.",
+        "en": "Snow up to the sill.",
+        "ru_sha256": "d7309216574cd1e9"
+      }
+    ],
+    "look_window_kids3": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Лёд на стекле. В нём ладонь.",
+        "en": "Ice on the glass. There's a hand in it.",
+        "ru_sha256": "4e04ca7610bc73e7"
+      },
+      {
+        "index": 1,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Её приложили снаружи.",
+        "en": "It was pressed there from the outside.",
+        "ru_sha256": "db1b282af767f84d"
+      }
+    ],
+    "look_window_kitchen": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Лампа горит. Папа из мелков смотрит на улицу.",
+        "en": "The lamp is lit. The crayon Dad looks out at the street.",
+        "ru_sha256": "9951450028e8760a"
+      }
+    ],
+    "look_window_empty": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Лампа горит. На стекле остались четыре кусочка пластилина.",
+        "en": "The lamp is lit. Four bits of plasticine are still stuck to the glass.",
+        "ru_sha256": "8238c9125ac29443"
+      }
+    ],
+    "look_sink": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Воды нет. Топим снег. Фасолька говорит, чай теперь со вкусом двора.",
+        "en": "No running water. We melt snow. Bean says the tea tastes of the yard now.",
+        "ru_sha256": "01e738dcb8bc67e4"
+      }
+    ],
+    "look_shelf": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Огурцы, помидоры и банка с надписью «не помню».",
+        "en": "Pickles, tomatoes and a jar labelled \"can't remember.\"",
+        "ru_sha256": "4e8b1f5178c959e6"
+      }
+    ],
+    "look_desk": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Мелки. Жёлтый сточен до основания. На каску ушёл.",
+        "en": "Crayons. The yellow one's worn to a stub. It all went on the helmet.",
+        "ru_sha256": "5f25811e138b5ad4"
+      }
+    ],
+    "look_map": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Папин участок. Двенадцать точек, последняя обведена.",
+        "en": "Dad's stretch of the line. Twelve dots, the last one circled.",
+        "ru_sha256": "12d6d6f2b0a6ddb2"
+      }
+    ],
+    "look_samovar": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Самовар. Баба Нюра наливает две чашки. Вторая всегда полная.",
+        "en": "A samovar. Granny Nyura pours two cups. The second one is always full.",
+        "ru_sha256": "ca978b27a6614b29"
+      }
+    ],
+    "look_sign": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "«Берегись поезда». Поезд теперь сам кого хочешь бережётся.",
+        "en": "\"Beware of trains.\" These days the train is the one being careful.",
+        "ru_sha256": "6b72bb4e6d2fa017"
+      }
+    ],
+    "look_sled": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Санки. Папа возил на них меня. Потом Фасольку. Теперь я вожу дрова.",
+        "en": "The sled. Dad pulled me on it. Then Bean. Now I pull firewood.",
+        "ru_sha256": "d1a5a95dbff83aab"
+      }
+    ],
+    "look_shed": [
+      {
+        "index": 0,
+        "speaker": "O",
+        "is_choice": false,
+        "choice_tag": null,
+        "ru": "Замок на сарае открывается, если пнуть. Папа показал.",
+        "en": "The shed lock opens if you kick it. Dad showed me.",
+        "ru_sha256": "2fc9be7c6c3306cf"
+      }
+    ]
+  }
+}
