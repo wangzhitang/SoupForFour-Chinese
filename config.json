@@ -1,0 +1,43 @@
+{
+  "modVersion": "1.0.0",
+  "firstRunApplied": false,
+  "modLang": 0,
+  "cjkCpsScale": 0.62,
+  "enableHotReload": true,
+  "useCustomLogo": true,
+  "preferredBodyFonts": [
+    "Fusion Pixel 12px Proportional zh_hans",
+    "Fusion Pixel 12px Monospaced zh_hans",
+    "Ark Pixel 12px Proportional zh_cn",
+    "Ark Pixel 12px Proportional zh_hans",
+    "Zpix",
+    "SimSun",
+    "NSimSun",
+    "Microsoft YaHei",
+    "DengXian",
+    "SimHei",
+    "MS Gothic",
+    "Yu Gothic",
+    "Malgun Gothic",
+    "WenQuanYi Bitmap Song",
+    "Noto Sans CJK SC",
+    "Noto Serif CJK SC"
+  ],
+  "preferredBoldFonts": [
+    "Fusion Pixel 12px Proportional zh_hans",
+    "Ark Pixel 12px Proportional zh_cn",
+    "Ark Pixel 12px Proportional zh_hans",
+    "Zpix",
+    "SimSun",
+    "NSimSun",
+    "Microsoft YaHei Bold",
+    "Microsoft YaHei",
+    "SimHei",
+    "DengXian",
+    "MS Gothic",
+    "Yu Gothic",
+    "Malgun Gothic",
+    "WenQuanYi Bitmap Song",
+    "Noto Sans CJK SC"
+  ]
+}

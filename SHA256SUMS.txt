@@ -1,0 +1,7 @@
+# Soup for Four (四人份的汤) zh-CN Mod v1.0.0 — SHA-256 Checksums
+0f39399eba05dea9419781187ae2a6b0555afcdf1859f1319b6213be7729013b  winhttp.dll
+18bb3a975fc3f185b6f6e96fe9afa7badf13db3387204ed02c9b112c374a37c6  doorstop_config.ini
+0375f0ba88d0240175782df99b492c3494361b406b8a9ec0e3bf801eb7df8a35  SoupForFour_zhCN/SffZhMod.dll
+11754fbbe01a0c3929c456761afbb070ad9f3200025494825300238f801a6643  SoupForFour_zhCN/assets/logo_zh.png
+d2dba3560bbb786e46df738d654b8cf94ab1449a2f492641fa922d50a6b50e2d  SoupForFour_zhCN/translations/ui.json
+439ab1c0fc14eeae156a47d891493b2f6d8e05606c8066aa91ba4998aa2ae789  SoupForFour_zhCN/translations/dialogue.json
